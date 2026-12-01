@@ -59,7 +59,7 @@ Mermaid diagram). The demos and drills are fully self-contained.
   `derivation` callouts, a `recipe` where there is one, at most one `trap` and one `exam` callout, a **Where it appears**
   line, `## Related` and `### Sources for this page`.
 - One thin pointer page per lecture in `content/<unit>/NN-slug.md`, in the unit folders `1-signals-and-systems/`, `2-z-transform/`,
-  `3-fourier-analysis/`, `4-sampling-and-reconstruction/` and `5-dft-and-fft/` (each with an `index.md` listing the unit's
+  `3-fourier-analysis/`, `4-sampling-and-reconstruction/`, `5-dft-and-fft/` and `6-filter-design/` (each with an `index.md` listing the unit's
   topics first, then its lectures); frontmatter `title`, `description`, `tags`, `lecture`. A lecture page (≤ ~220 words) has the
   header line, an `abstract`, one `lecture` callout (≤ 70 words, not counted: how the professor framed the lecture and what he
   said to focus on), **What was covered** (the notes' sections, each pointing to its concept page), **Exercises from
@@ -94,6 +94,12 @@ Mermaid diagram). The demos and drills are fully self-contained.
   (Obsidian `%%…%%` comments are stripped by the build) and release with `python3 tools/hw6_release.py` (`--dry-run` to preview),
   which restores the text, updates the hub wording and removes the draft flag. HW6 was released this way on Oct 9/10; the script
   is the pattern for HW7 onward (rename the marker and the edit list).
+- A lecture without a recording (13, 28–30) gets no `lecture` callout, and nothing on its pages is attributed to what was said in
+  class: quote the notes and the handwriting on the completed slides ("ink") instead, and say so in the Sources line.
+- A slide example that has no instructor's ink (a blank slide, "try this out", "left as an exercise", or a lecture whose completed
+  slides are not posted yet) is worked on the concept page, checked in the build's verify script, and its folded answer is titled
+  `Answer (worked here: …)`; answers copied from the ink are titled `Answer (instructor's ink)`. When the ink arrives, compare,
+  retitle, and put any slip on `0-toolkit/05-errata`.
 
 ## 5. Checking a page without building
 
@@ -101,7 +107,39 @@ Mermaid diagram). The demos and drills are fully self-contained.
 as targets) and compiles every equation with KaTeX in strict mode. Run it before every push; every build has passed it (build 1: 90 pages,
 2,827 links, 12,321 equations).
 
-## 6. What's here (build 8, Nov 10, 2026 — Lectures 1–27, organised by topic, with the lecture recordings folded in)
+## 6. What's here (build 9, Nov 22, 2026 — Lectures 1–30, organised by topic, with the lecture recordings folded in)
+
+- **Build 9 (Nov 22): the completed Lecture 27 slides, Lectures 28–30.** Sources, all read page by page (the handwritten pages as
+  images): `lecture/Lecture 27/ECE_310_Complete_Slides_Lecture_27.pdf` (14 pages); for Lectures 28 and 29 the typeset notes, the
+  blank slides and the completed slides (29 and 15 pages); for Lecture 30 the notes (4 pages) and the blank slides (21 pages):
+  its completed slides were not posted yet. No recording was available after Nov 9, so the new pages have no `lecture` callouts.
+  **Lecture 27:** direct form II (slide 11) and Example 2 (slides 12–13) now carry the instructor's ink; it agrees with what the
+  site had (same equations, same branches and gains; the caption of `df-example2` in `tools/figs_l24_27.py` says so). Example 1(b)
+  is still blank in the completed slides and stays marked as this site's answer.
+  **Seven new concept pages:** `linear-phase-fir-filters`, `glp-filter-types`, `generalized-linear-phase` (Lecture 28),
+  `window-method`, `filter-transformations` (Lecture 29), `downsampling`, `decimation` (Lecture 30). Extended: `window-functions`
+  (§7: Bartlett, Hann, Blackman), `ideal-filters`, `filter-specifications`, `direct-form-structures`, `group-delay` (its alias
+  "generalized linear phase" now belongs to the new page), `fir-and-iir`, `aliasing`, `sampling`, `magnitude-and-phase-response`.
+  **Lecture pages** 28–30 in `6-filter-design/`; the Unit 6 index, home page, concepts index, exams hub and errata are updated.
+  Lecture 30 opens the multirate part of the course and is filed in `6-filter-design/` for now: when the next multirate lecture
+  arrives, decide whether to move it (with `downsampling`, `decimation` and the tag `multirate`) into a new unit folder.
+  **Figures:** 16 new ones from `tools/figs_l28_30.py` (`python3 -B tools/figs_l28_30.py OUTDIR`; it imports the drawing class from
+  `figs_l24_27.py`, so keep both files); each was rendered with the light and the dark palette and looked at.
+  **Checks:** `python3 -B tools/verify_l28_30.py` recomputes every number, formula and worked example on the new and changed pages,
+  including every result copied from the ink (130 checks with numpy, 135 when scipy is installed; ends with ALL OK);
+  `tools/verify_l24_27.py` still passes (78 checks); `tools/check.py` passes on all 180 pages (5,260 links and anchors, 21,187 KaTeX
+  expressions). `npx quartz build` was not run in this build (the checkout used had no `node_modules/`). New topic tag: `multirate`.
+  Slips found in the Lecture 28–30 materials are on `0-toolkit/05-errata` (six rows, five "read carefully" notes).
+  **Worked here, not the instructor's ink:** Lecture 27 Example 1(b); Lecture 28: the Type IV example (slide 20), Example 1 (slide 22),
+  Example 3(c)–(d); Lecture 30: everything (slide 6, the camera and radar question of slide 4, Example 1, Example 2, the plotting
+  recipe for slide 10).
+  **To revisit when `ECE_310_Complete_Slides_Lecture_30.pdf` appears:** compare `downsampling` §2–4 and `decimation` §3 with the ink
+  (in particular Example 1: the page reads "recovered signal" as D/A conversion at the reduced rate, period $DT$; Example 2: the
+  sketches of $Z_d$ and $Y_d$ for $D=3$ and $D=2$), retitle the answers, update the lecture page's "Exercises" list and its Sources
+  line, and add slips to the errata. The same for Lecture 28's Example 1 and Lecture 27's Example 1(b) if solutions are posted, and for
+  the three band-stop "options to consider" on Lecture 29's slide 12, which the ink lists without a verdict.
+  **Not done:** no page for HW12 (`homework/hw11.md` and the homework index are untouched), no problem family, drill or demo for
+  Unit 6, no `lecture` callouts for Lectures 28–30.
 
 - **Build 8 (Nov 10): Lectures 24–27, HW10, HW11.** Seven new concept pages: `short-time-fourier-transform` (Lecture 24, bonus, not
   tested), `fast-fourier-transform`, `butterfly-diagram`, `fast-convolution` (Lectures 25–26) and, for the new unit folder

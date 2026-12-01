@@ -194,7 +194,7 @@ Speed test (Oct 7), no factoring: bound the range — $2+\cos2\omega$ is an offs
 **Where it appears:** [[3-fourier-analysis/16-magnitude-and-phase-response|Lecture 16]] §1–2.2 (slides 3–9), [[3-fourier-analysis/15-frequency-response|Lecture 15]]; [[problems/magnitude-phase-and-group-delay|magnitude, phase and group delay]]; [[homework/hw6|HW6]] #6–#7; HW7 #1 on [[exams/quiz-2|Quiz 2]]; [[demos/frequency-response-explorer|frequency response explorer]].
 
 ## Related
-[[concepts/frequency-response|frequency response]] · [[concepts/group-delay|group delay]] · [[concepts/dtft-properties|DTFT properties]] · [[concepts/poles-and-zeros|poles and zeros]] · [[concepts/complex-exponential|complex exponential]] · [[0-toolkit/01-complex-numbers|complex numbers]]
+[[concepts/frequency-response|frequency response]] · [[concepts/group-delay|group delay]] · [[concepts/dtft-properties|DTFT properties]] · [[concepts/poles-and-zeros|poles and zeros]] · [[concepts/complex-exponential|complex exponential]] · [[0-toolkit/01-complex-numbers|complex numbers]] · [[concepts/generalized-linear-phase|amplitude response and generalized linear phase]] (Lecture 28)
 
 ### Sources for this page
 Lecture 16 notes §1–2.2 (eqs. 1–27, Exercises 1–2, Figs. 1–2), slides 3–9 (unannotated; answers worked here); Lecture 15 §1.2; Singer–Munson §6.4; HW6–HW7 keys; Midterm 2 keys cited; lecture recording Oct 5 (condensed); lecture recording Oct 7 (condensed).

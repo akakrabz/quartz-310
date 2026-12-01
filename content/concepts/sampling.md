@@ -132,7 +132,7 @@ Lecture 17's triangle at $150/100/75$ Hz is worked on [[concepts/nyquist-criteri
 **Where it appears:** [[4-sampling-and-reconstruction/17-ideal-analog-to-digital-conversion|L17]] §1–1.1, then [[4-sampling-and-reconstruction/18-ideal-digital-to-analog-conversion|L18]], [[4-sampling-and-reconstruction/19-aliasing|L19]]; HW7 #3–4 ([[exams/quiz-2|Quiz 2 page]]); [[homework/hw8|HW8]] #3; [[problems/sampling-and-the-nyquist-rate|sampling family]], [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]]; [[demos/sampling-explorer|sampling explorer]].
 
 ## Related
-[[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/aliasing|aliasing]] · [[concepts/ideal-reconstruction|ideal reconstruction]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[concepts/dtft|DTFT]] · [[concepts/dtft-properties|DTFT properties]] (windowing) · [[concepts/discrete-time-signal|discrete-time signal]]
+[[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/aliasing|aliasing]] · [[concepts/ideal-reconstruction|ideal reconstruction]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[concepts/dtft|DTFT]] · [[concepts/dtft-properties|DTFT properties]] (windowing) · [[concepts/discrete-time-signal|discrete-time signal]] · [[concepts/downsampling|downsampling]] (sampling a sampled signal, Lecture 30)
 
 ### Sources for this page
 Snyder, Lecture 17 notes §1–1.1 (eqs. 1–16, Figures 1–2) and slides 3–7 of Oct 9, 2026 with the inked deck; Singer–Munson §3.2; Midterm 2 keys cited; lecture recording Oct 9 (condensed).

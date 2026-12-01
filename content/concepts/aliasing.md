@@ -108,7 +108,7 @@ $$
 > Two choices: $\boldsymbol{\Omega_0=\frac{100\pi}{3}}$ **rad/s** (no aliasing) and $\boldsymbol{\Omega_0=\frac{500\pi}{3}}$ **rad/s**: $\frac{500\pi}{3}\cdot\frac{1}{100}=\frac{5\pi}{3}$, and $\cos\!\left(\frac{5\pi}{3}n\right)=\cos\!\left(2\pi n-\frac{\pi}{3}n\right)=\cos\!\left(\frac{\pi}{3}n\right)$. Others: $\frac{700\pi}{3},\ \frac{1100\pi}{3},\dots$
 
 - [[homework/hw8|HW8]] #1 is slide 19 at $1000$ samples/s: $\Omega_0=\frac{1000\pi(6k\pm1)}{3}$ rad/s. HW8 #2: $\sin(10\pi t)+\cos(20\pi t)$ gives $\sin(\frac\pi5n)+\cos(\frac{2\pi}{5}n)$ for $T=\frac{1+10k}{50}$ s ($\frac1{50}$, $\frac{11}{50}$, …); the sine fixes the sign, both tones must agree.
-- **Avoid it:** sample faster, or (practice, Singer–Munson) an analog anti-aliasing low-pass before the A/D.
+- **Avoid it:** sample faster, or (practice, Singer–Munson) an analog anti-aliasing low-pass before the A/D. The same idea one stage later, a digital low-pass before a downsampler: [[concepts/decimation|decimation]] (Lecture 30).
 - **Allowed aliasing:** exams accept overlap a digital filter will delete, $\omega_c\le2\pi-\Omega_{\max}T$ ([[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]], [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]]).
 
 ## 5. Midterm 2 quick check
@@ -147,7 +147,7 @@ $$
 **Where it appears:** [[4-sampling-and-reconstruction/19-aliasing|L19]] §2–2.1, [[4-sampling-and-reconstruction/17-ideal-analog-to-digital-conversion|L17]] §2, [[4-sampling-and-reconstruction/18-ideal-digital-to-analog-conversion|L18]] §3; HW7 #3–4 ([[exams/quiz-2|Quiz 2 page]]); [[homework/hw8|HW8]] #1–2, #6(c); [[problems/sampling-and-the-nyquist-rate|sampling family]]; [[exams/midterm-2/true-false-bank|T/F bank]]; [[demos/sampling-explorer|sampling explorer]].
 
 ## Related
-[[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/sampling|sampling]] · [[concepts/ideal-reconstruction|ideal reconstruction]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[concepts/dtft|DTFT]] · [[concepts/dtft-pairs|DTFT pairs]]
+[[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/sampling|sampling]] · [[concepts/ideal-reconstruction|ideal reconstruction]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[concepts/dtft|DTFT]] · [[concepts/dtft-pairs|DTFT pairs]] · [[concepts/downsampling|downsampling]] · [[concepts/decimation|decimation]]
 
 ### Sources for this page
 Snyder, Lecture 19 notes §2–2.1 (eqs. 6–17, Figures 2–3) and slides 8–19 of Oct 14 and 16, 2026; Lecture 17 §2; HW7 #4; HW8 #1–2 key; Singer–Munson §3.2; Midterm 2 keys cited; lecture recording Oct 16 (condensed).

@@ -674,7 +674,7 @@ def fig_df_example2():
     return F.html("<strong>Example 2 (slides 12–13): y[n] = y[n−2] − 2y[n−3] + 3x[n] − x[n−1] + 2x[n−2].</strong> "
                   "c<sub>0</sub> = 3, c<sub>1</sub> = −1, c<sub>2</sub> = 2; b<sub>1</sub> = 0 (no branch), b<sub>2</sub> = 1, "
                   "b<sub>3</sub> = −2. Direct form I needs 2 + 3 = 5 delays, direct form II max(2, 3) = 3. "
-                  "Drawn here from the Lecture 27 rules; the lecture had not yet worked this example by Nov 9.")
+                  "The instructor's hand-drawn diagrams on the completed slides 12–13 have the same branches and gains.")
 
 
 FIGS = [fig_stft_windows, fig_stft_tradeoff, fig_split_tree, fig_butterfly_single, fig_butterfly8,

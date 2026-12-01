@@ -88,6 +88,12 @@ Slips that change a number, sign, label or definition; the site's pages use the 
 | L26 notes §2 | "We showed in the next lecture that the fast Fourier transform …" | the previous lecture (25) | Wording slip. |
 | L26 slide 6 | "$y[n]=\{-1,-1,-3,-3,2,-2,\ ,8\}$" | $\{-1,-1,-3,-3,2,-2,8\}$, seven samples | Stray comma; $4+4-1=7$. See [[concepts/fast-convolution\|fast convolution]]. |
 | L27 notes §3.2 | direct form II needs "seven multiplies, six additions multiplies" | seven multiplications, six additions, three delays | Typo. See [[concepts/direct-form-structures\|direct form I and II]]. |
+| L28 notes §2.5 | the phase is linear in $\omega$ "with slope $-\alpha=(N-1)/2$" | $-\alpha=-\frac{N-1}{2}$ | The delay is $\alpha=\frac{N-1}{2}$; the slope of the phase is its negative. See [[concepts/generalized-linear-phase\|generalized linear phase]]. |
+| L29 notes eqs. 26–27 | "$D_{lpf}(\omega-\bar\omega)+D_{lpf}(\omega-\bar\omega)$" and "$\frac12X(\omega-\omega_0)+\frac12X(\omega-\omega_0)$" | the second term of each has a plus: $D_{lpf}(\omega+\bar\omega)$, $\frac12X(\omega+\omega_0)$ | One copy moves right, the other left; the ink on slide 11 has it right. See [[concepts/filter-transformations\|filters from a low-pass design]]. |
+| L29 notes §2.2 | $\frac{\sin(\pi n)}{\pi n}$ "is zero for all $n$ except $n$ where it will evaluate to one" | except $n=0$ | "$=0$" dropped. |
+| L29 notes §2.4 | a band-pass filter "with the same choices of $\omega_l$ and $\omega_l$" | $\omega_l$ and $\omega_u$ | Typo. |
+| L29 slide 10 (ink, second version) | "$D_{hpf}(\omega)=D_{lpf}(\omega-\pi)$", $d_{hpf}[n]=(-1)^nd_{lpf}[n]$, on a slide whose low-pass filter has cutoff $\omega_c$ | the low-pass filter in this line needs the cutoff $\pi-\omega_c$ (the notes' $\tilde d_{lpf}$, §2.2) | A box of half-width $\omega_c$ moved to $\pi$ is a high-pass filter with cutoff $\pi-\omega_c$. See [[concepts/filter-transformations\|filters from a low-pass design]] §3. |
+| L30 slide 14 | part label "(a) Sketch $Y_d(\omega)$" | (b) | Slide 13 is part (a), slide 15 part (c). See [[concepts/decimation\|decimation]]. |
 
 ## Homework solutions
 
@@ -123,8 +129,13 @@ Slips that change a number, sign, label or definition; the site's pages use the 
 - **$X_d(\omega)$ vs $X(e^{j\omega})$, $(x*h)[n]$ vs $x[n]*h[n]$.** Course vs textbook notation.
 - **Two sincs.** Lectures 14 and 18 and the Midterm 2 keys (FA2019 #5, FA2024 #1(c), #2) use $\mathrm{sinc}(x)=\frac{\sin x}{x}$; `transform_tables.pdf` and `np.sinc` use $\frac{\sin\pi x}{\pi x}$: $\frac{\sin(Wn)}{\pi n}=\frac{W}{\pi}\mathrm{sinc}(Wn)$ vs $\frac{W}{\pi}\mathrm{sinc}\big(\frac{Wn}{\pi}\big)$. See [[concepts/dtft-pairs|DTFT pairs]] and [[supplements/transform-tables|transform tables]].
 - **SP2021 MT2 #2: unwrapped phase.** $-4\omega$ drawn down to $-2\pi$, not wrapped into $[-\pi,\pi]$: equal mod $2\pi$. See [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]].
-- **Lecture 27 §1.2: band-pass by modulation.** $h_{bpf}[n]=\cos(\omega_0n)\,h_{lpf}[n]$ is a band-pass filter, but of height $\frac12$: the cosine splits the low-pass box into two half-height copies at $\pm\omega_0$. The unit-height filter of eq. 3 needs $2\cos(\omega_0n)\,h_{lpf}[n]$. See [[concepts/ideal-filters|ideal filters]].
+- **Lecture 27 §1.2: band-pass by modulation.** $h_{bpf}[n]=\cos(\omega_0n)\,h_{lpf}[n]$ is a band-pass filter, but of height $\frac12$: the cosine splits the low-pass box into two half-height copies at $\pm\omega_0$. The unit-height filter of eq. 3 needs $2\cos(\omega_0n)\,h_{lpf}[n]$, which is how Lecture 29 writes it (its eq. 28). See [[concepts/ideal-filters|ideal filters]].
+- **Lecture 28 slide 7: "the previous example two slides ago".** The sentence stands under the bullet on linear phase and uniform group delay, but the example before it (slides 5–6, the sinc cut at $n=0$) has a non-linear phase. The linear-phase example is the shifted filter of slides 11–12. See [[concepts/linear-phase-fir-filters|shift, then truncate]].
+- **Lecture 28: "linear-phase" types and "GLP" types.** The notes call Types I–IV the four linear-phase filter types, the slides the four generalized linear phase (GLP) types. They are the same four; only Type I and II filters whose amplitude keeps its sign have strictly linear phase. See [[concepts/generalized-linear-phase|generalized linear phase]].
+- **Lecture 29 slide 12 (ink), option 2: "Modulate a band-pass filter by $\pi$".** One of three "options to consider" for a band-stop filter. Taken literally, $(-1)^n$ times a band-pass filter is another band-pass filter, with passband $[\pi-\omega_u,\pi-\omega_l]$; options 1 and 3 do give the band-stop filter. See [[concepts/filter-transformations|filters from a low-pass design]] §6.
+- **Lecture 30: "decimation".** The notes' §2.1 uses the word for downsampling itself; slide 12 calls the anti-aliasing filter followed by the downsampler a decimator. See [[concepts/decimation|decimation]].
+- **Lecture 30 notes, Figure 3(b).** The caption gives the anti-aliasing cutoff as $\frac\pi5$; the plotted filter is a practical one whose response already falls near $0.14\pi$. An ideal filter with cutoff $\frac\pi5$ cuts the triangle at height 0.6, as on [[concepts/decimation|decimation]] §4.
 
 ### Sources for this page
 
-Past Midterm 1 and 2 keys; Lecture 2–27 notes and slides (rendered where ambiguous); HW1–HW5 solutions and statements, HW11 statement; `transform_tables.pdf` Tables 5 and 10; `review.pdf` p. 3.
+Past Midterm 1 and 2 keys; Lecture 2–30 notes and slides (rendered where ambiguous); HW1–HW5 solutions and statements, HW11 statement; `transform_tables.pdf` Tables 5 and 10; `review.pdf` p. 3.

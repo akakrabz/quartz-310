@@ -5,7 +5,7 @@ tags: [concept, filter-design, frequency-response]
 aliases: ["filter specifications", "filter specs", "passband", "stopband", "transition band", "transition bandwidth", "passband ripple", "stopband attenuation", "passband edge", "stopband edge", "practical filter", "practical filter design"]
 ---
 
-*Lecture 27 (Mon Nov 9) §2, slides 6–8 · [[homework/hw11|HW11]] #1 · after [[concepts/ideal-filters|ideal filters]] · the design methods come in Lectures 28–29*
+*Lecture 27 (Mon Nov 9) §2, slides 6–8 · [[homework/hw11|HW11]] #1 · after [[concepts/ideal-filters|ideal filters]] · the design methods: [[concepts/linear-phase-fir-filters|Lecture 28]], [[concepts/window-method|Lecture 29]]*
 
 > [!abstract] In one breath
 > - A practical filter only approximates the ideal box. Its passband wobbles (**passband ripple**), its stopband is small but not zero (**stopband attenuation**), and between them lies a **transition band** that is neither passed nor stopped.
@@ -41,10 +41,10 @@ We want small passband ripple, strong stopband attenuation and a narrow transiti
 
 - **Why ripple is bad:** two frequencies that should both pass unchanged come out with different gains. His example: one amplified by about 20%, the other attenuated by about 20% ($+1.6$ dB and $-1.9$ dB).
 - **Why a wide transition band is bad:** frequencies inside it are "neither properly passing … through, nor … properly attenuating or stopping them fully."
-- **The tradeoff in ECE 310:** transition bandwidth against stopband attenuation. "If I want to make one better, it's almost certainly going to make the other worse." It is the main-lobe width against side-lobe height tradeoff of [[concepts/window-functions|window functions]] in a new setting: the rectangular window has the narrow lobe and $-13$ dB side lobes, the Hamming window twice the width and $-42$ dB.
+- **The tradeoff in ECE 310:** transition bandwidth against stopband attenuation. "If I want to make one better, it's almost certainly going to make the other worse." It is the main-lobe width against side-lobe height tradeoff of [[concepts/window-functions|window functions]] in a new setting: the rectangular window has the narrow lobe and $-13$ dB side lobes, the Hamming window twice the width and $-42$ dB. Lecture 29 makes the link exact: [[concepts/window-method|window method]] §3.
 - **Passband ripple** is not pursued further in this course ("we don't talk about passband ripple really much in this class"); ECE 311 looks at it by experiment.
 
-The filter in the figure above is the simplest practical design, the ideal sinc shifted and cut to 17 samples. Its numbers: ripple 0.088, stopband attenuation $-20.4$ dB, transition bandwidth about $0.10\pi$. Not good, and Lectures 28–29 are about doing better.
+The filter in the figure above is the simplest practical design, the ideal sinc shifted and cut to 17 samples. Its numbers: ripple 0.088, stopband attenuation $-20.4$ dB, transition bandwidth about $0.10\pi$. Not good. [[concepts/window-method|The window method]] (Lecture 29) does better by tapering the samples instead of just cutting them: with a Hamming window a filter of this kind reaches about $-53$ dB, at the price of a wider transition band.
 
 ## 3. From a scenario to a specification
 
@@ -78,7 +78,7 @@ The filter in the figure above is the simplest practical design, the ideal sinc 
 > $$
 > In hertz the passbands are 0–40 Hz and 80–240 Hz.
 >
-> Worked here from the definitions. In lecture he said he would upload the solution to part (b); it was not among the course files when this page was written, so compare with it when it appears.
+> Worked here from the definitions. In lecture (Nov 9) he said he would upload the solution to part (b). The completed slides leave part (b) blank and no separate solution was among the course files on Nov 22, so this answer is still this site's; compare with his when it appears.
 
 > [!trap]
 > - **Strong, not "high".** Strong stopband attenuation = a very negative number of dB = a tiny gain.
@@ -93,7 +93,7 @@ The filter in the figure above is the simplest practical design, the ideal sinc 
 **Where it appears:** [[6-filter-design/27-practical-filter-design|Lecture 27]] §2 (Figure 2, slides 6–8, Example 1) · [[homework/hw11|HW11]] #1.
 
 ## Related
-[[concepts/ideal-filters|ideal filters]] · [[concepts/magnitude-and-phase-response|magnitude and phase response]] · [[concepts/window-functions|window functions]] · [[concepts/sampling|sampling]] ($\omega=\Omega T$) · [[concepts/direct-form-structures|direct form I and II]] · [[6-filter-design/index|Unit 6]]
+[[concepts/ideal-filters|ideal filters]] · [[concepts/magnitude-and-phase-response|magnitude and phase response]] · [[concepts/window-functions|window functions]] · [[concepts/sampling|sampling]] ($\omega=\Omega T$) · [[concepts/direct-form-structures|direct form I and II]] · [[concepts/linear-phase-fir-filters|linear-phase FIR filters]] · [[concepts/window-method|window method]] · [[6-filter-design/index|Unit 6]]
 
 ### Sources for this page
-Snyder, Lecture 27 notes (§2, Figure 2) and annotated slides 6–8 (Example 1(a)), Nov 9, 2026; lecture recording Nov 9 (condensed). The figure and its measured values are computed here, and Example 1(b) is worked here (`tools/figs_l24_27.py`, `tools/verify_l24_27.py`).
+Snyder, Lecture 27 notes (§2, Figure 2) and annotated slides 6–8 (Example 1(a)), Nov 9, 2026; lecture recording Nov 9 (condensed). The figure and its measured values are computed here, and Example 1(b) is worked here (`tools/figs_l24_27.py`, `tools/verify_l24_27.py`). Compared on Nov 22 with the completed slides: Example 1(a) as on this page, Example 1(b) blank.

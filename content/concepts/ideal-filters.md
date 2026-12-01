@@ -67,7 +67,7 @@ A **frequency-selective** filter is an LTI system chosen for its [[concepts/freq
 >
 > The same three issues apply to the ideal high-pass, band-pass and band-stop filters, since each is built from a low-pass (§4).
 >
-> **The practical way out** (coming lectures): shift the sinc and truncate it. That gives a causal, finite filter with linear phase, but only an approximation of the box, with the imperfections named in [[concepts/filter-specifications|filter specifications]].
+> **The practical way out** (Lecture 28): shift the sinc and truncate it ([[concepts/linear-phase-fir-filters|shift, then truncate]]). That gives a causal, finite filter with linear phase, but only an approximation of the box, with the imperfections named in [[concepts/filter-specifications|filter specifications]].
 
 Why no difference equation can do it: an LCCDE has a rational $H(z)$, a ratio of two polynomials, and a non-zero rational function has only finitely many zeros. Its frequency response can touch zero at isolated frequencies but cannot stay at zero over a whole band.
 
@@ -84,7 +84,7 @@ Why no difference equation can do it: an LCCDE has a rational $H(z)$, a ratio of
 > - **Band-pass:** modulate a low-pass, $h_{bpf}[n]=\cos(\omega_0n)\,h_{lpf}[n]$. By the modulation property ([[concepts/dtft-properties|DTFT properties]]) the response is $\frac12H_{lpf}(\omega-\omega_0)+\frac12H_{lpf}(\omega+\omega_0)$: the box moves to $\pm\omega_0$, so the passband is $\omega_0-\omega_c\le\lvert\omega\rvert\le\omega_0+\omega_c$.
 > - **Band-stop:** $H_{bsf}(\omega)=1-H_{bpf}(\omega)$, that is $\delta[n]-h_{bpf}[n]$.
 >
-> A detail the notes leave out: the cosine halves the gain, so the band-pass above has height $\frac12$. Use $2\cos(\omega_0n)\,h_{lpf}[n]$ for a passband of height 1, and take the band-stop from that version.
+> A detail the Lecture 27 notes leave out: the cosine halves the gain, so the band-pass above has height $\frac12$. Use $2\cos(\omega_0n)\,h_{lpf}[n]$ for a passband of height 1, and take the band-stop from that version. Lecture 29 writes the band-pass with the 2 (its eq. 28) and turns all three into finite filters, with the cutoffs and the lengths that work: [[concepts/filter-transformations|high-pass, band-pass and band-stop from a low-pass design]].
 
 > [!question] Asked in lecture (Nov 9) — why not just zero the DFT bins?
 > To low-pass a recorded signal, why not take its DFT, set every bin above the cutoff to zero, and take the inverse DFT?
@@ -107,7 +107,7 @@ Why no difference equation can do it: an LCCDE has a rational $H(z)$, a ratio of
 **Where it appears:** [[6-filter-design/27-practical-filter-design|Lecture 27]] §1–1.2 (eqs. 1–5, Figure 1, slides 3–5) · [[homework/hw11|HW11]] #1.
 
 ## Related
-[[concepts/filter-specifications|filter specifications]] · [[concepts/frequency-response|frequency response]] · [[concepts/dtft-pairs|DTFT pairs]] · [[concepts/fir-and-iir|FIR and IIR]] · [[concepts/bibo-stability|BIBO stability]] · [[concepts/causality|causality]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[6-filter-design/index|Unit 6]]
+[[concepts/filter-specifications|filter specifications]] · [[concepts/linear-phase-fir-filters|linear-phase FIR filters]] · [[concepts/filter-transformations|filters from a low-pass design]] · [[concepts/frequency-response|frequency response]] · [[concepts/dtft-pairs|DTFT pairs]] · [[concepts/fir-and-iir|FIR and IIR]] · [[concepts/bibo-stability|BIBO stability]] · [[concepts/causality|causality]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[6-filter-design/index|Unit 6]]
 
 ### Sources for this page
 Snyder, Lecture 27 notes (§1–1.2, eqs. 1–5, Figure 1) and annotated slides 3–5, Nov 9, 2026; lecture recording Nov 9 (condensed). The remarks on rational $H(z)$ and on the factor $\frac12$ of the cosine modulation are added here; the impulse response and both remarks are checked numerically (`tools/verify_l24_27.py`).

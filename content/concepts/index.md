@@ -1,10 +1,10 @@
 ---
 title: "Concepts · topic map"
-description: "The topic map of ECE 310: 59 topic pages (Units 1–6), one per idea, each with definitions, key equations, worked examples, figures, traps and the exam problems that use it. The primary study pages."
+description: "The topic map of ECE 310: 66 topic pages (Units 1–6 and the start of multirate), one per idea, each with definitions, key equations, worked examples, figures, traps and the exam problems that use it. The primary study pages."
 tags: [concept]
 ---
 
-*Concepts (topic pages) · 59 pages, one idea each · the primary study pages: definitions, key equations, worked examples (folded answers), figures, traps, exam problems · lectures: [[index|home]] · [[concepts/concept-map.canvas|concept map]] (Units 1–2) · graph view, top right*
+*Concepts (topic pages) · 66 pages, one idea each · the primary study pages: definitions, key equations, worked examples (folded answers), figures, traps, exam problems · lectures: [[index|home]] · [[concepts/concept-map.canvas|concept map]] (Units 1–2) · graph view, top right*
 
 Each topic page absorbs what the lectures said about it: the notes' definitions and equations (with lecture and equation numbers), the worked examples, the figures and the recipe. The lecture pages only say what each lecture covered and point here. Study a topic here, then its problem family.
 
@@ -92,12 +92,27 @@ Each topic page absorbs what the lectures said about it: the notes' definitions 
 - [[concepts/butterfly-diagram|Butterfly diagram]]: one butterfly per pair of merging equations; branch weights $1$, $1$, $W_L^k$, $-W_L^k$; reading weights from a partial length-16 diagram.
 - [[concepts/fast-convolution|Fast convolution via the DFT]]: zero-pad both sequences to $M\ge N+L-1$, FFT, multiply, inverse FFT; $O(N\log N)$ instead of $O(N^2)$.
 
-## Unit 6 · Filter design (Lecture 27 onward, after Midterm 2)
+## Unit 6 · Filter design (Lectures 27–29, after Midterm 2)
+
+### Practical filters (Lecture 27)
 - [[concepts/ideal-filters|Ideal filters]]: low-pass, high-pass, band-pass, band-stop; $h_{lpf}[n]=\frac{\sin(\omega_cn)}{\pi n}$ is infinite, non-causal and not summable; $h_{hpf}[n]=\delta[n]-h_{lpf}[n]$.
 - [[concepts/filter-specifications|Filter specifications]]: passband ripple, stopband attenuation in dB, transition bandwidth; narrower transition ⇔ weaker attenuation; scenario → filter type and band edges.
 - [[concepts/direct-form-structures|Direct form I and II]]: flow graphs of an LCCDE; direct form II shares one delay line, $\max(K,M-1)$ delays instead of $K+M-1$.
 
+### Linear-phase FIR filters (Lecture 28)
+- [[concepts/linear-phase-fir-filters|Linear-phase FIR filters: shift, then truncate]]: the sinc cut at $n=0$ has gain about $\frac23$ and a bent phase; shifted by $\alpha=\frac{N-1}{2}$ first, it is symmetric: linear phase, group delay $\alpha$.
+- [[concepts/glp-filter-types|The four types (Type I–IV)]]: even or odd symmetry, odd or even length; $H_d=A(\omega)e^{-j\alpha\omega}$ or $A(\omega)\,j\,e^{-j\alpha\omega}$; Type II: $H_d(\pi)=0$, Type III: $H_d(0)=H_d(\pi)=0$, Type IV: $H_d(0)=0$.
+- [[concepts/generalized-linear-phase|Amplitude response and generalized linear phase]]: $\lvert H_d\rvert=\lvert A_d\rvert$, $\angle H_d=\Psi+\angle A_d$; strict linear phase $-\alpha\omega$ vs. GLP $-\alpha\omega+\beta(\omega)$ ($\frac\pi2$ offset, $\pi$ jumps).
+
+### Window method (Lecture 29)
+- [[concepts/window-method|Window method]]: $h[n]=d[n-\alpha]\,w[n]$; rectangular: narrowest transition, about $-21$ dB; Hamming: about $-53$ dB, wider transition; larger $N$ narrows the transition only.
+- [[concepts/filter-transformations|High-pass, band-pass and band-stop from a low-pass design]]: $\delta[n]-d_{lpf}[n]$ (odd $N$) or $(-1)^n\tilde d_{lpf}[n]$; $2\cos(\omega_0n)\,d_{lpf}[n]$; $\delta[n]-d_{bpf}[n]$.
+
+## Digital rate conversion (Lecture 30 onward, after Midterm 2)
+- [[concepts/downsampling|Downsampling]]: $y[n]=x[Dn]$, rate $\frac{f_s}{D}$; $Y_d(\omega)=\frac1D\sum_{k=0}^{D-1}X_d\big(\frac{\omega-2\pi k}{D}\big)$: stretched by $D$, height $\frac1D$; no aliasing iff $\omega_{max}\le\frac\pi D$.
+- [[concepts/decimation|Decimation]]: anti-aliasing low-pass with cutoff $\frac\pi D$ before the downsampler; output $\frac1DX_d(\frac\omega D)$ on $[-\pi,\pi]$.
+
 Most tested: [[exams/midterm-1/index|Midterm 1 review guide]] · [[exams/midterm-2/index|Midterm 2 overview]] · [[problems/index|problem families]].
 
 ### Sources for this page
-Snyder, Lectures 1–27 notes (Fall 2026); [[supplements/course-summary|course summary]]; [[exams/midterm-1/past-exams/index|past Midterm 1]] and [[exams/midterm-2/past-exams/index|Midterm 2]] exams.
+Snyder, Lectures 1–30 notes (Fall 2026); [[supplements/course-summary|course summary]]; [[exams/midterm-1/past-exams/index|past Midterm 1]] and [[exams/midterm-2/past-exams/index|Midterm 2]] exams.

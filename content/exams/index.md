@@ -35,7 +35,7 @@ Held Wed Sep 30, 2026: [[1-signals-and-systems/index|Unit 1]], [[2-z-transform/i
 
 ## Final exam — everything, in thirds
 Announced in lecture on Mon Nov 9, 2026: the final is expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content. The post-midterm third is HW10–HW13: fewer topics for the same weight, so "there is a slight lean towards the post midterm two content." Study and practice material was promised closer to the date, with more detail after fall break.
-- Post-Midterm 2 so far: [[concepts/fast-fourier-transform|FFT]] · [[concepts/butterfly-diagram|butterfly diagrams]] · [[concepts/fast-convolution|fast convolution]] ([[homework/hw10|HW10]]) · [[6-filter-design/index|Unit 6 · Filter design]] ([[homework/hw11|HW11]]). Still to come: FIR and IIR filter design, multirate signal processing.
+- Post-Midterm 2 so far: [[concepts/fast-fourier-transform|FFT]] · [[concepts/butterfly-diagram|butterfly diagrams]] · [[concepts/fast-convolution|fast convolution]] ([[homework/hw10|HW10]]) · [[6-filter-design/index|Unit 6 · Filter design]]: practical filters and direct forms ([[homework/hw11|HW11]]), [[concepts/glp-filter-types|linear-phase FIR filters]] and the [[concepts/window-method|window method]] (HW12) · [[concepts/downsampling|downsampling]] and [[concepts/decimation|decimation]] (Lecture 30). Still to come: upsampling, announced in the Lecture 30 notes for the following lecture.
 - Not tested: [[concepts/short-time-fourier-transform|STFT and spectrograms]] (Lecture 24) and [[concepts/template-matching|template matching]] (Lecture 12).
 
 ## All past exams by term
