@@ -218,7 +218,7 @@ $$
 > - In Example 2 the letters $\alpha$, $\beta$ are coefficients; in $R(\omega)e^{-j(\alpha\omega+\beta)}$ they are the delay and the constant phase.
 
 > [!exam] After Midterm 2
-> Post-Midterm 2 material. HW12 #1 gives six short sequences to classify, and #3 asks to derive $R(\omega)$ for one of the four types. HW12 writes the form as $H_d(\omega)=R(\omega)e^{j(\alpha-M\omega)}$: its $M$ is this page's delay $\alpha=\frac{N-1}{2}$, and its $\alpha$ is this page's $-\beta$ (0 for even symmetry, $\frac\pi2$ for odd).
+> Post-Midterm 2 material. HW12 #1 gives six short sequences to classify, and #3 asks to derive $R(\omega)$ for one of the four types. HW12 writes the form as $H_d(\omega)=R(\omega)e^{j(\alpha-M\omega)}$: its $M$ is this page's delay $\alpha=\frac{N-1}{2}$, and its $\alpha$ is this page's $-\beta$ (0 for even symmetry, $\frac\pi2$ for odd). Both problems are worked on the [[exams/quiz-3|Quiz 3 review]].
 
 **Where it appears:** [[6-filter-design/28-fir-filter-design|Lecture 28]] §2–2.4 (eqs. 5–14, Table 1, slides 13–24, Examples 1–2) · HW12 #1, #3 · used by [[concepts/filter-transformations|high-pass, band-pass and band-stop designs]] (which type each design needs).
 

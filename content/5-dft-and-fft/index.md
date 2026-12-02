@@ -57,7 +57,7 @@ tags: [dft, spectral-analysis, fft, midterm-2]
 
 > [!exam] Exam
 > DFT computation and properties on 7/7 past Midterm 2 exams, spectral analysis on 6/7, linear vs circular convolution and the FFT on 2/7 (neither on Fall 2026 Midterm 2): [[exams/midterm-2/index|Midterm 2]] · [[exams/midterm-2/past-exams/index|past exams]] · families: [[problems/dft-values-and-zero-padding|DFT values and zero padding]] · [[problems/circular-convolution-and-dft-properties|circular convolution and DFT properties]] · [[problems/dft-spectral-analysis|DFT spectral analysis]].
-> After the midterm: the FFT, butterfly diagrams and fast convolution are [[homework/hw10|HW10]] material and belong to the post-midterm third of the final (announced Nov 9).
+> After the midterm: the FFT, butterfly diagrams and fast convolution are [[homework/hw10|HW10]] material and belong to the post-midterm third of the final (announced Nov 9). Formula sheet and practice problems: [[exams/quiz-3|Quiz 3 review]].
 
 ## Related
 [[4-sampling-and-reconstruction/index|Unit 4]] · [[6-filter-design/index|Unit 6]] · [[concepts/dtft|DTFT]] · [[concepts/dft|DFT]] · [[concepts/spectral-analysis|spectral analysis]] · [[concepts/index|Concepts]] · [[exams/index|Exams]]

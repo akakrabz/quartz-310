@@ -148,7 +148,7 @@ A longer filter keeps more of the sinc. The window's main lobe is $\frac{4\pi}{N
 > - Same multiplication as in [[concepts/window-functions|spectral analysis]], different object: there the window multiplies the signal, here it multiplies the impulse response of the filter being designed.
 
 > [!exam] After Midterm 2
-> Post-Midterm 2 material. HW12 #4 is this design for cutoff $\frac\pi3$ and general $N$, with the rectangular and the Hamming window; HW12 #5 asks in what sense the rectangular window is the best choice (least mean-square error) even though its stopband is the weakest.
+> Post-Midterm 2 material. HW12 #4 is this design for cutoff $\frac\pi3$ and general $N$, with the rectangular and the Hamming window; HW12 #5 asks in what sense the rectangular window is the best choice (least mean-square error) even though its stopband is the weakest. Both are worked on the [[exams/quiz-3|Quiz 3 review]].
 
 **Where it appears:** [[6-filter-design/29-window-method-for-fir-filter-design|Lecture 29]] §1–2.1 (eqs. 1–13, Figure 1, slides 3–8) · HW12 #4–#5 · the first use of the method: [[concepts/linear-phase-fir-filters|Lecture 28]].
 

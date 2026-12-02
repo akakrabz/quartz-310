@@ -113,7 +113,7 @@ aliases: ["direct form II", "DFII", "DF-I", "DF-II", "direct form structures", "
 > - A diagram shows how to compute, not whether the system is well behaved: Example 2 has a pole at $z\approx-1.52$, outside the unit circle, so its causal impulse response grows ([[concepts/bibo-stability|BIBO stability]]).
 
 > [!exam] How much it matters
-> The instructor's own words: "not an extremely important topic." [[homework/hw11|HW11]] #3 (LCCDE → $H(z)$ → both diagrams) and #4 (direct form II diagram → $H(z)$ → LCCDE) practise both directions. No past midterm on this site asks for a direct-form drawing.
+> The instructor's own words: "not an extremely important topic." [[homework/hw11|HW11]] #3 (LCCDE → $H(z)$ → both diagrams) and #4 (direct form II diagram → $H(z)$ → LCCDE) practise both directions; both are worked on the [[exams/quiz-3|Quiz 3 review]]. No past midterm on this site asks for a direct-form drawing.
 
 **Where it appears:** [[6-filter-design/27-practical-filter-design|Lecture 27]] §3–3.2 (eqs. 6–13, Figures 3–4, slides 9–13) · [[homework/hw11|HW11]] #3–#4 · Lecture 5's version: [[concepts/block-diagram|block diagram]].
 

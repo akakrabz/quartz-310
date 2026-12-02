@@ -107,8 +107,31 @@ Mermaid diagram). The demos and drills are fully self-contained.
 as targets) and compiles every equation with KaTeX in strict mode. Run it before every push; every build has passed it (build 1: 90 pages,
 2,827 links, 12,321 equations).
 
-## 6. What's here (build 9, Nov 22, 2026 — Lectures 1–30, organised by topic, with the lecture recordings folded in)
+## 6. What's here (build 10, Dec 1, 2026 — Lectures 1–30, organised by topic, with the lecture recordings folded in)
 
+- **Build 10 (Dec 1): Quiz 3 review.** New page `content/exams/quiz-3.md` for the announced Quiz 3 (HW10–HW12, Lectures 25–29),
+  built like `exams/quiz-2.md`: the announcement quoted, a lecture table, a formula sheet in five boxes (FFT, convolution with
+  DFTs, practical filters, GLP FIR filters, window method) plus a box on the clash of letters between Lectures 27–29 and HW12
+  ($\alpha$ and $M$), HW10 in brief (official key), HW11 and HW12 worked, and a practice quiz of 13 new problems and 12 True/False
+  checks. There is no "What was actually asked" section yet: add one after the quiz, as on the Quiz 2 page. The announcement gave
+  no date, length or allowed materials; the page says "see the course page".
+  **The HW11 and HW12 answers are this site's own** (titled `Answer (worked here: no official key yet)`): no `HW11_SOL` or
+  `HW12_SOL` was in `Notes/ECE 310/homework/` on Dec 1. When keys appear, compare, retitle the answers and fix the Sources line.
+  Three readings to re-check then: HW12 #2(c) (the page gives the symmetry answer, (i) and (ii), first, and then a stricter (i)
+  with its reason); HW12 #2(a), where "type-1/type-2" is read as an older two-type naming (the 2019 notes in `suppliment/` speak of
+  an "antisymmetric design with Type 2 generalized linear phase"); and the jump at $5\pi/6$ in the HW12 #2 plot, which the handout
+  does not label and which follows from the slope.
+  **Figures:** 7 from `tools/figs_quiz3.py` (`python3 -B tools/figs_quiz3.py OUTDIR [PAGE.md]`; with a page argument it replaces
+  the marker lines `<!-- fig:NAME -->` of that page in place; it imports the drawing helpers from `figs_l24_27.py`, so keep both
+  files). The two phase plots are computed from actual filters. Each figure was rendered (light palette) and looked at.
+  **Checks:** `python3 -B tools/verify_quiz3.py` recomputes every number on the page (159 checks, numpy only, ends with ALL OK);
+  `tools/check.py` passes on all 181 pages (5,310 links and anchors, 21,961 KaTeX expressions). `npx quartz build` was not run.
+  New tag: `quiz-3`.
+  **Updated:** exams hub, home page, homework index (new HW12 row; HW11 and HW12 point to the Quiz 3 page), `homework/hw11.md` (the
+  "open homework" notice became a pointer to the answers; the page keeps the methods), the Unit 5 and Unit 6 indexes, and the
+  `exam` callouts of `window-method`, `glp-filter-types`, `generalized-linear-phase`, `direct-form-structures`,
+  `filter-specifications`. HW11's answers and HW12 have no walkthrough page of their own: they live on the quiz page, as HW7 does
+  on `quiz-2.md`.
 - **Build 9 (Nov 22): the completed Lecture 27 slides, Lectures 28–30.** Sources, all read page by page (the handwritten pages as
   images): `lecture/Lecture 27/ECE_310_Complete_Slides_Lecture_27.pdf` (14 pages); for Lectures 28 and 29 the typeset notes, the
   blank slides and the completed slides (29 and 15 pages); for Lecture 30 the notes (4 pages) and the blank slides (21 pages):
@@ -188,7 +211,9 @@ as targets) and compiles every equation with KaTeX in strict mode. Run it before
   FA2025, Do & Snyder, added Nov 1 with hand-written SVG figures and a numerically reconstructed #8), typed with folded solutions.
   Quiz 2 (`exams/quiz-2.md`, Oct 2026): a review page for HW5–HW7 / Lectures 13–18 with a formula box, HW7 worked against the
   official key, a one-section summary of Lecture 18 (ideal D/A) and a practice quiz; numbers in `verify/Q2_numbers.py`, figures in `verify/Q2_figs.py`.
-- **Homework walkthroughs** HW1–HW6, HW8 and HW9 (HW7 is worked on `exams/quiz-2.md`). HW9's page is `draft: true` until its Oct 30, 11:59 pm due date; run `python3 tools/hw9_release.py` after that (`--dry-run` to preview) to publish it and restore its links.
+  Quiz 3 (`exams/quiz-3.md`, Dec 2026): the same kind of page for HW10–HW12 / Lectures 25–29 (Build 10 below); numbers in
+  `tools/verify_quiz3.py`, figures in `tools/figs_quiz3.py`.
+- **Homework walkthroughs** HW1–HW6, HW8 and HW9 (HW7 is worked on `exams/quiz-2.md`, HW11 and HW12 on `exams/quiz-3.md`). HW9's page is `draft: true` until its Oct 30, 11:59 pm due date; run `python3 tools/hw9_release.py` after that (`--dry-run` to preview) to publish it and restore its links.
 - A **toolkit** (complex numbers, geometric series, signal transformations, factoring and long division, errata in the course
   materials) and **supplements** (Singer–Munson notes reading guide, notation, course summary, transform tables, the demo notebooks).
 - **Interactive**: convolution explorer, pole-zero & ROC explorer, difference-equation simulator, frequency-response explorer, sampling explorer, Python

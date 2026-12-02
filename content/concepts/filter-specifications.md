@@ -88,7 +88,7 @@ The filter in the figure above is the simplest practical design, the ideal sinc 
 > - The stopband attenuation is the worst (highest) point of the stopband, not its average.
 
 > [!exam] So far
-> [[homework/hw11|HW11]] #1 is Example 1 with two new scenarios. No past midterm on this site covers filter specifications; it is post-Midterm 2 material for the final.
+> [[homework/hw11|HW11]] #1 is Example 1 with two new scenarios (worked on the [[exams/quiz-3|Quiz 3 review]]). No past midterm on this site covers filter specifications; it is post-Midterm 2 material for the final.
 
 **Where it appears:** [[6-filter-design/27-practical-filter-design|Lecture 27]] §2 (Figure 2, slides 6–8, Example 1) · [[homework/hw11|HW11]] #1.
 

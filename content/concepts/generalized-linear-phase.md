@@ -129,7 +129,7 @@ A phase plot of a GLP filter gives away most of the filter. The slope gives the 
 > - The delay is $\frac{N-1}{2}$ samples, a half-integer when $N$ is even. That is fine: a delay of $\frac32$ samples is a statement about the phase slope ([[concepts/group-delay|group delay]]).
 
 > [!exam] After Midterm 2
-> Post-Midterm 2 material. HW12 #1 asks, for each of six sequences, whether it is GLP and "whether it is also a linear phase filter"; HW12 #2 gives a phase plot and asks for the type, the length, low-pass or high-pass, and $H_d(\frac\pi2)$. Midterm 2 versions of the same skill, with the amplitude and the $\pi$ jumps: [[exams/midterm-2/practice-exam|practice midterm]] #4, [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #3, family [[problems/magnitude-phase-and-group-delay|magnitude, phase and group delay]].
+> Post-Midterm 2 material. HW12 #1 asks, for each of six sequences, whether it is GLP and "whether it is also a linear phase filter"; HW12 #2 gives a phase plot and asks for the type, the length, low-pass or high-pass, and $H_d(\frac\pi2)$. Both are worked on the [[exams/quiz-3|Quiz 3 review]]. Midterm 2 versions of the same skill, with the amplitude and the $\pi$ jumps: [[exams/midterm-2/practice-exam|practice midterm]] #4, [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #3, family [[problems/magnitude-phase-and-group-delay|magnitude, phase and group delay]].
 
 **Where it appears:** [[6-filter-design/28-fir-filter-design|Lecture 28]] §2.5–3 (eqs. 15–23, slides 25–27, Example 3) · HW12 #1–#2.
 

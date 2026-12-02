@@ -60,13 +60,14 @@ Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Sny
 *Lectures: [[6-filter-design/27-practical-filter-design|27]] · [[6-filter-design/28-fir-filter-design|28]] · [[6-filter-design/29-window-method-for-fir-filter-design|29]] · [[6-filter-design/30-downsampling-and-decimation|30]]*
 
 ### Practice
-[[problems/index|Problem families]] (18) · [[homework/index|Homework]] (HW7: [[exams/quiz-2|Quiz 2]]) · [[demos/practice-drills|Practice drills]] · [[demos/index|Demos]]
+[[problems/index|Problem families]] (18) · [[homework/index|Homework]] (HW7: [[exams/quiz-2|Quiz 2]]; HW11–HW12: [[exams/quiz-3|Quiz 3]]) · [[demos/practice-drills|Practice drills]] · [[demos/index|Demos]]
 
 ### Exams
 [[exams/index|Exams hub]]
 - **Midterm 1** (L1–11, Sep 30): [[exams/midterm-1/index|review guide]] · [[exams/midterm-1/cheat-sheet|cheat sheet]] · [[exams/midterm-1/true-false-bank|T/F]] and [[exams/midterm-1/system-property-bank|system-property]] banks · [[exams/midterm-1/past-exams/index|past exams]]
 - **Quiz 2** (L13–18): [[exams/quiz-2|review]]
 - **Midterm 2** (Units 3–5, L13–23, **Wed Nov 4, 7–9 pm**): [[exams/midterm-2/index|review guide]] · [[exams/midterm-2/practice-exam|practice midterm]] · [[exams/midterm-2/true-false-bank|T/F bank]] · [[exams/midterm-2/past-exams/index|past exams]]
+- **Quiz 3** (L25–29, HW10–12): [[exams/quiz-3|review]]
 - **Final exam:** expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content (HW10–HW13), as announced in lecture on Nov 9: [[exams/index|exams hub]]
 
 ### Reference
@@ -121,7 +122,7 @@ Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Sny
 > [!success]- Answer
 > Folded solution.
 
-*Status (Nov 22, 2026): Lectures 1–30. New since Midterm 2 (Nov 4): [[concepts/short-time-fourier-transform|STFT]] (bonus), [[concepts/fast-fourier-transform|FFT]], [[concepts/butterfly-diagram|butterfly diagrams]], [[concepts/fast-convolution|fast convolution]], and [[6-filter-design/index|Unit 6 · Filter design]]: Lecture 27 (now compared with the completed slides), [[6-filter-design/28-fir-filter-design|Lecture 28]] (linear-phase FIR filters), [[6-filter-design/29-window-method-for-fir-filter-design|Lecture 29]] (window method) and [[6-filter-design/30-downsampling-and-decimation|Lecture 30]] (downsampling and decimation; written from the notes and the blank slides, so its examples are worked on the site and marked as such). The lecture recordings stop at Nov 9: Lectures 28–30 have no `lecture` callouts. Walkthrough [[homework/hw10|HW10]] (matches the official key); [[homework/hw11|HW11]] as a study guide without answers; no page for HW12.*
+*Status (Dec 1, 2026): Lectures 1–30. New since Midterm 2 (Nov 4): [[concepts/short-time-fourier-transform|STFT]] (bonus), [[concepts/fast-fourier-transform|FFT]], [[concepts/butterfly-diagram|butterfly diagrams]], [[concepts/fast-convolution|fast convolution]], and [[6-filter-design/index|Unit 6 · Filter design]]: Lecture 27 (now compared with the completed slides), [[6-filter-design/28-fir-filter-design|Lecture 28]] (linear-phase FIR filters), [[6-filter-design/29-window-method-for-fir-filter-design|Lecture 29]] (window method) and [[6-filter-design/30-downsampling-and-decimation|Lecture 30]] (downsampling and decimation; written from the notes and the blank slides, so its examples are worked on the site and marked as such). The lecture recordings stop at Nov 9: Lectures 28–30 have no `lecture` callouts. Walkthrough [[homework/hw10|HW10]] (matches the official key); HW11 and HW12 are worked on the [[exams/quiz-3|Quiz 3 review]] (this site's answers; no official key yet), next to a practice quiz for Lectures 25–29.*
 
 ### Sources for this page
 Snyder, ECE 310 notes and slides L1–30 (Fall 2026); lecture recordings Oct 2 – Nov 9 (condensed; none available for Lectures 28–30); notation supplement; exam cover pages.

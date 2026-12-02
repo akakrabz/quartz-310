@@ -56,7 +56,7 @@ tags: [filter-design]
 > - **Downsampling:** $y[n]=x[Dn]$ ↔ $Y_d(\omega)=\frac1D\sum_{k=0}^{D-1}X_d\big(\frac{\omega-2\pi k}{D}\big)$. **Decimator:** low-pass with cutoff $\frac\pi D$, then $\downarrow D$.
 
 > [!exam] Final exam
-> Announced Nov 9: the final is expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content, which is HW10–HW13: the FFT and fast convolution ([[5-dft-and-fft/index|Unit 5]]), this unit and multirate. Practice so far: [[homework/hw11|HW11]] (Lecture 27) and HW12 (Lectures 28–29: generalized linear phase, window method; no page on this site).
+> Announced Nov 9: the final is expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content, which is HW10–HW13: the FFT and fast convolution ([[5-dft-and-fft/index|Unit 5]]), this unit and multirate. Practice so far: [[homework/hw11|HW11]] (Lecture 27) and HW12 (Lectures 28–29: generalized linear phase, window method). Both are worked, with a practice quiz, on the [[exams/quiz-3|Quiz 3 review]].
 
 ## Related
 [[5-dft-and-fft/index|Unit 5]] · [[concepts/frequency-response|frequency response]] · [[concepts/magnitude-and-phase-response|magnitude and phase response]] · [[concepts/sampling|sampling]] · [[concepts/aliasing|aliasing]] · [[concepts/index|Concepts]] · [[exams/index|Exams]]
