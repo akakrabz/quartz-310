@@ -916,7 +916,7 @@ def fig_decimation_example2():
                    left=[(0.5, "1/2")])
     F.text(340, 390, "all panels: −π ≤ ω ≤ π; dashed outline: the anti-aliasing filter", size=11, c=MUTED)
     return F.html(
-        "<strong>Example 2 (Lecture 30, slides 13–15; worked and computed here, the slides are not yet annotated).</strong> "
+        "<strong>Example 2 (Lecture 30, slides 13–15: the instructor's ink, recomputed).</strong> "
         "Top row, D = 3: the filter with cutoff π/3 cuts the trapezoid where it has fallen to 2/3; downsampling stretches "
         "the result by 3 and lowers it to 1/3, so it fills −π to π exactly, ending at 2/9. Bottom left: without the filter "
         "the stretched edge would reach 3π/2, wrap around and add to the spectrum between π/2 and π (red), up to 4/9. "

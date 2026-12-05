@@ -1,10 +1,10 @@
 ---
 title: "Unit 6 · Filter design"
-description: "Lectures 27–29: ideal filters and why they are unattainable, filter specifications, direct forms; linear-phase FIR filters and their four types; the window method and how to get high-pass, band-pass and band-stop filters from a low-pass design. Lecture 30 (downsampling and decimation), the start of the multirate part, is filed here too."
+description: "Lectures 27–29: ideal filters and why they are unattainable, filter specifications, direct forms; linear-phase FIR filters and their four types; the window method and how to get high-pass, band-pass and band-stop filters from a low-pass design."
 tags: [filter-design]
 ---
 
-*Unit 6 · Lectures 27 (Mon Nov 9) to 29 (Mon Nov 16), plus Lecture 30 (Nov 18 and 20) · prev: [[5-dft-and-fft/index|Unit 5]] · on Nov 9 the instructor planned Lectures 27–29 for filter design, then a last unit on multirate signal processing; Lecture 30 opens that unit and is kept in this folder for now · all of it is after Midterm 2*
+*Unit 6 · Lectures 27 (Mon Nov 9) to 29 (Mon Nov 16) · prev: [[5-dft-and-fft/index|Unit 5]] · next: [[7-multirate/index|Unit 7]] · on Nov 9 the instructor planned Lectures 27–29 for filter design, then a last unit on multirate signal processing · all of it is after Midterm 2*
 
 - So far "filter" meant any LTI system we happened to analyse. Now the direction is reversed: given what should pass and what should be removed, **design** the system.
 - The ideal answer, a box in frequency, is a sinc in time: endless, two-sided, not summable. Every real filter is an approximation, and the unit's vocabulary (ripple, attenuation, transition band) measures how good the approximation is.
@@ -28,12 +28,7 @@ tags: [filter-design]
 | [[concepts/fir-and-iir\|FIR and IIR]] (Unit 1) | the two families every design falls into; FIR: no feedback, always stable |
 | [[concepts/block-diagram\|Block diagram]] (Unit 1) | Lecture 5's delay, gain and adder blocks; direct form I in box notation |
 
-**Digital rate conversion (Lecture 30, start of the multirate part):**
-
-| topic | one line |
-|---|---|
-| [[concepts/downsampling\|Downsampling]] | $y[n]=x[Dn]$; rate $\frac{f_s}{D}$; $Y_d(\omega)=\frac1D\sum_{k=0}^{D-1}X_d\big(\frac{\omega-2\pi k}{D}\big)$: stretch by $D$, height $\frac1D$; no aliasing iff $\omega_{max}\le\frac\pi D$ |
-| [[concepts/decimation\|Decimation]] | anti-aliasing low-pass with cutoff $\frac\pi D$ **before** the downsampler; output $\frac1DX_d(\frac\omega D)$ on $[-\pi,\pi]$ |
+**Next:** digital rate conversion and practical A/D and D/A conversion, Lectures 30–32: [[7-multirate/index|Unit 7 · Multirate and practical conversion]].
 
 ## Lectures
 
@@ -42,7 +37,6 @@ tags: [filter-design]
 | 27 | [[6-filter-design/27-practical-filter-design\|Practical filter design]] | Mon Nov 9: ideal filters and their three problems; specifications of a practical filter; choosing a filter for a scenario; direct form I and II (direct form II and Example 2: announced for Nov 11, in ink in the completed slides) |
 | 28 | [[6-filter-design/28-fir-filter-design\|FIR filter design]] | Nov 11 and 13: why linear phase; truncating vs. shifting the sinc; Types I–IV; amplitude response; linear phase vs. generalized linear phase |
 | 29 | [[6-filter-design/29-window-method-for-fir-filter-design\|Window method for FIR filter design]] | Mon Nov 16: three steps; five windows and their tradeoff; high-pass, band-pass and band-stop from a low-pass design |
-| 30 | [[6-filter-design/30-downsampling-and-decimation\|Downsampling and decimation]] | Nov 18 and 20: digital rate conversion; $x[Dn]$ in time and in frequency; anti-aliasing filter and decimator (from the notes and blank slides) |
 
 > [!key] The unit on one card
 > - **Ideal low-pass:** $H_{lpf}(\omega)=1$ for $\lvert\omega\rvert\le\omega_c$, else 0 ↔ $h_{lpf}[n]=\frac{\sin(\omega_cn)}{\pi n}=\frac{\omega_c}{\pi}\mathrm{sinc}(\omega_cn)$. Infinite with no LCCDE, non-causal, not BIBO stable.
@@ -53,13 +47,12 @@ tags: [filter-design]
 > - **Strict vs. generalized linear phase:** $\angle H_d=-\alpha\omega$ exactly, vs. $-\alpha\omega+\beta(\omega)$ with a $\frac\pi2$ offset (Types III, IV) and $\pi$ jumps where the amplitude changes sign.
 > - **Window method:** $h[n]=d[n-\alpha]\,w[n]$, $0\le n\le N-1$. Low-pass: $d[n]=\frac{\sin(\omega_cn)}{\pi n}$. Rectangular: narrowest transition, about $-21$ dB; Hamming $0.54-0.46\cos\frac{2\pi n}{N-1}$: about $-53$ dB. Larger $N$: narrower transition, same attenuation.
 > - **From a low-pass:** high-pass $\delta[n]-d_{lpf}[n]$ ($N$ odd) or $(-1)^n\tilde d_{lpf}[n]$ with cutoff $\pi-\omega_c$; band-pass $2\cos(\omega_0n)\,d_{lpf}[n]$, $\omega_0=\frac{\omega_u+\omega_l}{2}$, $\omega_c=\frac{\omega_u-\omega_l}{2}$; band-stop $\delta[n]-d_{bpf}[n]$ ($N$ odd).
-> - **Downsampling:** $y[n]=x[Dn]$ ↔ $Y_d(\omega)=\frac1D\sum_{k=0}^{D-1}X_d\big(\frac{\omega-2\pi k}{D}\big)$. **Decimator:** low-pass with cutoff $\frac\pi D$, then $\downarrow D$.
 
 > [!exam] Final exam
-> Announced Nov 9: the final is expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content, which is HW10–HW13: the FFT and fast convolution ([[5-dft-and-fft/index|Unit 5]]), this unit and multirate. Practice so far: [[homework/hw11|HW11]] (Lecture 27) and HW12 (Lectures 28–29: generalized linear phase, window method). Both are worked, with a practice quiz, on the [[exams/quiz-3|Quiz 3 review]].
+> Announced Nov 9: the final is expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content, which is HW10–HW13: the FFT and fast convolution ([[5-dft-and-fft/index|Unit 5]]), this unit and [[7-multirate/index|multirate]]. Practice so far: [[homework/hw11|HW11]] (Lecture 27) and HW12 (Lectures 28–29: generalized linear phase, window method). Both are worked, with a practice quiz, on the [[exams/quiz-3|Quiz 3 review]].
 
 ## Related
 [[5-dft-and-fft/index|Unit 5]] · [[concepts/frequency-response|frequency response]] · [[concepts/magnitude-and-phase-response|magnitude and phase response]] · [[concepts/sampling|sampling]] · [[concepts/aliasing|aliasing]] · [[concepts/index|Concepts]] · [[exams/index|Exams]]
 
 ### Sources for this page
-Snyder, ECE 310 Lecture 27–30 notes and slides (Nov 9–20, 2026; completed slides for Lectures 27–29, blank slides for Lecture 30); lecture recording Nov 9 (condensed); no recordings were available for Nov 11–20.
+Snyder, ECE 310 Lecture 27–29 notes and slides (Nov 9–16, 2026; completed slides for all three); lecture recording Nov 9 (condensed); no recordings were available for Nov 11–16.

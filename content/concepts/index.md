@@ -1,10 +1,10 @@
 ---
 title: "Concepts · topic map"
-description: "The topic map of ECE 310: 66 topic pages (Units 1–6 and the start of multirate), one per idea, each with definitions, key equations, worked examples, figures, traps and the exam problems that use it. The primary study pages."
+description: "The topic map of ECE 310: 71 topic pages (Units 1–7), one per idea, each with definitions, key equations, worked examples, figures, traps and the exam problems that use it. The primary study pages."
 tags: [concept]
 ---
 
-*Concepts (topic pages) · 66 pages, one idea each · the primary study pages: definitions, key equations, worked examples (folded answers), figures, traps, exam problems · lectures: [[index|home]] · [[concepts/concept-map.canvas|concept map]] (Units 1–2) · graph view, top right*
+*Concepts (topic pages) · 71 pages, one idea each · the primary study pages: definitions, key equations, worked examples (folded answers), figures, traps, exam problems · lectures: [[index|home]] · [[concepts/concept-map.canvas|concept map]] (Units 1–2) · graph view, top right*
 
 Each topic page absorbs what the lectures said about it: the notes' definitions and equations (with lecture and equation numbers), the worked examples, the figures and the recipe. The lecture pages only say what each lecture covered and point here. Study a topic here, then its problem family.
 
@@ -108,11 +108,20 @@ Each topic page absorbs what the lectures said about it: the notes' definitions 
 - [[concepts/window-method|Window method]]: $h[n]=d[n-\alpha]\,w[n]$; rectangular: narrowest transition, about $-21$ dB; Hamming: about $-53$ dB, wider transition; larger $N$ narrows the transition only.
 - [[concepts/filter-transformations|High-pass, band-pass and band-stop from a low-pass design]]: $\delta[n]-d_{lpf}[n]$ (odd $N$) or $(-1)^n\tilde d_{lpf}[n]$; $2\cos(\omega_0n)\,d_{lpf}[n]$; $\delta[n]-d_{bpf}[n]$.
 
-## Digital rate conversion (Lecture 30 onward, after Midterm 2)
+## Unit 7 · Multirate and practical conversion (Lectures 30–32, after Midterm 2)
+
+### Digital rate conversion (Lectures 30–31)
 - [[concepts/downsampling|Downsampling]]: $y[n]=x[Dn]$, rate $\frac{f_s}{D}$; $Y_d(\omega)=\frac1D\sum_{k=0}^{D-1}X_d\big(\frac{\omega-2\pi k}{D}\big)$: stretched by $D$, height $\frac1D$; no aliasing iff $\omega_{max}\le\frac\pi D$.
 - [[concepts/decimation|Decimation]]: anti-aliasing low-pass with cutoff $\frac\pi D$ before the downsampler; output $\frac1DX_d(\frac\omega D)$ on $[-\pi,\pi]$.
+- [[concepts/upsampling|Upsampling]]: $U-1$ zeros after each sample, rate $Uf_s$; $Y_d(\omega)=X_d(U\omega)$: squeezed by $U$, same height, $U-1$ images.
+- [[concepts/interpolator|Interpolation filter and interpolator]]: low-pass with cutoff $\frac\pi U$ and gain $U$ after the upsampler; $h_U[n]=\frac{\sin(\pi n/U)}{\pi n/U}$ leaves the original samples unchanged.
+- [[concepts/rate-conversion|Rate conversion by U/D]]: $\uparrow U$, one low-pass with gain $U$ and cutoff $\min\{\frac\pi U,\frac\pi D\}$, $\downarrow D$; interpolate first; new period $\frac DUT$.
+
+### Practical A/D and D/A (Lecture 32)
+- [[concepts/sample-and-hold-and-quantization|Sample-and-hold and quantization]]: a switch and a capacitor sample; $2^b$ levels, error at most $\frac\Delta2$ (ignored in this course).
+- [[concepts/zero-order-hold|Zero-order hold, compensation filter, upsampled D/A]]: $G_{zoh}=Te^{-j\Omega T/2}\mathrm{sinc}(\frac{\Omega T}{2})$, droop and images; $H_r=\frac{1}{\mathrm{sinc}(\Omega T/2)}$ on $\lvert\Omega\rvert\lt\frac\pi T$; transition room $\frac{2\pi}{T}(U-1)$ after upsampling by $U$.
 
 Most tested: [[exams/midterm-1/index|Midterm 1 review guide]] · [[exams/midterm-2/index|Midterm 2 overview]] · [[problems/index|problem families]].
 
 ### Sources for this page
-Snyder, Lectures 1–30 notes (Fall 2026); [[supplements/course-summary|course summary]]; [[exams/midterm-1/past-exams/index|past Midterm 1]] and [[exams/midterm-2/past-exams/index|Midterm 2]] exams.
+Snyder, Lectures 1–32 notes (Fall 2026); [[supplements/course-summary|course summary]]; [[exams/midterm-1/past-exams/index|past Midterm 1]] and [[exams/midterm-2/past-exams/index|Midterm 2]] exams.

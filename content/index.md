@@ -51,13 +51,18 @@ Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Sny
 
 *Lectures: [[5-dft-and-fft/20-discrete-fourier-transform|20]] · [[5-dft-and-fft/21-dft-properties|21]] · [[5-dft-and-fft/22-spectral-analysis|22]] · [[5-dft-and-fft/23-spectral-analysis-and-window-functions|23]] · [[5-dft-and-fft/24-short-time-fourier-transform-and-spectrograms|24]] (not tested) · [[5-dft-and-fft/25-fast-fourier-transform|25]] · [[5-dft-and-fft/26-fast-convolution-via-the-dft|26]]*
 
-### [[6-filter-design/index|Unit 6 · Filter design]] — Lectures 27–29, and Lecture 30 on downsampling
+### [[6-filter-design/index|Unit 6 · Filter design]] — Lectures 27–29
 - **Practical filters:** [[concepts/ideal-filters|ideal filters]] · [[concepts/filter-specifications|filter specifications]] · [[concepts/direct-form-structures|direct form I and II]]
 - **Linear-phase FIR filters:** [[concepts/linear-phase-fir-filters|shift, then truncate]] · [[concepts/glp-filter-types|the four types]] · [[concepts/generalized-linear-phase|generalized linear phase]]
 - **Window method:** [[concepts/window-method|window method]] · [[concepts/filter-transformations|high-pass, band-pass and band-stop from a low-pass]]
-- **Digital rate conversion** (Lecture 30, the start of the multirate part): [[concepts/downsampling|downsampling]] · [[concepts/decimation|decimation]]
 
-*Lectures: [[6-filter-design/27-practical-filter-design|27]] · [[6-filter-design/28-fir-filter-design|28]] · [[6-filter-design/29-window-method-for-fir-filter-design|29]] · [[6-filter-design/30-downsampling-and-decimation|30]]*
+*Lectures: [[6-filter-design/27-practical-filter-design|27]] · [[6-filter-design/28-fir-filter-design|28]] · [[6-filter-design/29-window-method-for-fir-filter-design|29]]*
+
+### [[7-multirate/index|Unit 7 · Multirate and practical conversion]] — Lectures 30–32
+- **Digital rate conversion:** [[concepts/downsampling|downsampling]] · [[concepts/decimation|decimation]] · [[concepts/upsampling|upsampling]] · [[concepts/interpolator|interpolator]] · [[concepts/rate-conversion|rate conversion by U/D]]
+- **Practical A/D and D/A:** [[concepts/sample-and-hold-and-quantization|sample-and-hold and quantization]] · [[concepts/zero-order-hold|zero-order hold, compensation filter, upsampled D/A]]
+
+*Lectures: [[7-multirate/30-downsampling-and-decimation|30]] · [[7-multirate/31-upsampling-and-interpolation|31]] · [[7-multirate/32-practical-sampling-and-reconstruction|32]] (the last content lecture)*
 
 ### Practice
 [[problems/index|Problem families]] (18) · [[homework/index|Homework]] (HW7: [[exams/quiz-2|Quiz 2]]; HW11–HW12: [[exams/quiz-3|Quiz 3]]) · [[demos/practice-drills|Practice drills]] · [[demos/index|Demos]]
@@ -122,7 +127,7 @@ Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Sny
 > [!success]- Answer
 > Folded solution.
 
-*Status (Dec 1, 2026): Lectures 1–30. New since Midterm 2 (Nov 4): [[concepts/short-time-fourier-transform|STFT]] (bonus), [[concepts/fast-fourier-transform|FFT]], [[concepts/butterfly-diagram|butterfly diagrams]], [[concepts/fast-convolution|fast convolution]], and [[6-filter-design/index|Unit 6 · Filter design]]: Lecture 27 (now compared with the completed slides), [[6-filter-design/28-fir-filter-design|Lecture 28]] (linear-phase FIR filters), [[6-filter-design/29-window-method-for-fir-filter-design|Lecture 29]] (window method) and [[6-filter-design/30-downsampling-and-decimation|Lecture 30]] (downsampling and decimation; written from the notes and the blank slides, so its examples are worked on the site and marked as such). The lecture recordings stop at Nov 9: Lectures 28–30 have no `lecture` callouts. Walkthrough [[homework/hw10|HW10]] (matches the official key); HW11 and HW12 are worked on the [[exams/quiz-3|Quiz 3 review]] (this site's answers; no official key yet), next to a practice quiz for Lectures 25–29.*
+*Status (Dec 5, 2026): Lectures 1–32, all the content lectures of the course. New since Midterm 2 (Nov 4): [[concepts/short-time-fourier-transform|STFT]] (bonus), [[concepts/fast-fourier-transform|FFT]], [[concepts/butterfly-diagram|butterfly diagrams]], [[concepts/fast-convolution|fast convolution]], and [[6-filter-design/index|Unit 6 · Filter design]]: Lecture 27 (now compared with the completed slides), [[6-filter-design/28-fir-filter-design|Lecture 28]] (linear-phase FIR filters), [[6-filter-design/29-window-method-for-fir-filter-design|Lecture 29]] (window method); and [[7-multirate/index|Unit 7 · Multirate and practical conversion]]: [[7-multirate/30-downsampling-and-decimation|Lecture 30]] (downsampling and decimation, now with the instructor's ink), [[7-multirate/31-upsampling-and-interpolation|Lecture 31]] (upsampling, interpolation, rate conversion by U/D) and [[7-multirate/32-practical-sampling-and-reconstruction|Lecture 32]] (practical A/D and D/A, the zero-order hold; written from the notes and the blank slides, so its two slide questions are worked on the site). The lecture recordings stop at Nov 9: Lectures 28–32 have no `lecture` callouts. Walkthrough [[homework/hw10|HW10]] (matches the official key); HW11 and HW12 are worked on the [[exams/quiz-3|Quiz 3 review]] (this site's answers; no official key yet), next to a practice quiz for Lectures 25–29.*
 
 ### Sources for this page
-Snyder, ECE 310 notes and slides L1–30 (Fall 2026); lecture recordings Oct 2 – Nov 9 (condensed; none available for Lectures 28–30); notation supplement; exam cover pages.
+Snyder, ECE 310 notes and slides L1–32 (Fall 2026); lecture recordings Oct 2 – Nov 9 (condensed; none available for Lectures 28–32); notation supplement; exam cover pages.

@@ -93,7 +93,11 @@ Slips that change a number, sign, label or definition; the site's pages use the 
 | L29 notes §2.2 | $\frac{\sin(\pi n)}{\pi n}$ "is zero for all $n$ except $n$ where it will evaluate to one" | except $n=0$ | "$=0$" dropped. |
 | L29 notes §2.4 | a band-pass filter "with the same choices of $\omega_l$ and $\omega_l$" | $\omega_l$ and $\omega_u$ | Typo. |
 | L29 slide 10 (ink, second version) | "$D_{hpf}(\omega)=D_{lpf}(\omega-\pi)$", $d_{hpf}[n]=(-1)^nd_{lpf}[n]$, on a slide whose low-pass filter has cutoff $\omega_c$ | the low-pass filter in this line needs the cutoff $\pi-\omega_c$ (the notes' $\tilde d_{lpf}$, §2.2) | A box of half-width $\omega_c$ moved to $\pi$ is a high-pass filter with cutoff $\pi-\omega_c$. See [[concepts/filter-transformations\|filters from a low-pass design]] §3. |
-| L30 slide 14 | part label "(a) Sketch $Y_d(\omega)$" | (b) | Slide 13 is part (a), slide 15 part (c). See [[concepts/decimation\|decimation]]. |
+| L30 slide 14 | part label "(a) Sketch $Y_d(\omega)$" | (b) | Slide 13 is part (a), slide 15 part (c); the ink on the completed slides corrects it. See [[concepts/decimation\|decimation]]. |
+| L31 notes §1.3 | the interpolation filter resembles "the anti-aliasing filter from lecture 29" | Lecture 30 | Cross-reference. See [[concepts/interpolator\|interpolator]]. |
+| L32 notes §1, §2 | ideal A/D "from lecture 18", ideal D/A "in lecture 19" | Lectures 17 and 18 (the slide decks' numbers, used on this site) | Cross-references. See [[concepts/zero-order-hold\|zero-order hold]]. |
+| L32 slide 9 | "For ideal D/A conversion, $g(t)=\mathrm{sinc}(\pi t)$" | $g(t)=\mathrm{sinc}\big(\frac{\pi t}{T}\big)$ | The period is missing; slide 6 has it right. See [[concepts/zero-order-hold\|zero-order hold]]. |
+| L32 slides 11, 14, 15 | frequency axes labelled $\omega$ | $\Omega$ | The ticks are $\pm\frac\pi T$, $\pm\frac{2\pi}{T}$: analog frequency in rad/s. |
 
 ## Homework solutions
 
@@ -134,6 +138,7 @@ Slips that change a number, sign, label or definition; the site's pages use the 
 - **Lecture 28: "linear-phase" types and "GLP" types.** The notes call Types I–IV the four linear-phase filter types, the slides the four generalized linear phase (GLP) types. They are the same four; only Type I and II filters whose amplitude keeps its sign have strictly linear phase. See [[concepts/generalized-linear-phase|generalized linear phase]].
 - **Lecture 29 slide 12 (ink), option 2: "Modulate a band-pass filter by $\pi$".** One of three "options to consider" for a band-stop filter. Taken literally, $(-1)^n$ times a band-pass filter is another band-pass filter, with passband $[\pi-\omega_u,\pi-\omega_l]$; options 1 and 3 do give the band-stop filter. See [[concepts/filter-transformations|filters from a low-pass design]] §6.
 - **Lecture 30: "decimation".** The notes' §2.1 uses the word for downsampling itself; slide 12 calls the anti-aliasing filter followed by the downsampler a decimator. See [[concepts/decimation|decimation]].
+- **Lecture 32 slide 12: "$X_a(\Omega)=X_r(\Omega)H_r(\Omega)$".** The last line drops the factor $e^{-j\Omega T/2}$ of $G_{zoh}$, and the notes say why it stays: removing it would need a non-causal filter. The compensated output is $x_a(t-\frac T2)$. See [[concepts/zero-order-hold|zero-order hold]].
 - **Lecture 30 notes, Figure 3(b).** The caption gives the anti-aliasing cutoff as $\frac\pi5$; the plotted filter is a practical one whose response already falls near $0.14\pi$. An ideal filter with cutoff $\frac\pi5$ cuts the triangle at height 0.6, as on [[concepts/decimation|decimation]] §4.
 
 ### Sources for this page

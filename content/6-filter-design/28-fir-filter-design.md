@@ -27,7 +27,7 @@ lecture: 28
 - Example 2 (slide 24), choose coefficients for a high-pass filter: ink → [[concepts/glp-filter-types|the four types]] §5
 - Example 3 (slide 27), GLP or not, type, linear phase: (a), (b) in ink; (c), (d) worked on the site → [[concepts/generalized-linear-phase|generalized linear phase]] §3
 
-**Practice:** HW12 #1–#3 (was due Fri Nov 20; no page on this site) · [[exams/midterm-2/practice-exam|practice midterm]] #4 · [[problems/magnitude-phase-and-group-delay|magnitude, phase and group delay]]
+**Practice:** HW12 #1–#3, worked on the [[exams/quiz-3|Quiz 3 review]] · [[exams/midterm-2/practice-exam|practice midterm]] #4 · [[problems/magnitude-phase-and-group-delay|magnitude, phase and group delay]]
 
 ## Related
 [[6-filter-design/index|Unit 6]] · [[concepts/group-delay|group delay]] · [[concepts/magnitude-and-phase-response|magnitude and phase response]] · [[concepts/ideal-filters|ideal filters]] · [[concepts/index|Concepts]]

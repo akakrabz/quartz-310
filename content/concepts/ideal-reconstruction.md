@@ -2,7 +2,7 @@
 title: "Ideal reconstruction (ideal D/A conversion)"
 description: "Ideal D/A: reconstruction formula x_a(t) = Σ x[n] g(t − nT) as a convolution, ideal low-pass G_a(Ω) = T on |Ω| ≤ π/T, sinc interpolation, the slide-9 sketch; exact when f_s > 2B."
 tags: [concept, sampling, reconstruction, sinc, midterm-2]
-aliases: ["ideal reconstruction", "ideal D/A", "ideal D/A conversion", "ideal D/A converter", "D/A conversion", "digital-to-analog conversion", "ideal DAC", "D/C converter", "sinc interpolation", "reconstruction formula", "reconstruction filter", "interpolating pulse", "interpolation", "ideal low-pass reconstruction", "zero-order hold", "ZOH"]
+aliases: ["ideal reconstruction", "ideal D/A", "ideal D/A conversion", "ideal D/A converter", "D/A conversion", "digital-to-analog conversion", "ideal DAC", "D/C converter", "sinc interpolation", "reconstruction formula", "reconstruction filter", "interpolating pulse", "interpolation", "ideal low-pass reconstruction"]
 ---
 
 *Lecture 18 (Mon Oct 12, cont. Wed Oct 14) §1–2 · HW7 #4 ([[exams/quiz-2|Quiz 2 page]]) · [[homework/hw8|HW8]] #4 · family: [[problems/digital-filtering-of-analog-signals|Digital filtering of analog signals]]*
@@ -118,6 +118,8 @@ Not in Snyder's Lecture 18 notes; [[homework/hw8|HW8]] #4(a) (ungraded) and [[ex
 - Not ideal: $\lvert G_a\rvert$ droops in the band ($\frac{2T}{\pi}\approx0.64T$ at $\frac{\pi}{T}$) and passes images beyond $\frac{\pi}{T}$ ($\frac{2T}{3\pi}$ at $\frac{3\pi}{T}$); nulls only at $\frac{2\pi k}{T}$, $k\ne0$; delay $\frac T2$.
 - HW8 #4: $x[n]=\{-1,\ \underset{\uparrow}{0},\ 0,\ 3\}=-\delta[n+1]+3\delta[n-2]$. ZOH: $-1$ on $[-T,0)$, $3$ on $[2T,3T)$, $0$ elsewhere. Ideal: $-\mathrm{sinc}\!\left(\frac{\pi(t+T)}{T}\right)+3\,\mathrm{sinc}\!\left(\frac{\pi(t-2T)}{T}\right)$.
 
+Lecture 32 makes the zero-order hold the course's practical D/A converter and adds what this sketch leaves out: the analog compensation filter that undoes the droop and removes the images, and upsampling before the hold: [[concepts/zero-order-hold|zero-order hold D/A]].
+
 ## 6. Midterm 2 quick check
 
 > [!question] Q1 · values between samples
@@ -151,7 +153,7 @@ Not in Snyder's Lecture 18 notes; [[homework/hw8|HW8]] #4(a) (ungraded) and [[ex
 **Where it appears:** [[4-sampling-and-reconstruction/18-ideal-digital-to-analog-conversion|L18]] §1–2, [[4-sampling-and-reconstruction/19-aliasing|L19]]; HW7 #4 ([[exams/quiz-2|Quiz 2 page]]); [[homework/hw8|HW8]] #4; [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]]; [[exams/midterm-2/true-false-bank|T/F bank]].
 
 ## Related
-[[concepts/sampling|sampling]] · [[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/aliasing|aliasing]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[concepts/convolution|convolution]] · [[concepts/frequency-response|frequency response]]
+[[concepts/sampling|sampling]] · [[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/aliasing|aliasing]] · [[concepts/zero-order-hold|zero-order hold D/A]] · [[concepts/interpolator|interpolator]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[concepts/convolution|convolution]] · [[concepts/frequency-response|frequency response]]
 
 ### Sources for this page
 Snyder, Lecture 18 notes §1 (eqs. 1–14, Figures 1–3) and slides 4–9 of Oct 12 and 14, 2026 with the inked deck; HW8 #4 key; Singer–Munson §3.2; Midterm 2 keys cited; lecture recording Oct 14 (condensed).

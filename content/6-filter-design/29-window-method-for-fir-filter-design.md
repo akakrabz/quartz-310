@@ -5,7 +5,7 @@ tags: [lecture, filter-design]
 lecture: 29
 ---
 
-*Lecture 29 · Mon Nov 16, 2026 · "Window method for FIR filter design" · prev: [[6-filter-design/28-fir-filter-design|Lecture 28]] · next: [[6-filter-design/30-downsampling-and-decimation|Lecture 30]] · no recording available*
+*Lecture 29 · Mon Nov 16, 2026 · "Window method for FIR filter design" · prev: [[6-filter-design/28-fir-filter-design|Lecture 28]] · next: [[7-multirate/30-downsampling-and-decimation|Lecture 30]] · no recording available*
 
 > [!abstract] In one breath
 > - Window method: $d[n]$ from the inverse DTFT of the ideal response, $g[n]=d[n-\alpha]$, $h[n]=g[n]w[n]$.
@@ -27,7 +27,7 @@ lecture: 29
 - Example 1 (slide 9), length-31 high-pass filter by the window method: ink → [[concepts/filter-transformations|from a low-pass design]] §1
 - Example 2 (slide 13), length-25 band-pass filter for $\frac\pi4\le\lvert\omega\rvert\le\frac\pi2$: ink → [[concepts/filter-transformations|from a low-pass design]] §5
 
-**Practice:** HW12 #4–#5 (was due Fri Nov 20; no page on this site) · the worked examples and quick checks on the two topic pages
+**Practice:** HW12 #4–#5, worked on the [[exams/quiz-3|Quiz 3 review]] · the worked examples and quick checks on the two topic pages
 
 ## Related
 [[6-filter-design/index|Unit 6]] · [[concepts/window-functions|window functions]] · [[concepts/glp-filter-types|the four types]] · [[concepts/filter-specifications|filter specifications]] · [[concepts/index|Concepts]]

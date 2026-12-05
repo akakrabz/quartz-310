@@ -59,7 +59,7 @@ Mermaid diagram). The demos and drills are fully self-contained.
   `derivation` callouts, a `recipe` where there is one, at most one `trap` and one `exam` callout, a **Where it appears**
   line, `## Related` and `### Sources for this page`.
 - One thin pointer page per lecture in `content/<unit>/NN-slug.md`, in the unit folders `1-signals-and-systems/`, `2-z-transform/`,
-  `3-fourier-analysis/`, `4-sampling-and-reconstruction/`, `5-dft-and-fft/` and `6-filter-design/` (each with an `index.md` listing the unit's
+  `3-fourier-analysis/`, `4-sampling-and-reconstruction/`, `5-dft-and-fft/`, `6-filter-design/` and `7-multirate/` (each with an `index.md` listing the unit's
   topics first, then its lectures); frontmatter `title`, `description`, `tags`, `lecture`. A lecture page (≤ ~220 words) has the
   header line, an `abstract`, one `lecture` callout (≤ 70 words, not counted: how the professor framed the lecture and what he
   said to focus on), **What was covered** (the notes' sections, each pointing to its concept page), **Exercises from
@@ -94,7 +94,7 @@ Mermaid diagram). The demos and drills are fully self-contained.
   (Obsidian `%%…%%` comments are stripped by the build) and release with `python3 tools/hw6_release.py` (`--dry-run` to preview),
   which restores the text, updates the hub wording and removes the draft flag. HW6 was released this way on Oct 9/10; the script
   is the pattern for HW7 onward (rename the marker and the edit list).
-- A lecture without a recording (13, 28–30) gets no `lecture` callout, and nothing on its pages is attributed to what was said in
+- A lecture without a recording (13, 28–32) gets no `lecture` callout, and nothing on its pages is attributed to what was said in
   class: quote the notes and the handwriting on the completed slides ("ink") instead, and say so in the Sources line.
 - A slide example that has no instructor's ink (a blank slide, "try this out", "left as an exercise", or a lecture whose completed
   slides are not posted yet) is worked on the concept page, checked in the build's verify script, and its folded answer is titled
@@ -107,8 +107,38 @@ Mermaid diagram). The demos and drills are fully self-contained.
 as targets) and compiles every equation with KaTeX in strict mode. Run it before every push; every build has passed it (build 1: 90 pages,
 2,827 links, 12,321 equations).
 
-## 6. What's here (build 10, Dec 1, 2026 — Lectures 1–30, organised by topic, with the lecture recordings folded in)
+## 6. What's here (build 11, Dec 5, 2026 — Lectures 1–32, organised by topic, with the lecture recordings folded in)
 
+- **Build 11 (Dec 5): Lectures 30–32 complete, new Unit 7.** Sources, all read page by page (the handwriting as images):
+  `lecture/Lecture 30/ECE_310_Complete_Slides_Lecture_30.pdf` (25 pages, posted Dec 3); Lecture 31 notes (4 pages), blank and
+  completed slides (18 pages); Lecture 32 notes (5 pages) and blank slides (24 pages; no completed slides yet). No recordings;
+  no HW13 and no HW11/HW12 keys in `homework/` on Dec 5. Lecture 32 is the last content lecture.
+  **New unit folder `content/7-multirate/`** (index and Lectures 30–32). Lecture 30 was moved there from `6-filter-design/` with
+  `mv` (the old path no longer exists and every link was changed; `quartz.ts` needs nothing, the Explorer sorts by name). Unit 6
+  now covers Lectures 27–29.
+  **Lecture 30 against its ink:** slides 6, 7, 8 (Example 1), 10 and 13–15 (Example 2) agree with what the site had worked out on
+  Nov 22. Those answers are retitled `Answer (instructor's ink, written out)`; slide 10's example (D = 3, triangles with edges
+  ±π/4) is new on `downsampling`, with a figure; the slide-14 erratum notes the ink's correction; the `decimation-example2`
+  caption in `figs_l28_30.py` (and on the page) now says ink. Still the site's own: the camera and radar answer of slide 4.
+  **Five new concept pages:** `upsampling`, `interpolator`, `rate-conversion` (Lecture 31), `sample-and-hold-and-quantization`,
+  `zero-order-hold` (Lecture 32). Aliases moved to avoid clashes: "rate conversion" from `downsampling` to `rate-conversion`,
+  "zero-order hold" and "ZOH" from `ideal-reconstruction` to `zero-order-hold` (whose §5 now points on). Lecture pages 31 and 32;
+  updated: Unit 6 index, home page, concepts index (71 pages), exams hub (final, post-midterm third), errata (four rows, one
+  "read carefully" note), the Quiz 3 link to Lecture 30, the practice lines of Lectures 28 and 29 (HW12 is on the Quiz 3 page).
+  **Figures:** 14 new ones from `tools/figs_l31_32.py` (`python3 -B tools/figs_l31_32.py OUTDIR [PAGE.md ...]` writes them and
+  replaces the `<!-- fig:NAME -->` marker lines of the pages given; it imports `figs_l24_27.py` and `figs_l28_30.py`), each
+  rendered with the light palette and looked at. The domes of Lecture 31's examples are drawn as half-ellipses: the slides give
+  no formula, so only edges and centre heights are the lecture's.
+  **Checks:** `python3 -B tools/verify_l31_32.py` (93 checks, numpy only: eq. 12 on random sequences, a time-domain
+  interpolator and an up-3, filter, down-5 chain built from long windowed sincs, the ZOH transform by numerical integration,
+  every number on the new pages, the ink of Lectures 30 and 31); `verify_l28_30.py`, `verify_l24_27.py` and `verify_quiz3.py`
+  still pass; `tools/check.py` passes on all 189 pages (5,484 links and anchors, 22,616 KaTeX expressions). `npx quartz build`
+  was not run.
+  **Worked here, not the instructor's ink:** Lecture 32 slides 16 and 18 (the notes give 16(b) and the formula of 18(c), and
+  they agree), and every quick check and practice problem on the new pages. Lecture 31 has ink for all of its examples.
+  **To revisit when `ECE_310_Complete_Slides_Lecture_32.pdf` appears:** compare `zero-order-hold` §4 with the ink of slides 16
+  and 18, retitle the two answers, update the Lecture 32 page's Exercises list and Sources line, add slips to the errata. If
+  HW13 appears (the final's post-midterm third is HW10–HW13), give it a page and link it from Unit 7.
 - **Build 10 (Dec 1): Quiz 3 review.** New page `content/exams/quiz-3.md` for the announced Quiz 3 (HW10–HW12, Lectures 25–29),
   built like `exams/quiz-2.md`: the announcement quoted, a lecture table, a formula sheet in five boxes (FFT, convolution with
   DFTs, practical filters, GLP FIR filters, window method) plus a box on the clash of letters between Lectures 27–29 and HW12

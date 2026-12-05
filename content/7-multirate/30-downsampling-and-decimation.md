@@ -5,7 +5,7 @@ tags: [lecture, multirate]
 lecture: 30
 ---
 
-*Lecture 30 · Wed Nov 18 and Fri Nov 20, 2026 (the two dates on the title slide) · "Downsampling and decimation" · prev: [[6-filter-design/29-window-method-for-fir-filter-design|Lecture 29]] · next: upsampling (announced in the notes for the following lecture) · first lecture on digital rate conversion · written from the notes and the blank slides: no completed slides, no recording*
+*Lecture 30 · Wed Nov 18 and Fri Nov 20, 2026 (the two dates on the title slide) · "Downsampling and decimation" · prev: [[6-filter-design/29-window-method-for-fir-filter-design|Lecture 29]] · next: [[7-multirate/31-upsampling-and-interpolation|Lecture 31]] · first lecture on digital rate conversion · completed slides (posted Dec 3), no recording*
 
 > [!abstract] In one breath
 > - $y[n]=x[Dn]$ keeps every $D$-th sample; the sampling rate that belongs to the samples drops to $\frac{f_s}{D}$.
@@ -22,15 +22,16 @@ lecture: 30
 
 ## Exercises from this lecture
 
-None of these had the instructor's ink on Nov 22; all are worked on the site and marked as such.
+All with the instructor's ink (completed slides, posted Dec 3); the answers the site had worked out on Nov 22 agree with it.
 - Slide 6, $\{1,\dots,8\}$ downsampled by 2 and by 3 → [[concepts/downsampling|downsampling]] §2
 - Example 1 (slide 8), $\cos(40\pi t)$ sampled at $T=\frac{1}{100}$ s, then $x[2n]$ and $x[3n]$ and the recovered signals → [[concepts/downsampling|downsampling]] §3
+- Slide 10, a spectrum of triangles downsampled by 3, built term by term → [[concepts/downsampling|downsampling]] §4
 - Example 2 (slides 13–15), a decimator with $D=3$ and $D=2$: sketch $Z_d(\omega)$ and $Y_d(\omega)$ → [[concepts/decimation|decimation]] §3
 
 **Practice:** the quick checks on the two topic pages · background: [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]]
 
 ## Related
-[[6-filter-design/index|Unit 6]] (this lecture opens the multirate part of the course and is filed here) · [[concepts/sampling|sampling]] · [[concepts/aliasing|aliasing]] · [[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/index|Concepts]]
+[[7-multirate/index|Unit 7]] (this lecture opens it) · [[6-filter-design/index|Unit 6]] · [[concepts/sampling|sampling]] · [[concepts/aliasing|aliasing]] · [[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/index|Concepts]]
 
 ### Sources for this page
-Snyder, Lecture 30 notes (§1–2.3, eqs. 1–9, Figures 1–3) and blank slides 1–15 (21 pages), Nov 18 and 20, 2026. No completed slides and no lecture recording were available on Nov 22.
+Snyder, Lecture 30 notes (§1–2.3, eqs. 1–9, Figures 1–3), blank slides (21 pages) and completed slides 1–15 (25 pages, posted Dec 3), Nov 18 and 20, 2026. No lecture recording.
