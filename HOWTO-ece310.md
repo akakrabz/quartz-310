@@ -107,8 +107,27 @@ Mermaid diagram). The demos and drills are fully self-contained.
 as targets) and compiles every equation with KaTeX in strict mode. Run it before every push; every build has passed it (build 1: 90 pages,
 2,827 links, 12,321 equations).
 
-## 6. What's here (build 11, Dec 5, 2026 — Lectures 1–32, organised by topic, with the lecture recordings folded in)
+## 6. What's here (build 12, Dec 5, 2026 — Lectures 1–32, organised by topic, with the lecture recordings folded in)
 
+- **Build 12 (Dec 5): final-exam review.** New folder `content/exams/final/` for the final (Tue Dec 15, 2026, 1:30 pm, the date and
+  time from the user's exam schedule): `index.md` (review guide: logistics, scope by third with the Nov 9 announcement, problem
+  types per third with counts from the Midterm 1 and Midterm 2 guides and a table of post-Midterm 2 skills × homework × past
+  problems, what is new since Quiz 3, threads across thirds, a plan for Dec 6–15 around the CS 374 final on Dec 11 and the ECE 329
+  final at 8 am on Dec 15, a sheet checklist), `formula-sheet.md` (one box per unit: a new compact Units 1–2 box, the Midterm 2
+  boxes §6–§8 and the Quiz 3 boxes copied with their links, a new Unit 7 box, numbers without a calculator) and
+  `practice-final.md` (12 new problems, 150 points, 3 hours, 50 points per third; all answers the site's own).
+  **Facts used and their sources:** three hours ("those three hours for the final", recording of the Nov 2 Midterm 2 review); the
+  thirds (recording of Nov 9); the instructor hoping to make the final "a bit more engaging" (Nov 2); circular-convolution
+  computation and the FFT now in scope (HW10). **Not in the course files on Dec 5:** room, conflict exam, allowed notes and
+  calculator (the pages say "see the course page" and give the midterms' rules for comparison), HW13, HW11/HW12 keys, any past
+  final or practice final. When the course announces any of these, update the logistics table and the header line of
+  `exams/final/index.md`, and add a worked page for a posted practice final in the style of the past-exam pages.
+  **Figures:** 4 from `tools/figs_final.py` (`python3 -B tools/figs_final.py OUTDIR [PAGE.md]` replaces `<!-- fig:NAME -->`
+  markers in place; imports `figs_l24_27.py`, `figs_l28_30.py`, `figs_l31_32.py`), each rendered and looked at.
+  **Checks:** `python3 -B tools/verify_final.py` recomputes every answer of the practice final and the numbers of the formula
+  sheet's §7–§8 (102 checks, numpy only, ends with ALL OK); `tools/check.py` passes on 192 pages (5,708 links and anchors,
+  23,480 KaTeX expressions). `npx quartz build` was not run. New tag: `final`.
+  **Updated:** exams hub (description, header, the "Final exam" section now links the three pages), home page (Exams list).
 - **Build 11 (Dec 5): Lectures 30–32 complete, new Unit 7.** Sources, all read page by page (the handwriting as images):
   `lecture/Lecture 30/ECE_310_Complete_Slides_Lecture_30.pdf` (25 pages, posted Dec 3); Lecture 31 notes (4 pages), blank and
   completed slides (18 pages); Lecture 32 notes (5 pages) and blank slides (24 pages; no completed slides yet). No recordings;
@@ -243,6 +262,8 @@ as targets) and compiles every equation with KaTeX in strict mode. Run it before
   official key, a one-section summary of Lecture 18 (ideal D/A) and a practice quiz; numbers in `verify/Q2_numbers.py`, figures in `verify/Q2_figs.py`.
   Quiz 3 (`exams/quiz-3.md`, Dec 2026): the same kind of page for HW10–HW12 / Lectures 25–29 (Build 10 below); numbers in
   `tools/verify_quiz3.py`, figures in `tools/figs_quiz3.py`.
+  Final (`exams/final/`, Dec 2026): review guide, formula sheet for all seven units and a practice final (Build 12 below);
+  numbers in `tools/verify_final.py`, figures in `tools/figs_final.py`.
 - **Homework walkthroughs** HW1–HW6, HW8 and HW9 (HW7 is worked on `exams/quiz-2.md`, HW11 and HW12 on `exams/quiz-3.md`). HW9's page is `draft: true` until its Oct 30, 11:59 pm due date; run `python3 tools/hw9_release.py` after that (`--dry-run` to preview) to publish it and restore its links.
 - A **toolkit** (complex numbers, geometric series, signal transformations, factoring and long division, errata in the course
   materials) and **supplements** (Singer–Munson notes reading guide, notation, course summary, transform tables, the demo notebooks).

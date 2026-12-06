@@ -73,7 +73,7 @@ Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Sny
 - **Quiz 2** (L13–18): [[exams/quiz-2|review]]
 - **Midterm 2** (Units 3–5, L13–23, **Wed Nov 4, 7–9 pm**): [[exams/midterm-2/index|review guide]] · [[exams/midterm-2/practice-exam|practice midterm]] · [[exams/midterm-2/true-false-bank|T/F bank]] · [[exams/midterm-2/past-exams/index|past exams]]
 - **Quiz 3** (L25–29, HW10–12): [[exams/quiz-3|review]]
-- **Final exam:** expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content (HW10–HW13), as announced in lecture on Nov 9: [[exams/index|exams hub]]
+- **Final exam** (**Tue Dec 15, 1:30 pm**; one third each Midterm 1, Midterm 2 and post-Midterm 2 content, HW10–HW13, as announced Nov 9): [[exams/final/index|review guide]] · [[exams/final/formula-sheet|formula sheet]] · [[exams/final/practice-final|practice final]]
 
 ### Reference
 [[concepts/index|All topics]], one line each ([[concepts/concept-map.canvas|concept map]], Units 1–2) · [[supplements/index|Supplements]] (summary, tables, notation)

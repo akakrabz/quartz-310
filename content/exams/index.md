@@ -1,10 +1,10 @@
 ---
 title: "Exams"
-description: "Past ECE 310 exams as a self-test layer: Midterm 1 review guide, cheat sheet, banks and seven past exams; Quiz 2 review; Midterm 2 (Wed Nov 4, Lectures 13–23) review, practice midterm, T/F bank, eight past exams; Quiz 3 review (HW10–12, Lectures 25–29); what has been announced about the final."
+description: "Past ECE 310 exams as a self-test layer: Midterm 1 review guide, cheat sheet, banks and seven past exams; Quiz 2 review; Midterm 2 (Wed Nov 4, Lectures 13–23) review, practice midterm, T/F bank, eight past exams; Quiz 3 review (HW10–12, Lectures 25–29); final (Tue Dec 15) review guide, formula sheet and practice final."
 tags: [exam]
 ---
 
-*Exams · Midterm 1 (L1–11) · Quiz 2 (L13–18) · Midterm 2 (Wed Nov 4, L13–23) · Quiz 3 (L25–29) · final exam: in thirds (announced Nov 9) · fifteen past exams with folded solutions*
+*Exams · Midterm 1 (L1–11) · Quiz 2 (L13–18) · Midterm 2 (Wed Nov 4, L13–23) · Quiz 3 (L25–29) · final exam (Tue Dec 15, 1:30 pm): in thirds · fifteen past exams with folded solutions*
 
 > [!recipe] Self-test, then repair
 > 1. Finish the unit first: its topic pages, folded questions, homework.
@@ -37,6 +37,11 @@ Held Wed Sep 30, 2026: [[1-signals-and-systems/index|Unit 1]], [[2-z-transform/i
 - [[exams/quiz-3|Quiz 3 review]] — scope, formula sheet by topic, HW11 and HW12 worked, practice quiz with True/False checks.
 
 ## Final exam — everything, in thirds
+**Tue Dec 15, 2026, 1:30 pm**, three hours (room and allowed materials: see the course page).
+- [[exams/final/index|Final review guide]] — logistics, scope by third, problem types, what is new since Quiz 3, a plan for Dec 6–15, sheet checklist.
+- [[exams/final/formula-sheet|Formula sheet]] — all seven units, one box each.
+- [[exams/final/practice-final|Practice final]] — 12 problems, 150 points, 3 hours, 50 points per third, folded solutions.
+
 Announced in lecture on Mon Nov 9, 2026: the final is expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content. The post-midterm third is HW10–HW13: fewer topics for the same weight, so "there is a slight lean towards the post midterm two content." Study and practice material was promised closer to the date, with more detail after fall break.
 - Post-Midterm 2 so far: [[concepts/fast-fourier-transform|FFT]] · [[concepts/butterfly-diagram|butterfly diagrams]] · [[concepts/fast-convolution|fast convolution]] ([[homework/hw10|HW10]]) · [[6-filter-design/index|Unit 6 · Filter design]]: practical filters and direct forms ([[homework/hw11|HW11]]), [[concepts/glp-filter-types|linear-phase FIR filters]] and the [[concepts/window-method|window method]] (HW12; HW11 and HW12 are worked on the [[exams/quiz-3|Quiz 3 review]]) · [[7-multirate/index|Unit 7 · Multirate and practical conversion]]: [[concepts/downsampling|downsampling]], [[concepts/decimation|decimation]], [[concepts/upsampling|upsampling]], the [[concepts/interpolator|interpolator]] and [[concepts/rate-conversion|rate conversion by U/D]] (Lectures 30–31), [[concepts/sample-and-hold-and-quantization|practical A/D]] and the [[concepts/zero-order-hold|zero-order hold D/A]] (Lecture 32, the last content lecture). No HW13 was among the course files on Dec 5.
 - Not tested: [[concepts/short-time-fourier-transform|STFT and spectrograms]] (Lecture 24) and [[concepts/template-matching|template matching]] (Lecture 12).
