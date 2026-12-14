@@ -37,7 +37,7 @@ Held Wed Sep 30, 2026: [[1-signals-and-systems/index|Unit 1]], [[2-z-transform/i
 - [[exams/quiz-3|Quiz 3 review]] — scope, formula sheet by topic, HW11 and HW12 worked, practice quiz with True/False checks.
 
 ## Final exam — everything, in thirds
-**Tue Dec 15, 2026, 1:30 pm**, three hours (room and allowed materials: see the course page).
+**Tue Dec 15, 2026, 1:30–4:30 pm** · 100 Noyes Laboratory (NetIDs aa–lz), 2079 Natural History Building (ma–zz) · conflict exam 7:00–10:00 pm in ECEB 2013, with approval (form by Sun Dec 13, 3:00 pm) · three handwritten double-sided sheets · practice exams with solutions on the course website.
 - [[exams/final/index|Final review guide]] — logistics, scope by third, problem types, what is new since Quiz 3, a plan for Dec 6–15, sheet checklist.
 - [[exams/final/formula-sheet|Formula sheet]] — all seven units, one box each.
 - [[exams/final/practice-final|Practice final]] — 12 problems, 150 points, 3 hours, 50 points per third, folded solutions.

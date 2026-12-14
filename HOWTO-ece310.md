@@ -107,8 +107,9 @@ Mermaid diagram). The demos and drills are fully self-contained.
 as targets) and compiles every equation with KaTeX in strict mode. Run it before every push; every build has passed it (build 1: 90 pages,
 2,827 links, 12,321 equations).
 
-## 6. What's here (build 12, Dec 5, 2026 — Lectures 1–32, organised by topic, with the lecture recordings folded in)
+## 6. What's here (build 13, Dec 6, 2026 — Lectures 1–32, organised by topic, with the lecture recordings folded in)
 
+- **Build 13 (Dec 6): the final's announcement.** The course announced the final on Dec 6 (the student pasted it): Tue Dec 15, 1:30–4:30 pm; 100 Noyes Laboratory for NetIDs aa–lz, 2079 Natural History Building for ma–zz; a conflict exam the same evening 7:00–10:00 pm in ECEB 2013 for approved requests (form by Sun Dec 13, 3:00 pm); three handwritten double-sided 8.5 × 11 in sheets; roughly equal emphasis on Midterm 1, Midterm 2 and post-Midterm 2 content; practice exams with solutions on the course website; "Conceptual Review Materials" (learning objectives and slides) in the Section E Box folder. `exams/final/index.md` (title, description, meta line, abstract, §1 table and a box on the course's own material, §6 plan rows, §7 sheet split), the exams hub and the home page now say so. Not in the course files on Dec 6, so not used yet: the course's practice exams and the conceptual review folder; the calculator rule (not in the announcement). `check.py` passes.
 - **Build 12 (Dec 5): final-exam review.** New folder `content/exams/final/` for the final (Tue Dec 15, 2026, 1:30 pm, the date and
   time from the user's exam schedule): `index.md` (review guide: logistics, scope by third with the Nov 9 announcement, problem
   types per third with counts from the Midterm 1 and Midterm 2 guides and a table of post-Midterm 2 skills × homework × past

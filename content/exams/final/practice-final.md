@@ -4,10 +4,10 @@ description: "A new full-length practice final for ECE 310 in the style of the p
 tags: [exam, final, practice]
 ---
 
-*Practice exam, new problems written for this site (no past final was in the course files) · 12 problems, 150 points · 3 hours · the real exam: Tue Dec 15, 2026, 1:30 pm · [[exams/final/index|final review guide]] · [[exams/final/formula-sheet|formula sheet]] · [[exams/index|Exams]]*
+*Practice exam, new problems written for this site (no past final was in the course files) · 12 problems, 150 points · 3 hours · the real exam: Tue Dec 15, 2026, 1:30–4:30 pm · [[exams/final/index|final review guide]] · [[exams/final/formula-sheet|formula sheet]] · [[exams/index|Exams]]*
 
 > [!abstract] How to use it
-> - Sit it in one go: 3 hours, closed book, no calculator. Bring only what the final allows. The midterms allowed one handwritten two-sided sheet; the final's rules were not in the course files on Dec 5. Every number works by hand. Pace: a little over a minute per point, with 20 minutes left to check.
+> - Sit it in one go: 3 hours, closed book, no calculator. Bring only what the final allows: three handwritten double-sided sheets (announced Dec 6). The course website's own practice exams, with solutions, come first; this set is an extra. Every number works by hand. Pace: a little over a minute per point, with 20 minutes left to check.
 > - The weights follow the announcement of Nov 9: 50 points of Midterm 1 content, 50 of Midterm 2 content, 50 of post-Midterm 2 content. The table at the end adds up each third.
 > - Grade with the folded solutions. A True/False item earns its 2 points only with a correct reason; elsewhere give partial credit per step. Each solution ends with the topic pages to repair from.
 > - All answers here are this site's own, recomputed in `tools/verify_final.py`. The problem style follows the past midterms; the real final may look different: in the Midterm 2 review the instructor hoped to make the longer final "a bit more engaging" (Nov 2).

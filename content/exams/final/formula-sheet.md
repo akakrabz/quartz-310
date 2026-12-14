@@ -4,7 +4,7 @@ description: "ECE 310 final (Tue Dec 15, 2026): the formulas of the whole course
 tags: [exam, final, formula-sheet]
 ---
 
-*Final exam · reference page · the boxes of the [[exams/midterm-1/cheat-sheet|Midterm 1 cheat sheet]], the [[exams/midterm-2/index|Midterm 2 review]] and the [[exams/quiz-3|Quiz 3 review]], plus Unit 7 · what you may bring was not in the course files on Dec 5: see the course page · [[exams/final/index|final review guide]] · [[exams/final/practice-final|practice final]]*
+*Final exam · reference page · the boxes of the [[exams/midterm-1/cheat-sheet|Midterm 1 cheat sheet]], the [[exams/midterm-2/index|Midterm 2 review]] and the [[exams/quiz-3|Quiz 3 review]], plus Unit 7 · the final allows three handwritten double-sided sheets: build them from these boxes · [[exams/final/index|final review guide]] · [[exams/final/practice-final|practice final]]*
 
 > [!abstract] How to use this page
 > - Both midterms allowed one handwritten two-sided 8.5 × 11 in sheet and no calculator. If the final allows a sheet, copy by hand what you would not rederive in a minute; the boxes are a menu, not a quota.

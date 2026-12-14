@@ -1,13 +1,15 @@
 ---
-title: "Final exam review guide · Tue Dec 15, 1:30 pm"
-description: "ECE 310 final, Tue Dec 15, 2026, 1:30 pm, three hours: one third Midterm 1 content, one third Midterm 2 content, one third post-Midterm 2 content (FFT, filter design, multirate). Logistics, scope by third, problem types, what is new since Quiz 3, a plan for Dec 6–15 around the CS 374 and ECE 329 finals, and a sheet checklist."
+title: "Final exam review guide · Tue Dec 15, 1:30–4:30 pm"
+description: "ECE 310 final, Tue Dec 15, 2026, 1:30–4:30 pm, in 100 Noyes Laboratory or 2079 Natural History Building by NetID, three handwritten double-sided sheets of notes: roughly equal emphasis on Midterm 1, Midterm 2 and post-Midterm 2 content (FFT, filter design, multirate). Logistics, scope by third, problem types, what is new since Quiz 3, a plan for Dec 6–15 around the CS 374 and ECE 329 finals, and a sheet checklist."
 tags: [exam, final]
 ---
 
-*Final exam · **Tue Dec 15, 2026, 1:30 pm** · three hours · room, notes and calculator: see the course page · one third each for Midterm 1, Midterm 2 and post-Midterm 2 content (announced Nov 9) · [[exams/final/formula-sheet|formula sheet]] · [[exams/final/practice-final|practice final]] · [[exams/index|Exams]]*
+*Final exam · **Tue Dec 15, 2026, 1:30–4:30 pm** · 100 Noyes Laboratory (NetIDs aa–lz) or 2079 Natural History Building (ma–zz) · three handwritten double-sided sheets · roughly equal emphasis on Midterm 1, Midterm 2 and post-Midterm 2 content (announced Nov 9, confirmed Dec 6) · [[exams/final/formula-sheet|formula sheet]] · [[exams/final/practice-final|practice final]] · [[exams/index|Exams]]*
 
 > [!abstract] In one breath
-> - **Tue Dec 15, 1:30 pm, three hours.** ECE 329's final is at 8 am the same day. Room, sheet and calculator rules were not in the course files on Dec 5; both midterms allowed one handwritten two-sided sheet and no calculator.
+> - **Tue Dec 15, 1:30–4:30 pm**, 100 Noyes Laboratory (NetIDs aa–lz) or 2079 Natural History Building (ma–zz). ECE 329's final is at 8 am the same day.
+> - **Three** handwritten, double-sided 8.5 × 11 in sheets; the midterms allowed one. The announcement says nothing about calculators; the midterms allowed none.
+> - The course website has **several practice exams with solutions**, which beat this site's practice final for timed runs; see §1.
 > - **Equal thirds** (§2): Units 1–2 (HW1–4); Units 3–5 up to Lecture 23 (HW5–9); everything after Midterm 2, Lectures 25–32 (HW10–13). The last third has the fewest topics for the same weight, so each of its topics counts most.
 > - **New since Quiz 3** (§4): multirate and practical conversion, Lectures 30–32. No homework on these lectures was among the course files on Dec 5.
 > - **Plan** (§6): short daily sessions until the CS 374 final on Dec 11, the [[exams/final/practice-final|practice final]] timed on Sat Dec 12, repair on Sunday, then ECE 329 first.
@@ -16,12 +18,21 @@ tags: [exam, final]
 
 | | Fall 2026 final | source |
 |---|---|---|
-| when | Tue Dec 15, 2026, 1:30 pm | your exam schedule |
+| when | Tue Dec 15, 2026, **1:30–4:30 pm** | announcement, Sun Dec 6 |
+| where | **100 Noyes Laboratory**: NetIDs aa–lz · **2079 Natural History Building**: NetIDs ma–zz | announcement |
+| conflict exam | Tue Dec 15, 7:00–10:00 pm, ECEB 2013, only with approval: fill out the [conflict form](https://forms.gle/Pr7k4asyCX4snmwj8) (also on the course website) by **Sun Dec 13, 3:00 pm** | announcement |
+| notes | **three** sheets of 8.5 × 11 in handwritten notes, double-sided (the midterms allowed one) | announcement |
+| calculator | not mentioned in the announcement; Midterms 1 and 2 allowed none | [[exams/midterm-2/index\|Midterm 2 guide]] §2 |
+| scope | "roughly equal emphasis on Midterm 1, Midterm 2, and post-Midterm 2 content", the same split as the thirds announced in lecture | announcement; lecture, Mon Nov 9 |
 | length | three hours: "those three hours for the final" | Midterm 2 review lecture, Mon Nov 2 |
-| room, conflicts | not in the course files on Dec 5 | see the course page |
-| notes, calculator | not announced in the course files on Dec 5. Midterms 1 and 2: one handwritten 8.5 × 11 in sheet, both sides, no calculator | course page; [[exams/midterm-2/index\|Midterm 2 guide]] §2 |
 | style | the instructor hoped to make the longer final "a bit more engaging" than the midterms | Mon Nov 2 |
 | same day | ECE 329 final, Tue Dec 15, 8:00 am | your exam schedule |
+
+> [!important] The course's own review material comes first
+> - **Practice exams with solutions** are on the course website, "several" of them. Use them for the timed runs in §6. This site's [[exams/final/practice-final|practice final]] is an extra set written here, not an official one.
+> - **"Conceptual Review Materials"**: a summary of the course learning objectives, with slides, in the Section E (3pm section) Box folder. Read it alongside the scope tables in §2.
+>
+> Neither was in the course files on Dec 6. Copy them into the course folder and they can be worked through here the way the midterm exams were.
 
 ## 2. Scope: three thirds
 
@@ -116,15 +127,17 @@ CS 374's final is Fri Dec 11 at 8:00 am and ECE 329's is Tue Dec 15 at 8:00 am, 
 | **Tue Dec 8** | Midterm 1 third: cheat sheet; 20 minutes of the property and T/F banks; the FA2025 MT1 problems you would lose points on (1 h) | [[exams/midterm-1/cheat-sheet\|cheat sheet]] · [[exams/midterm-1/past-exams/fall-2025\|FA2025 MT1]] |
 | **Wed Dec 9** | Midterm 2 third: the three formula boxes; the T/F bank; the practice-midterm problems you missed in November (1 h) | [[exams/midterm-2/index\|Midterm 2 guide]] §6–§8 · [[exams/midterm-2/practice-exam\|practice midterm]] |
 | **Thu Dec 10** | CS 374 only | — |
-| **Fri Dec 11** | CS 374 final, 8:00 am. Evening, if the final allows a sheet: draft it from the formula sheet (1 h) | [[exams/final/formula-sheet\|formula sheet]] |
-| **Sat Dec 12** | **[[exams/final/practice-final\|Practice final]], timed, 3 hours**, closed book, no calculator; grade with the folded solutions | grading table at its end |
+| **Fri Dec 11** | CS 374 final, 8:00 am. Evening: draft the three sheets from the formula sheet, one per third (1 h) | [[exams/final/formula-sheet\|formula sheet]] |
+| **Sat Dec 12** | **One of the course's practice exams, timed, 3 hours**, with your three sheets and no calculator; grade with its solutions. This site's [[exams/final/practice-final\|practice final]] is an extra if time allows | course website; grading table at the end of the site's practice final |
 | **Sun Dec 13** | Repair: tag each lost point with its family; one past-exam problem per weak family (§3 tables). Split the day with ECE 329 (2 h for ECE 310) | [[problems/index\|problem families]] |
-| **Mon Dec 14** | Mostly ECE 329 (it comes first). ECE 310: finish the sheet; reread the Unit 7 card and the trap callouts (1 h) | [[exams/final/formula-sheet\|formula sheet]] |
-| **Tue Dec 15** | ECE 329 at 8:00 am. Lunch. Then 30 minutes with your sheet and the Unit 7 card, no new problems. ECE 310 at 1:30 pm | — |
+| **Mon Dec 14** | Mostly ECE 329 (it comes first). ECE 310: finish the three sheets; reread the Unit 7 card and the trap callouts (1 h) | [[exams/final/formula-sheet\|formula sheet]] |
+| **Tue Dec 15** | ECE 329 at 8:00 am. Lunch. Then 30 minutes with your sheets and the Unit 7 card, no new problems. ECE 310 at 1:30 pm: Noyes 100 (aa–lz) or Natural History 2079 (ma–zz) | — |
 
-## 7. Sheet checklist (if a sheet is allowed)
+## 7. Sheet checklist: three double-sided sheets
 
-> [!tip] What to put on it
+> [!tip] What to put on them
+> One sheet per third is a natural split: sheet 1 for Units 1–2, sheet 2 for Units 3–5, sheet 3 for the FFT, filters and multirate, plus the values and your own mistakes. Three sheets leave room for a worked example per problem type, not just formulas.
+>
 > - [ ] Units 1–2: property tests, convolution rules, the z-pairs with their ROCs, ROC ⇔ causality and stability, the PFE cover-up ([[exams/final/formula-sheet|formula sheet]] §1).
 > - [ ] Unit 3: DTFT pairs and properties, free values, Parseval, sinusoids through real and complex $h$, $e^{-jM\omega}R(\omega)$ (§2).
 > - [ ] Unit 4: $\omega=\Omega T$, copies scaled $\frac1T$, Nyquist, alias reduction, ideal D/A, cutoff $\frac{\omega_c}{T}$ (§3).
