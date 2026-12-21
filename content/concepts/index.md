@@ -87,12 +87,12 @@ Each topic page absorbs what the lectures said about it: the notes' definitions 
 ### Spectra that change with time (Lecture 24, bonus)
 - [[concepts/short-time-fourier-transform|Short-time Fourier transform and spectrograms]]: $X[t,k]$, a length-$L$ windowed DFT every $S$ samples; one window covers $L/f_s$ seconds; long windows resolve frequency, short windows resolve time; not tested.
 
-### FFT and fast convolution (Lectures 25–26, after Midterm 2)
+### FFT and fast convolution (Lectures 25–26)
 - [[concepts/fast-fourier-transform|Fast Fourier transform]]: the same DFT in $N\log_2N$ multiply-adds instead of $N^2$; twiddle factor $W_N^k=e^{-j2\pi k/N}$; merging equations $X[k]=A[k]+W_N^kB[k]$, $X[k+\frac N2]=A[k]-W_N^kB[k]$.
 - [[concepts/butterfly-diagram|Butterfly diagram]]: one butterfly per pair of merging equations; branch weights $1$, $1$, $W_L^k$, $-W_L^k$; reading weights from a partial length-16 diagram.
 - [[concepts/fast-convolution|Fast convolution via the DFT]]: zero-pad both sequences to $M\ge N+L-1$, FFT, multiply, inverse FFT; $O(N\log N)$ instead of $O(N^2)$.
 
-## Unit 6 · Filter design (Lectures 27–29, after Midterm 2)
+## Unit 6 · Filter design (Lectures 27–29)
 
 ### Practical filters (Lecture 27)
 - [[concepts/ideal-filters|Ideal filters]]: low-pass, high-pass, band-pass, band-stop; $h_{lpf}[n]=\frac{\sin(\omega_cn)}{\pi n}$ is infinite, non-causal and not summable; $h_{hpf}[n]=\delta[n]-h_{lpf}[n]$.
@@ -108,7 +108,7 @@ Each topic page absorbs what the lectures said about it: the notes' definitions 
 - [[concepts/window-method|Window method]]: $h[n]=d[n-\alpha]\,w[n]$; rectangular: narrowest transition, about $-21$ dB; Hamming: about $-53$ dB, wider transition; larger $N$ narrows the transition only.
 - [[concepts/filter-transformations|High-pass, band-pass and band-stop from a low-pass design]]: $\delta[n]-d_{lpf}[n]$ (odd $N$) or $(-1)^n\tilde d_{lpf}[n]$; $2\cos(\omega_0n)\,d_{lpf}[n]$; $\delta[n]-d_{bpf}[n]$.
 
-## Unit 7 · Multirate and practical conversion (Lectures 30–32, after Midterm 2)
+## Unit 7 · Multirate and practical conversion (Lectures 30–32)
 
 ### Digital rate conversion (Lectures 30–31)
 - [[concepts/downsampling|Downsampling]]: $y[n]=x[Dn]$, rate $\frac{f_s}{D}$; $Y_d(\omega)=\frac1D\sum_{k=0}^{D-1}X_d\big(\frac{\omega-2\pi k}{D}\big)$: stretched by $D$, height $\frac1D$; no aliasing iff $\omega_{max}\le\frac\pi D$.
@@ -121,7 +121,7 @@ Each topic page absorbs what the lectures said about it: the notes' definitions 
 - [[concepts/sample-and-hold-and-quantization|Sample-and-hold and quantization]]: a switch and a capacitor sample; $2^b$ levels, error at most $\frac\Delta2$ (ignored in this course).
 - [[concepts/zero-order-hold|Zero-order hold, compensation filter, upsampled D/A]]: $G_{zoh}=Te^{-j\Omega T/2}\mathrm{sinc}(\frac{\Omega T}{2})$, droop and images; $H_r=\frac{1}{\mathrm{sinc}(\Omega T/2)}$ on $\lvert\Omega\rvert\lt\frac\pi T$; transition room $\frac{2\pi}{T}(U-1)$ after upsampling by $U$.
 
-Most tested: [[exams/midterm-1/index|Midterm 1 review guide]] · [[exams/midterm-2/index|Midterm 2 overview]] · [[problems/index|problem families]].
+Most tested: [[exams/midterm-1/index|Midterm 1 overview]] · [[exams/midterm-2/index|Midterm 2 overview]] · [[problems/index|problem families]].
 
 ### Sources for this page
 Snyder, Lectures 1–32 notes (Fall 2026); [[supplements/course-summary|course summary]]; [[exams/midterm-1/past-exams/index|past Midterm 1]] and [[exams/midterm-2/past-exams/index|Midterm 2]] exams.

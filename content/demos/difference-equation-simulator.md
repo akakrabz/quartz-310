@@ -1,7 +1,7 @@
 ---
 title: "Demo — Difference-equation simulator (recursion, poles, stability, resonance)"
 description: "Enter a causal LCCDE and an input; the demo runs the recursion, draws poles, zeros and ROC, and says whether the system is stable and whether this output stays bounded."
-tags: [demo, lccde, stability, z-transform, midterm-1]
+tags: [demo, lccde, stability, z-transform]
 ---
 
 *Demo · pairs with [[1-signals-and-systems/05-difference-equations-and-block-diagrams|Lecture 5]], [[2-z-transform/09-transfer-functions|Lecture 9]] and [[2-z-transform/11-bibo-stability-and-causality|Lecture 11]] · concepts: [[concepts/lccde]], [[concepts/bibo-stability]], [[concepts/marginal-stability]]*

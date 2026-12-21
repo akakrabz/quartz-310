@@ -1,7 +1,7 @@
 ---
 title: "Lecture 9 — Transfer functions and LTI system response"
 description: "Y(z) = H(z)X(z); LCCDE ⇄ H(z) in both directions and the Lecture 5 vs Lecture 9 sign convention; poles, zeros, order; FIR vs IIR."
-tags: [lecture, midterm-1, z-transform, lccde, systems]
+tags: [lecture, z-transform, lccde, systems]
 lecture: 9
 ---
 

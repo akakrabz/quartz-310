@@ -1,7 +1,7 @@
 ---
 title: "System-property bank"
 description: "Every system from the seven past Midterm 1 property tables, plus HW1 #5–6, HW2 #1 and the Lecture 3 practice list, with official answers, a one-line reason per row, and the fast rules."
-tags: [midterm-1, exam, problem-family]
+tags: [exam, problem-family]
 family_frequency: "7 of 7 exams"
 typical_points: "12"
 lectures: [3, 4]

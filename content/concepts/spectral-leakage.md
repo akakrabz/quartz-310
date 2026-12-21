@@ -1,7 +1,7 @@
 ---
 title: "Spectral leakage"
 description: "DFT of a finite cosine, X[k] = (A/2)[C(2πk/N − ω0) + C(2πk/N + ω0)]. On-bin (ω0 = 2πk0/N): two bins of AN/2. Off-bin: leakage into every bin, worst at a half cycle (cos(πn/5), N = 50–60)."
-tags: [concept, dft, spectral-analysis, midterm-2]
+tags: [concept, dft, spectral-analysis]
 aliases: ["leakage", "spectral leakage", "picket fence", "picket-fence effect", "DFT of a cosine", "DFT of a sinusoid"]
 ---
 
@@ -68,7 +68,7 @@ Leakage is graded by the fractional cycle (example below). Can we choose $N$ to 
 >
 > Nothing leaks at an integer number of cycles, the most at a half cycle, and it cleans up again at the next integer.
 
-## 3. Midterm 2 quick check
+## 3. Quick check
 
 > [!question] Q1 · on-bin or off-bin?
 > $x[n]=4\cos\!\left(\frac{\pi}{4}n\right)+2\sin\!\left(\frac{2\pi}{3}n\right)$. (a) For $0\le n\le23$, list every nonzero $X[k]$. (b) For $0\le n\le11$, are there exactly four nonzero bins?
@@ -93,7 +93,7 @@ Leakage is graded by the fractional cycle (example below). Can we choose $N$ to 
 > - "Almost an integer" is not an integer: one extra sample on an on-bin record ($N=50\to51$) already leaks into every bin; and for a real recording you cannot pick $N$ to avoid it (instructor, Oct 28).
 
 > [!exam] Midterm 2
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. DFT of a sampled cosine (two bins or leakage), components read from a DFT plot. [[exams/midterm-2/past-exams/spring-2025|SP2025 #9, #1(e)]] · [[exams/midterm-2/past-exams/fall-2024|FA2024 #9]] · [[exams/midterm-2/past-exams/fall-2023|FA2023 #6, #1(g)]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #7]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #10]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #1(f)]] · [[exams/midterm-2/true-false-bank|T/F bank]] §7.
+> DFT of a sampled cosine (two bins or leakage), components read from a DFT plot. [[exams/midterm-2/past-exams/spring-2025|SP2025 #9, #1(e)]] · [[exams/midterm-2/past-exams/fall-2024|FA2024 #9]] · [[exams/midterm-2/past-exams/fall-2023|FA2023 #6, #1(g)]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #7]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #10]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #1(f)]] · [[exams/midterm-2/true-false-bank|T/F bank]] §7.
 
 **Where it appears:** [[5-dft-and-fft/22-spectral-analysis|L22]] §1.2 (eqs. 11–14, Figure 2, slides 7–10) · [[5-dft-and-fft/23-spectral-analysis-and-window-functions|L23]] demo (Oct 28) · [[problems/dft-spectral-analysis|DFT spectral analysis]] · [[exams/midterm-2/true-false-bank|T/F bank]] §7.
 

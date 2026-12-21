@@ -1,14 +1,16 @@
 ---
 title: "ECE 310 · Digital Signal Processing"
-description: "Study notes for ECE 310 (DSP, UIUC Fall 2026), organised by topic: 66 topic pages with definitions, worked examples and traps; lecture pages pointing to them; problem families, homework walkthroughs, demos, drills, past exams with folded solutions."
+description: "Archived study notes for ECE 310 (DSP, UIUC Fall 2026), organised by topic: 71 topic pages with definitions, worked examples and traps; lecture pages pointing to them; problem families, homework walkthroughs, demos, drills, past exams with folded solutions."
 ---
 
-Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Snyder and Kamalabadi), from Prof. Snyder's notes and slides, homework and past exams. By **topic**: one page per idea ([[concepts/index|all topics]]).
+> [!note] Archived course-notes site for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026). The notes are complete for Lectures 1–32 and are no longer updated.
+
+Notes from Prof. Snyder's notes and slides, the homework and past exams (Profs. Snyder and Kamalabadi), organised by **topic**: one page per idea ([[concepts/index|all topics]]).
 
 ## How to learn
 
 > [!tip] A path through each topic
-> 1. **Topic page** (concept page): definitions, worked examples, traps; its `lecture` callouts carry what Prof. Snyder (Oct 19: the guest lecturer, so titled) said about the idea in class, condensed from the recordings.
+> 1. **Topic page** (concept page): definitions, worked examples, traps; its `lecture` callouts carry what was said about the idea in class, condensed from the recordings.
 > 2. **Lecture pages**: what each lecture covered, pointing to the topics.
 > 3. **Folded questions**: answer first.
 > 4. **Problem families**, one exam problem type each.
@@ -47,7 +49,7 @@ Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Sny
 ### [[5-dft-and-fft/index|Unit 5 · The DFT and FFT]] — Lectures 20–26
 - **DFT:** [[concepts/dft|DFT]] · [[concepts/zero-padding|zero padding]] · [[concepts/circular-shift-and-reversal|circular shift and reversal]] · [[concepts/dft-properties|DFT properties]] · [[concepts/circular-convolution|circular convolution]]
 - **Spectral analysis:** [[concepts/periodic-sinc|periodic sinc]] · [[concepts/spectral-leakage|spectral leakage]] · [[concepts/spectral-analysis|spectral analysis]] · [[concepts/frequency-resolution|frequency resolution]] · [[concepts/window-functions|window functions]]
-- **After Midterm 2:** [[concepts/short-time-fourier-transform|STFT and spectrograms]] (bonus, not tested) · [[concepts/fast-fourier-transform|FFT]] · [[concepts/butterfly-diagram|butterfly diagram]] · [[concepts/fast-convolution|fast convolution]]
+- **FFT and fast convolution:** [[concepts/short-time-fourier-transform|STFT and spectrograms]] (bonus, not tested) · [[concepts/fast-fourier-transform|FFT]] · [[concepts/butterfly-diagram|butterfly diagram]] · [[concepts/fast-convolution|fast convolution]]
 
 *Lectures: [[5-dft-and-fft/20-discrete-fourier-transform|20]] · [[5-dft-and-fft/21-dft-properties|21]] · [[5-dft-and-fft/22-spectral-analysis|22]] · [[5-dft-and-fft/23-spectral-analysis-and-window-functions|23]] · [[5-dft-and-fft/24-short-time-fourier-transform-and-spectrograms|24]] (not tested) · [[5-dft-and-fft/25-fast-fourier-transform|25]] · [[5-dft-and-fft/26-fast-convolution-via-the-dft|26]]*
 
@@ -62,18 +64,18 @@ Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Sny
 - **Digital rate conversion:** [[concepts/downsampling|downsampling]] · [[concepts/decimation|decimation]] · [[concepts/upsampling|upsampling]] · [[concepts/interpolator|interpolator]] · [[concepts/rate-conversion|rate conversion by U/D]]
 - **Practical A/D and D/A:** [[concepts/sample-and-hold-and-quantization|sample-and-hold and quantization]] · [[concepts/zero-order-hold|zero-order hold, compensation filter, upsampled D/A]]
 
-*Lectures: [[7-multirate/30-downsampling-and-decimation|30]] · [[7-multirate/31-upsampling-and-interpolation|31]] · [[7-multirate/32-practical-sampling-and-reconstruction|32]] (the last content lecture)*
+*Lectures: [[7-multirate/30-downsampling-and-decimation|30]] · [[7-multirate/31-upsampling-and-interpolation|31]] · [[7-multirate/32-practical-sampling-and-reconstruction|32]]*
 
 ### Practice
 [[problems/index|Problem families]] (18) · [[homework/index|Homework]] (HW7: [[exams/quiz-2|Quiz 2]]; HW11–HW12: [[exams/quiz-3|Quiz 3]]) · [[demos/practice-drills|Practice drills]] · [[demos/index|Demos]]
 
-### Exams
+### Exams and practice
 [[exams/index|Exams hub]]
-- **Midterm 1** (L1–11, Sep 30): [[exams/midterm-1/index|review guide]] · [[exams/midterm-1/cheat-sheet|cheat sheet]] · [[exams/midterm-1/true-false-bank|T/F]] and [[exams/midterm-1/system-property-bank|system-property]] banks · [[exams/midterm-1/past-exams/index|past exams]]
+- **Midterm 1** (L1–11): [[exams/midterm-1/index|overview]] · [[exams/midterm-1/cheat-sheet|cheat sheet]] · [[exams/midterm-1/true-false-bank|T/F]] and [[exams/midterm-1/system-property-bank|system-property]] banks · [[exams/midterm-1/past-exams/index|past exams]]
 - **Quiz 2** (L13–18): [[exams/quiz-2|review]]
-- **Midterm 2** (Units 3–5, L13–23, **Wed Nov 4, 7–9 pm**): [[exams/midterm-2/index|review guide]] · [[exams/midterm-2/practice-exam|practice midterm]] · [[exams/midterm-2/true-false-bank|T/F bank]] · [[exams/midterm-2/past-exams/index|past exams]]
+- **Midterm 2** (Units 3–5, L13–23): [[exams/midterm-2/index|overview]] · [[exams/midterm-2/practice-exam|practice midterm]] · [[exams/midterm-2/true-false-bank|T/F bank]] · [[exams/midterm-2/past-exams/index|past exams]]
 - **Quiz 3** (L25–29, HW10–12): [[exams/quiz-3|review]]
-- **Final exam** (**Tue Dec 15, 1:30–4:30 pm**, 100 Noyes Lab for NetIDs aa–lz, 2079 Natural History for ma–zz; three double-sided sheets; roughly equal thirds: Midterm 1, Midterm 2 and post-Midterm 2 content): [[exams/final/index|review guide]] · [[exams/final/formula-sheet|formula sheet]] · [[exams/final/practice-final|practice final]]
+- **Final exam** (everything, in roughly equal thirds): [[exams/final/index|overview]] · [[exams/final/formula-sheet|formula sheet]] · [[exams/final/practice-final|practice final]]
 
 ### Reference
 [[concepts/index|All topics]], one line each ([[concepts/concept-map.canvas|concept map]], Units 1–2) · [[supplements/index|Supplements]] (summary, tables, notation)
@@ -116,7 +118,7 @@ Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Sny
 > The picture behind it.
 
 > [!lecture] In lecture
-> What Prof. Snyder said in class (Oct 19: the guest lecturer) — condensed from the recording, lightly edited.
+> What was said in class — condensed from the recording, lightly edited.
 
 > [!derivation]-
 > Folded derivation.
@@ -127,7 +129,5 @@ Notes for **ECE 310 — Digital Signal Processing** (UIUC, Fall 2026, Profs. Sny
 > [!success]- Answer
 > Folded solution.
 
-*Status (Dec 5, 2026): Lectures 1–32, all the content lectures of the course. New since Midterm 2 (Nov 4): [[concepts/short-time-fourier-transform|STFT]] (bonus), [[concepts/fast-fourier-transform|FFT]], [[concepts/butterfly-diagram|butterfly diagrams]], [[concepts/fast-convolution|fast convolution]], and [[6-filter-design/index|Unit 6 · Filter design]]: Lecture 27 (now compared with the completed slides), [[6-filter-design/28-fir-filter-design|Lecture 28]] (linear-phase FIR filters), [[6-filter-design/29-window-method-for-fir-filter-design|Lecture 29]] (window method); and [[7-multirate/index|Unit 7 · Multirate and practical conversion]]: [[7-multirate/30-downsampling-and-decimation|Lecture 30]] (downsampling and decimation, now with the instructor's ink), [[7-multirate/31-upsampling-and-interpolation|Lecture 31]] (upsampling, interpolation, rate conversion by U/D) and [[7-multirate/32-practical-sampling-and-reconstruction|Lecture 32]] (practical A/D and D/A, the zero-order hold; written from the notes and the blank slides, so its two slide questions are worked on the site). The lecture recordings stop at Nov 9: Lectures 28–32 have no `lecture` callouts. Walkthrough [[homework/hw10|HW10]] (matches the official key); HW11 and HW12 are worked on the [[exams/quiz-3|Quiz 3 review]] (this site's answers; no official key yet), next to a practice quiz for Lectures 25–29.*
-
 ### Sources for this page
-Snyder, ECE 310 notes and slides L1–32 (Fall 2026); lecture recordings Oct 2 – Nov 9 (condensed; none available for Lectures 28–32); notation supplement; exam cover pages.
+Snyder, ECE 310 notes and slides L1–32 (Fall 2026); lecture recordings (condensed; none for Lectures 13 and 28–32); notation supplement; exam cover pages.

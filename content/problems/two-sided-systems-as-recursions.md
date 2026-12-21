@@ -1,7 +1,7 @@
 ---
 title: "Two-sided systems as recursions"
 description: "Computing a stable non-causal H(z): split it by partial fractions into a causal part run forward and an anti-causal part run backward; what a \"non-causal LCCDE\" means. FA2025 #7b, FA2024 #8a."
-tags: [problem-family, problem, midterm-1, lccde, stability, roc, z-transform]
+tags: [problem-family, problem, lccde, stability, roc, z-transform]
 family_frequency: "2 of 7 exams"
 typical_points: "5–8"
 lectures: [5, 9, 10, 11]

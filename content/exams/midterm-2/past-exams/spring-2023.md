@@ -1,7 +1,7 @@
 ---
 title: "Spring 2023 · Midterm 2"
 description: "Spring 2023 ECE 310 Midterm 2 (Liang, Moon, Snyder) with folded solutions: T/F, DTFT symmetry vs periodicity, inverse DTFT of an impulse, a comb filter, a complex response, an odd undersampled spectrum, aliased cosines, DFT problems."
-tags: [exam, midterm-2]
+tags: [exam]
 ---
 
 *Wed Apr 5, 2023 · 7:00–9:00 pm · Profs. Liang, Moon, Snyder · 10 problems, 100 points · one handwritten two-sided sheet, no calculator · "calculate / determine / find" means closed form · T/F +2 / −1 / 0 blank · typed key.*

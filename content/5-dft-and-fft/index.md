@@ -1,12 +1,12 @@
 ---
 title: "Unit 5 · The DFT and FFT"
 description: "Lectures 20–26: the DFT as N samples of the DTFT, zero padding, circular shifts and convolution; spectral analysis and window functions; the STFT (bonus); the FFT, butterfly diagrams and fast convolution."
-tags: [dft, spectral-analysis, fft, midterm-2]
+tags: [dft, spectral-analysis, fft]
 ---
 
-*Unit 5 · Lectures 20 (Oct 16) to 26 (Nov 6) · prev: [[4-sampling-and-reconstruction/index|Unit 4]] · next: [[6-filter-design/index|Unit 6]] · Lectures 20–23 are Midterm 2 content, 24 is a bonus lecture, 25–26 come after the midterm*
+*Unit 5 · Lectures 20 (Oct 16) to 26 (Nov 6) · prev: [[4-sampling-and-reconstruction/index|Unit 4]] · next: [[6-filter-design/index|Unit 6]] · Lecture 24 is a bonus lecture*
 
-**Midterm 2** (Wed Nov 4, 7–9 pm) covers all of Unit 5 → [[exams/midterm-2/index|Midterm 2 review]]. DFT properties (circular shift, reversal, modulation, symmetry) are tested; computing circular convolution is not (instructor).
+**Midterm 2** covers Lectures 20–23 of Unit 5 → [[exams/midterm-2/index|Midterm 2 overview]]. DFT properties (circular shift, reversal, modulation, symmetry) were tested; computing circular convolution was not.
 
 - Implement the DTFT on a DSP chip, or in a Python function? An infinite sum over a continuous $\omega$: not achievable. Keep $N$ samples, evaluate $N$ frequencies $\omega_k=\frac{2\pi k}{N}$: the DFT, a practical realization of values of the DTFT.
 - Evaluating at $N$ points makes both domains periodic, so every property returns with modular arithmetic: circular shift, reversal, convolution. Zero padding does two jobs: a finer look at the same DTFT, and making circular convolution linear.
@@ -52,12 +52,12 @@ tags: [dft, spectral-analysis, fft, midterm-2]
 > - **Circular shift and reversal:** $x[\langle n-m\rangle_N]\leftrightarrow e^{-j\frac{2\pi km}{N}}X[k]$; $\;x[\langle -n\rangle_N]\leftrightarrow X[\langle -k\rangle_N]$; $\;x^*[n]\leftrightarrow X^*[\langle -k\rangle_N]$.
 > - **Finite cosine** ([[concepts/periodic-sinc|periodic sinc]]): $A\cos(\omega_0n)$ on $N$ samples $\leftrightarrow\frac A2C(\omega-\omega_0)+\frac A2C(\omega+\omega_0)$, lobe height $\frac{AN}{2}$, width $\frac{4\pi}{N}$; DFT has two bins iff $\frac{\omega_0N}{2\pi}\in\mathbb Z$.
 > - **Resolution and windows:** $N\gt\frac{4\pi}{\Delta\omega}$ (full lobe), $\frac{2\pi}{\Delta\omega}$ (half); rectangular $-13$ dB vs Hamming $-42$ dB with twice the lobe width.
-> - **FFT** ([[concepts/fast-fourier-transform|FFT]], after Midterm 2): split into even and odd samples, merge the half-length DFTs with $X[k]=A[k]+W_N^kB[k]$, $X[k+\frac N2]=A[k]-W_N^kB[k]$; $\log_2N$ stages of $N$ multiply-adds.
+> - **FFT** ([[concepts/fast-fourier-transform|FFT]]): split into even and odd samples, merge the half-length DFTs with $X[k]=A[k]+W_N^kB[k]$, $X[k+\frac N2]=A[k]-W_N^kB[k]$; $\log_2N$ stages of $N$ multiply-adds.
 > - **Fast convolution** ([[concepts/fast-convolution|fast convolution]]): zero-pad $x$ (length $N$) and $h$ (length $L$) to $M\ge N+L-1$; then $x*h=\mathrm{IDFT}\{X_{zp}[k]\,H_{zp}[k]\}$.
 
 > [!exam] Exam
-> DFT computation and properties on 7/7 past Midterm 2 exams, spectral analysis on 6/7, linear vs circular convolution and the FFT on 2/7 (neither on Fall 2026 Midterm 2): [[exams/midterm-2/index|Midterm 2]] · [[exams/midterm-2/past-exams/index|past exams]] · families: [[problems/dft-values-and-zero-padding|DFT values and zero padding]] · [[problems/circular-convolution-and-dft-properties|circular convolution and DFT properties]] · [[problems/dft-spectral-analysis|DFT spectral analysis]].
-> After the midterm: the FFT, butterfly diagrams and fast convolution are [[homework/hw10|HW10]] material and belong to the post-midterm third of the final (announced Nov 9). Formula sheet and practice problems: [[exams/quiz-3|Quiz 3 review]].
+> DFT computation and properties on 7/7 past Midterm 2 exams, spectral analysis on 6/7, linear vs circular convolution and the FFT on 2/7: [[exams/midterm-2/index|Midterm 2]] · [[exams/midterm-2/past-exams/index|past exams]] · families: [[problems/dft-values-and-zero-padding|DFT values and zero padding]] · [[problems/circular-convolution-and-dft-properties|circular convolution and DFT properties]] · [[problems/dft-spectral-analysis|DFT spectral analysis]].
+> After the midterm: the FFT, butterfly diagrams and fast convolution are [[homework/hw10|HW10]] material and belong to the post-midterm third of the final ([[exams/final/index|final exam overview]]). Formula sheet and practice problems: [[exams/quiz-3|Quiz 3 review]].
 
 ## Related
 [[4-sampling-and-reconstruction/index|Unit 4]] · [[6-filter-design/index|Unit 6]] · [[concepts/dtft|DTFT]] · [[concepts/dft|DFT]] · [[concepts/spectral-analysis|spectral analysis]] · [[concepts/index|Concepts]] · [[exams/index|Exams]]

@@ -104,7 +104,7 @@ Discrete-time harmonics $e^{j\frac{2\pi}{N_0}kn}$: only $N_0$ are distinct, sinc
 > $$
 > The DTFS evaluates the DTFT at $N_0$ evenly spaced frequencies; the only difference is the $1/N_0$. Worked for the pulse on the [[concepts/dtft|DTFT]] page (Exercise 2).
 
-## 4. Midterm 2 quick check
+## 4. Quick check
 
 > [!question] Q1 · DTFS from DTFT samples
 > $\tilde x[n]$ has period $4$; one period is $\{\underset{\uparrow}{1},2,0,0\}$. Use $c_k=\frac{1}{N_0}X_d(\frac{2\pi k}{N_0})$ to find $c_0,\dots,c_3$; check the synthesis at $n=1$.
@@ -129,7 +129,7 @@ Discrete-time harmonics $e^{j\frac{2\pi}{N_0}kn}$: only $N_0$ are distinct, sinc
 > - Discrete-time period: $N_0=L$ from $\omega_0/2\pi=K/L$, not $2\pi/\omega_0$ ([[concepts/periodic-signals|periodic signals]]).
 
 > [!exam] Exam
-> Fall 2026 MT2 (Wed Nov 4) covers Lecture 13, but computing a CTFS or DTFS is starred (not required). What returns: DTFT samples, $X[k]=X_d(\frac{2\pi k}{N})$ ([[concepts/dft|DFT]]), and the CTFT as $X_a(\Omega)$.
+> Computing a CTFS or DTFS is starred in the notes (not required). What returns: DTFT samples, $X[k]=X_d(\frac{2\pi k}{N})$ ([[concepts/dft|DFT]]), and the CTFT as $X_a(\Omega)$.
 > - [[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #7 · [[exams/midterm-2/past-exams/fall-2023|FA2023 MT2]] #1(h) · [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #6(c) · [[homework/hw6|HW6]] #1
 
 **Where it appears:** [[3-fourier-analysis/13-fourier-analysis-and-the-dtft|Lecture 13]] §2–3 (slides 7–13), [[3-fourier-analysis/12-convolution-as-template-matching|Lecture 12]]; [[homework/hw6|HW6]] #1; returns with the DFT ([[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #7, [[exams/midterm-2/past-exams/fall-2023|FA2023 MT2]] #1(h)).

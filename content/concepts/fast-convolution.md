@@ -125,7 +125,7 @@ The notes make the same point ("$3N\log_2N+N\gt N^2$ for some values of $N$"), a
 > - The same wrap-around is why you cannot low-pass filter by zeroing DFT bins ([[concepts/ideal-filters|ideal filters]]).
 
 > [!exam] Homework and old exams
-> [[homework/hw10|HW10]] #2 (linear vs circular, smallest $N$) and #3 (zeros for the DFT and radix-2 methods). The same count on [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2 #11]]. Not on Fall 2026 Midterm 2; post-midterm material for the final.
+> [[homework/hw10|HW10]] #2 (linear vs circular, smallest $N$) and #3 (zeros for the DFT and radix-2 methods). The same count on [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2 #11]]. Post-Midterm 2 material (final exam).
 
 **Where it appears:** [[5-dft-and-fft/26-fast-convolution-via-the-dft|Lecture 26]] §1–2.1 (eqs. 1–11, slides 3–7) · [[homework/hw10|HW10]] #2–#3 · ECE 311 Lab 5.
 
@@ -133,4 +133,4 @@ The notes make the same point ("$3N\log_2N+N\gt N^2$ for some values of $N$"), a
 [[concepts/circular-convolution|circular convolution]] · [[concepts/convolution|convolution]] · [[concepts/zero-padding|zero padding]] · [[concepts/fast-fourier-transform|FFT]] · [[concepts/dft-properties|DFT properties]] · [[5-dft-and-fft/index|Unit 5]]
 
 ### Sources for this page
-Snyder, Lecture 26 notes (§1–2.1, eqs. 1–11) and annotated slides 1–7, Nov 6, 2026; lecture recording Nov 6 and the makeup recording posted Nov 6 (condensed). The operation counts of §4, the practice problem and the code are worked here (`tools/verify_l24_27.py`).
+Snyder, Lecture 26 notes (§1–2.1, eqs. 1–11) and annotated slides 1–7, Nov 6, 2026; lecture recording Nov 6 and the makeup recording posted Nov 6 (condensed). The operation counts of §4, the practice problem and the code are worked here.

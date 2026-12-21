@@ -1,7 +1,7 @@
 ---
 title: "Eigenfunctions of LTI systems"
 description: "Feed zⁿ (all n) into an LTI system and zⁿ comes out scaled by H(z): why the z-transform exists, convolution becomes multiplication, a zero blocks and a pole resonates."
-tags: [concept, systems, z-transform, midterm-1]
+tags: [concept, systems, z-transform]
 aliases: ["eigenfunction", "eigenfunctions", "eigenvalue", "eigensequence", "eigensignal"]
 ---
 

@@ -4,13 +4,13 @@ description: "Topics of Lectures 12–16: periodic signals, Fourier series to th
 tags: [dtft, frequency-response, fourier-analysis]
 ---
 
-*Unit 3 · Lectures 12–16 · Midterm 2 · prev: [[2-z-transform/index|Unit 2]] · next: [[4-sampling-and-reconstruction/index|Unit 4]]*
+*Unit 3 · Lectures 12–16 · prev: [[2-z-transform/index|Unit 2]] · next: [[4-sampling-and-reconstruction/index|Unit 4]]*
 
 - L13, the 210 route: periodic signals, harmonics, Fourier series, then let the period grow — the transform. In discrete time only one $2\pi$ window of frequencies is distinct, so every DTFT repeats.
 - L14, one step from the z-transform: $X_d(\omega)=X(z)$ on the unit circle when the ROC contains it. Marginal cases — ROC on $\lvert z\rvert=1$, periodic signals — get Dirac impulses. Two properties unique to the DTFT: $2\pi$-periodicity, Hermitian symmetry.
 - L15–16, 210's frequency response from a new angle: the DTFT of $h[n]$. One frequency in, the same frequency out, rescaled by $H_d(\omega_0)$; real $h$: the cosine rule; $Y_d=H_dX_d$ filters. Magnitude is easy, phase is the skill: symmetric FIR → linear phase → group delay.
 
-**Midterm 2:** Wed Nov 4, 7–9 pm, Lectures 13–23 (this unit opens it) → [[exams/midterm-2/index|Midterm 2 review]].
+**Midterm 2:** Lectures 13–23 (this unit opens it) → [[exams/midterm-2/index|Midterm 2 overview]].
 
 ## Topics
 

@@ -4,7 +4,7 @@ description: "Lectures 27–29: ideal filters and why they are unattainable, fil
 tags: [filter-design]
 ---
 
-*Unit 6 · Lectures 27 (Mon Nov 9) to 29 (Mon Nov 16) · prev: [[5-dft-and-fft/index|Unit 5]] · next: [[7-multirate/index|Unit 7]] · on Nov 9 the instructor planned Lectures 27–29 for filter design, then a last unit on multirate signal processing · all of it is after Midterm 2*
+*Unit 6 · Lectures 27 (Mon Nov 9) to 29 (Mon Nov 16) · prev: [[5-dft-and-fft/index|Unit 5]] · next: [[7-multirate/index|Unit 7]] · Lectures 27–29 cover filter design; the course ends with a unit on multirate signal processing*
 
 - So far "filter" meant any LTI system we happened to analyse. Now the direction is reversed: given what should pass and what should be removed, **design** the system.
 - The ideal answer, a box in frequency, is a sinc in time: endless, two-sided, not summable. Every real filter is an approximation, and the unit's vocabulary (ripple, attenuation, transition band) measures how good the approximation is.
@@ -49,7 +49,7 @@ tags: [filter-design]
 > - **From a low-pass:** high-pass $\delta[n]-d_{lpf}[n]$ ($N$ odd) or $(-1)^n\tilde d_{lpf}[n]$ with cutoff $\pi-\omega_c$; band-pass $2\cos(\omega_0n)\,d_{lpf}[n]$, $\omega_0=\frac{\omega_u+\omega_l}{2}$, $\omega_c=\frac{\omega_u-\omega_l}{2}$; band-stop $\delta[n]-d_{bpf}[n]$ ($N$ odd).
 
 > [!exam] Final exam
-> Announced Nov 9: the final is expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content, which is HW10–HW13: the FFT and fast convolution ([[5-dft-and-fft/index|Unit 5]]), this unit and [[7-multirate/index|multirate]]. Practice so far: [[homework/hw11|HW11]] (Lecture 27) and HW12 (Lectures 28–29: generalized linear phase, window method). Both are worked, with a practice quiz, on the [[exams/quiz-3|Quiz 3 review]].
+> The final covered the whole course in roughly equal thirds: Midterm 1 content, Midterm 2 content and post-Midterm 2 content (HW10–HW12: the FFT and fast convolution in [[5-dft-and-fft/index|Unit 5]], this unit and [[7-multirate/index|multirate]]). Practice: [[homework/hw11|HW11]] (Lecture 27) and HW12 (Lectures 28–29: generalized linear phase, window method), both worked with a practice quiz on the [[exams/quiz-3|Quiz 3 review]]; the [[exams/final/practice-final|practice final]].
 
 ## Related
 [[5-dft-and-fft/index|Unit 5]] · [[concepts/frequency-response|frequency response]] · [[concepts/magnitude-and-phase-response|magnitude and phase response]] · [[concepts/sampling|sampling]] · [[concepts/aliasing|aliasing]] · [[concepts/index|Concepts]] · [[exams/index|Exams]]

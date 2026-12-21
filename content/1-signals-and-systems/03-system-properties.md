@@ -1,7 +1,7 @@
 ---
 title: "Lecture 3 — Discrete-time systems: linearity, time-invariance, causality, stability"
 description: "What a discrete-time system is, and how to prove or disprove the four properties of every Midterm 1 property table: linearity, time-invariance, causality, BIBO stability."
-tags: [lecture, midterm-1, systems]
+tags: [lecture, systems]
 lecture: 3
 ---
 

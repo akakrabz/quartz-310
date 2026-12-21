@@ -66,7 +66,7 @@ aliases: ["periodic signal", "fundamental period", "harmonics", "discrete-time s
 - Every [[concepts/dtft|DTFT]] is $2\pi$-periodic for the same reason: $e^{-j(\omega+2\pi)n}=e^{-j\omega n}$.
 - A sinusoid is a sum of two $e^{\pm j\omega_0n}$ ([[concepts/complex-exponential|complex exponential]]); an LTI system sees each as an [[concepts/eigenfunctions-of-lti-systems|eigenfunction]] at frequency $\omega_0$ read modulo $2\pi$ ([[concepts/frequency-response|frequency response]]).
 
-## 4. Midterm 2 quick check
+## 4. Quick check
 
 > [!question] Q1 · Period of a sum
 > Find the fundamental period of $x[n]=\cos(\frac{3\pi}{10}n)+\sin(\frac{\pi}{4}n)$.
@@ -88,7 +88,7 @@ aliases: ["periodic signal", "fundamental period", "harmonics", "discrete-time s
 > - $\omega=\pi$ is the highest discrete-time frequency; $\omega=1.9\pi$ is low (it equals $-0.1\pi$).
 
 > [!exam] Exam
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Never a problem of its own: it settles sampling and aliasing answers ($\omega$ modulo $2\pi$, the sign of a sine). Family: [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]].
+> Never a problem of its own: it settles sampling and aliasing answers ($\omega$ modulo $2\pi$, the sign of a sine). Family: [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]].
 > - [[exams/midterm-2/past-exams/fall-2023|FA2023 MT2]] #3 · [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #1(a), #9(b) · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #1(a) · [[exams/midterm-2/true-false-bank|MT2 T/F bank]] Q3–Q5
 
 **Where it appears:** [[3-fourier-analysis/13-fourier-analysis-and-the-dtft|Lecture 13]] §1 (slides 3–6); [[homework/hw6|HW6]] #7, HW7 #2; background for [[concepts/fourier-series|Fourier series]], [[concepts/dtft|DTFT]] periodicity, [[concepts/aliasing|aliasing]] (Lecture 19); [[exams/midterm-2/true-false-bank|MT2 T/F bank]] Q3–Q5.

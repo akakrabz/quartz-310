@@ -1,7 +1,7 @@
 ---
 title: "Unbounded outputs and pole matching"
 description: "\"Which inputs give an unbounded output?\": pole bookkeeping for Y(z) = H(z)X(z), unstable versus marginally stable systems, resonance at a unit-circle pole, inputs whose zeros cancel a pole."
-tags: [problem-family, problem, midterm-1, stability, z-transform, roc]
+tags: [problem-family, problem, stability, z-transform, roc]
 family_frequency: "7 of 7 exams"
 typical_points: "6–10"
 lectures: [4, 9, 10, 11]

@@ -1,7 +1,7 @@
 ---
 title: "Frequency response"
 description: "H_d(ω), the DTFT of h[n]: equals H(z) on the unit circle for stable systems; e^{jω₀n} in, H_d(ω₀)e^{jω₀n} out; real h turns cosines into scaled, shifted cosines; Y_d = X_dH_d for any input."
-tags: [concept, frequency-response, dtft, midterm-2]
+tags: [concept, frequency-response, dtft]
 aliases: ["frequency response", "sinusoidal response", "response to sinusoids", "steady-state response", "cosine rule"]
 ---
 
@@ -153,7 +153,7 @@ Notes Figure 1. **Zeros notch, poles peak:** $1+z^{-4}$ removes $\frac{\pi}{4}$ 
 | $y[n]=x[n]+2x[n-3]+x[n-6]$ | $\left(2+2\cos3\omega\right)e^{-j3\omega}$ | [[exams/midterm-2/past-exams/spring-2025\|SP2025 MT2]] #3 |
 | $y[n]=x[n]+x[n-10]$ | $2\cos(5\omega)\,e^{-j5\omega}$ | [[homework/hw6\|HW6]] #6 |
 
-## 5. Midterm 2 quick check
+## 5. Quick check
 
 > [!question] Q1 · Sines through a first difference
 > $y[n]=x[n]-x[n-1]$. Find $y[n]$ for $x[n]=5+4\sin(\frac{\pi}{3}n-\frac{\pi}{4})+2\cos(\pi n)$, all $n$.
@@ -182,7 +182,7 @@ Notes Figure 1. **Zeros notch, poles peak:** $1+z^{-4}$ removes $\frac{\pi}{4}$ 
 > - Real $h$ ⇒ $H_d(\pm\pi)$ real; a formula giving different values at $\pm\pi$ jumps there ([[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #4).
 
 > [!exam] Exam
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Sinusoid response from a given $H_d$ or $H(z)$: 5 of 7 past exams, 8–18 points. First decide whether $h$ is real. Family: [[problems/lti-response-to-sinusoids|LTI response to sinusoids]].
+> Sinusoid response from a given $H_d$ or $H(z)$: 5 of 7 past exams, 8–18 points. First decide whether $h$ is real. Family: [[problems/lti-response-to-sinusoids|LTI response to sinusoids]].
 > - [[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #3, #4 · [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #3, #4 · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #5, #6 · [[exams/midterm-2/past-exams/fall-2023|FA2023 MT2]] #4 · [[exams/midterm-2/past-exams/fall-2021|FA2021 MT2]] #1(a), #2(c) · [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2]] #1(d), #6, #7 · [[homework/hw6|HW6]] #5–#7 · HW7 #2, #4 ([[exams/quiz-2|Quiz 2 page]])
 
 **Where it appears:** [[3-fourier-analysis/15-frequency-response|L15]] (slides 4–11), [[3-fourier-analysis/16-magnitude-and-phase-response|L16]]; [[problems/lti-response-to-sinusoids|LTI response to sinusoids]]; [[homework/hw6|HW6]] #5–#7; HW7 #2, #4 on [[exams/quiz-2|Quiz 2]]; [[demos/frequency-response-explorer|frequency response explorer]].

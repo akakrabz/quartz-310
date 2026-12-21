@@ -1,7 +1,7 @@
 ---
 title: "Finite-length convolution"
 description: "Convolve two short sequences with n = 0 marked: predict start, end and length, compute by shifted copies, table or matrix, then run the sum and alternating-sum checks. On every past Midterm 1."
-tags: [problem-family, problem, convolution, midterm-1]
+tags: [problem-family, problem, convolution]
 family_frequency: "7 of 7 exams"
 typical_points: "5–10"
 lectures: [4]

@@ -1,7 +1,7 @@
 ---
 title: "Nyquist criterion"
 description: "Bandlimited signals (X_a(Ω) = 0 for |Ω| > 2πB), the Nyquist criterion f_s > 2B derived twice, Nyquist rate and period, above/at/below with Lecture 17's triangle, sampling exactly at 2B."
-tags: [concept, sampling, nyquist, aliasing, midterm-2]
+tags: [concept, sampling, nyquist, aliasing]
 aliases: ["Nyquist criterion", "Nyquist rate", "Nyquist frequency", "Nyquist period", "Nyquist interval", "Nyquist sampling theorem", "bandlimited", "bandlimited signal", "guard band", "sampling at the Nyquist rate"]
 ---
 
@@ -129,7 +129,7 @@ Same inequality as §1's non-overlap condition: the copy at $2\pi$ starts at $2\
 > - $f_s=800$ Hz: $440$ Hz lands at $1.1\pi\equiv-0.9\pi$, same as a $360$ Hz tone: aliased.
 > - $f_s=880$ Hz: $\sin(2\pi\cdot440\,t)$ samples to $\sin(\pi n)=0$; the criterion is strict.
 
-## 5. Midterm 2 quick check
+## 5. Quick check
 
 > [!question] Q1 · Nyquist rates
 > Find the Nyquist rate of (a) $x_a(t)=\cos(300\pi t)\cos(100\pi t)$, (b) $x_a\!\left(\frac t2\right)$, (c) $x_a^2(t)$.
@@ -156,7 +156,7 @@ Same inequality as §1's non-overlap condition: the copy at $2\pi$ starts at $2\
 > - Some exams allow aliasing outside a filter's passband and ask for $T\gt T_N$ ([[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #5(c); [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]]).
 
 > [!exam] On past exams
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Nyquist rate or period $T_N$ of a given spectrum, then $X_d(\omega)$ above, at or below it; T/F on bandlimiting and the strict inequality. Practice: [[problems/sampling-and-the-nyquist-rate|Sampling and the Nyquist rate]].
+> Nyquist rate or period $T_N$ of a given spectrum, then $X_d(\omega)$ above, at or below it; T/F on bandlimiting and the strict inequality. Practice: [[problems/sampling-and-the-nyquist-rate|Sampling and the Nyquist rate]].
 > - [[exams/midterm-2/past-exams/fall-2019|FA2019]] #9(a) · [[exams/midterm-2/past-exams/spring-2021|SP2021]] #1(b), #8(a) · [[exams/midterm-2/past-exams/fall-2021|FA2021]] #1(e), #5(a) · [[exams/midterm-2/past-exams/spring-2023|SP2023]] #1(b), (e), #7(a) · [[exams/midterm-2/past-exams/fall-2023|FA2023]] #1(d) · [[exams/midterm-2/past-exams/fall-2024|FA2024]] #5(a) · [[exams/midterm-2/past-exams/spring-2025|SP2025]] #5(a) · [[exams/midterm-2/true-false-bank|T/F bank]] §4
 
 **Where it appears:** [[4-sampling-and-reconstruction/17-ideal-analog-to-digital-conversion|L17]] §2, [[4-sampling-and-reconstruction/19-aliasing|L19]] §1 and §2.1 (slide 7); HW7 #3 ([[exams/quiz-2|Quiz 2 page]]); [[homework/hw8|HW8]] #3(c) ($T_{\max}=2.5$ ms for $\cos(400\pi t)$), #5(a), #6(a); [[problems/sampling-and-the-nyquist-rate|sampling family]]; [[exams/midterm-2/true-false-bank|T/F bank]]; [[demos/sampling-explorer|sampling explorer]].

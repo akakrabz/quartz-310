@@ -137,4 +137,4 @@ A phase plot of a GLP filter gives away most of the filter. The slope gives the 
 [[concepts/glp-filter-types|the four types]] · [[concepts/linear-phase-fir-filters|shift, then truncate]] · [[concepts/group-delay|group delay]] · [[concepts/magnitude-and-phase-response|magnitude and phase response]] · [[concepts/window-method|window method]] · [[6-filter-design/index|Unit 6]]
 
 ### Sources for this page
-Snyder, Lecture 28 notes (§2.5–3, eqs. 15–23) and completed slides 25–27, Nov 11 and 13, 2026. Example 3(a) and (b) are the instructor's ink; (c), (d), the check at $\frac\pi2$ and the phase-plot practice are worked here. No recording of these classes was available. Every formula and number is recomputed in `tools/verify_l28_30.py`; the figure comes from `tools/figs_l28_30.py`.
+Snyder, Lecture 28 notes (§2.5–3, eqs. 15–23) and completed slides 25–27, Nov 11 and 13, 2026. Example 3(a) and (b) are the instructor's ink; (c), (d), the check at $\frac\pi2$ and the phase-plot practice are worked here. No recording of these classes was available. Every formula and number is recomputed.

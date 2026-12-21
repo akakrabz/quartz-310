@@ -104,7 +104,7 @@ The two operations side by side (a summary added here):
 > - $U$ is a positive integer, and the zeros go after every sample, including the last one.
 
 > [!exam] After Midterm 2
-> Post-Midterm 2 material for the final (its last third: HW10–HW13). No homework on upsampling was among the course files on Dec 5. Older exams already use $X_d(3\omega)$: [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #1(d) (zero padding versus upsampling) · [[exams/midterm-2/past-exams/fall-2025|FA2025 MT2]] #7 (a repeated DFT is an upsampled signal).
+> Post-Midterm 2 material (final exam). Older exams already use $X_d(3\omega)$: [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #1(d) (zero padding versus upsampling) · [[exams/midterm-2/past-exams/fall-2025|FA2025 MT2]] #7 (a repeated DFT is an upsampled signal).
 
 **Where it appears:** [[7-multirate/31-upsampling-and-interpolation|Lecture 31]] §1.1–1.2 (eqs. 1–12, Figure 1, slides 3–7, Example 1) · used again in [[7-multirate/32-practical-sampling-and-reconstruction|Lecture 32]] to upsample before a zero-order hold ([[concepts/zero-order-hold|zero-order hold]] §4).
 
@@ -112,4 +112,4 @@ The two operations side by side (a summary added here):
 [[concepts/interpolator|interpolator]] · [[concepts/downsampling|downsampling]] · [[concepts/rate-conversion|rate conversion by U/D]] · [[concepts/zero-padding|zero padding]] · [[concepts/dtft|DTFT]] · [[concepts/time-invariance|time-invariance]] · [[7-multirate/index|Unit 7]]
 
 ### Sources for this page
-Snyder, Lecture 31 notes (§1.1–1.2, eqs. 1–12, Figure 1) and completed slides 3–7 (Nov 30, 2026). The answers to slide 3, slide 4 and Example 1 are the instructor's ink. No recording was available. The comparison table, the two properties in §1, the quick check and the traps are added here. Every number is recomputed in `tools/verify_l31_32.py` (eq. 12 is tested on random sequences); figures from `tools/figs_l31_32.py`.
+Snyder, Lecture 31 notes (§1.1–1.2, eqs. 1–12, Figure 1) and completed slides 3–7 (Nov 30, 2026). The answers to slide 3, slide 4 and Example 1 are the instructor's ink. No recording was available. The comparison table, the two properties in §1, the quick check and the traps are added here. Every number is recomputed (eq. 12 is tested on random sequences).

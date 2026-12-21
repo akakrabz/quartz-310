@@ -1,10 +1,10 @@
 ---
 title: "Unit 1 · Signals and systems"
 description: "Topics of Lectures 1–5: sequences and complex numbers, the four system properties, impulse response and convolution, difference equations. Tested on Midterm 1."
-tags: [midterm-1, signals, systems, convolution, lccde]
+tags: [signals, systems, convolution, lccde]
 ---
 
-*Unit 1 · Lectures 1–5 · Midterm 1 · next: [[2-z-transform/index|Unit 2]]*
+*Unit 1 · Lectures 1–5 · next: [[2-z-transform/index|Unit 2]]*
 
 - Signals (L1–2), four system properties (L3), LTI systems: one $h[n]$, output by convolution (L4), run as difference equations (L5).
 

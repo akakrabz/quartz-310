@@ -1,7 +1,7 @@
 ---
 title: "Lecture 4 — Impulse response and convolution"
 description: "h[n] = T(δ[n]); signals as sums of shifted impulses; LTI ⇔ convolution ⇔ described by h; properties; table, matrix and sum methods; the three cases."
-tags: [lecture, midterm-1, systems, convolution]
+tags: [lecture, systems, convolution]
 lecture: 4
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Lecture 1 — Digital signals: sampling, sequences and index transformations"
 description: "What a signal is; continuous- vs discrete-time, analog vs digital; sampling x[n] = x(nT); why process digitally; the n = 0 marker and index maps."
-tags: [lecture, midterm-1, signals]
+tags: [lecture, signals]
 lecture: 1
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "DFT values and zero padding"
 description: "Midterm 2 DFT questions: X[0], X[N/2] or one bin from the definition, the DFT as DTFT samples X[k] = X_d(2πk/N), which padded bin equals X[k], the inverse DFT, bins in hertz."
-tags: [problem-family, problem, dft, midterm-2]
+tags: [problem-family, problem, dft]
 family_frequency: "8 of 8 Midterm 2 exams"
 typical_points: "6–15"
 lectures: [20]

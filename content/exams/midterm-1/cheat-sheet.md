@@ -1,7 +1,7 @@
 ---
 title: "Midterm 1 cheat sheet"
 description: "Draft for your one handwritten two-sided Midterm 1 sheet: signal basics, property tests, convolution, LTI facts, LCCDE ⇄ H(z), z-transform pairs and properties, ROC ⇔ causality/stability, PFE, unbounded outputs."
-tags: [midterm-1, exam]
+tags: [exam]
 ---
 
 *Midterm 1 · reference page · one handwritten two-sided 8.5″×11″ sheet allowed; copy what you need by hand. Order follows the exam: properties → convolution → z-transforms → LCCDE → PFE → stability.*
@@ -208,7 +208,7 @@ Parameters: causal ⇒ every pole inside, or a zero cancels the bad pole (SP25 #
 
 ## Related
 
-[[exams/midterm-1/index|Midterm 1 review guide]] · [[exams/midterm-1/true-false-bank|T/F bank]] · [[exams/midterm-1/system-property-bank|property bank]] · [[demos/practice-drills|practice drills]] · [[concepts/z-transform-properties|z-transform properties]] · [[concepts/partial-fraction-expansion|PFE]] · [[supplements/transform-tables|transform tables]]
+[[exams/midterm-1/index|Midterm 1 overview]] · [[exams/midterm-1/true-false-bank|T/F bank]] · [[exams/midterm-1/system-property-bank|property bank]] · [[demos/practice-drills|practice drills]] · [[concepts/z-transform-properties|z-transform properties]] · [[concepts/partial-fraction-expansion|PFE]] · [[supplements/transform-tables|transform tables]]
 
 ### Sources for this page
 

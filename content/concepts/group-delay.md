@@ -1,7 +1,7 @@
 ---
 title: "Group delay and linear phase"
 description: "τ_gd(ω) = −d∠H_d(ω)/dω, the delay in samples each frequency receives; linear phase −kω is a pure delay by k; non-linear phase smears a waveform; symmetric/antisymmetric FIR filters have generalized linear phase."
-tags: [concept, frequency-response, dtft, midterm-2]
+tags: [concept, frequency-response, dtft]
 aliases: ["group delay", "linear phase", "uniform group delay", "non-uniform group delay", "constant group delay"]
 ---
 
@@ -68,7 +68,7 @@ Magnitude decides which frequencies survive; phase decides where they land.
 > [!key] Symmetric or antisymmetric FIR ⇒ generalized linear phase (Singer–Munson §6.4)
 > Real $h[n]$, length $N$, centre $M=\frac{N-1}{2}$. Symmetric $h[n]=h[N-1-n]$: $H_d(\omega)=e^{-jM\omega}R(\omega)$; antisymmetric $h[n]=-h[N-1-n]$: $H_d(\omega)=je^{-jM\omega}R(\omega)$; $R$ real. So $\tau_{gd}=M$ everywhere. Causal rational IIR filters cannot have generalized linear phase. Lecture 28 names the four cases and separates strict from generalized linear phase: [[concepts/glp-filter-types|the four types]], [[concepts/generalized-linear-phase|generalized linear phase]].
 
-## 4. Midterm 2 quick check
+## 4. Quick check
 
 > [!question] Q1 · An antisymmetric FIR
 > $y[n]=2x[n]-x[n-1]+x[n-3]-2x[n-4]$. (a) Group delay? (b) $H_d(\frac{\pi}{2})$ in polar form. (c) Output for $x[n]=\cos(\frac{\pi}{2}n)$.
@@ -101,7 +101,7 @@ Magnitude decides which frequencies survive; phase decides where they land.
 > - Zero phase is linear phase with slope $0$: $1+2\cos2\omega$ ([[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #3) has $\tau_{gd}=0$, non-causal.
 
 > [!exam] Exam
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. No past Midterm 2 asks for a group delay by name; linear phase and fractional delays appear inside magnitude-and-phase and inverse-DTFT problems. Family: [[problems/magnitude-phase-and-group-delay|magnitude, phase and group delay]].
+> No past Midterm 2 asks for a group delay by name; linear phase and fractional delays appear inside magnitude-and-phase and inverse-DTFT problems. Family: [[problems/magnitude-phase-and-group-delay|magnitude, phase and group delay]].
 > - [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #3 · [[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #3 · [[exams/midterm-2/past-exams/fall-2023|FA2023 MT2]] #1(b) · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #5 · [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #2, #3 · [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2]] #5 · [[homework/hw6|HW6]] #3(b), #6 · HW7 #1 ([[exams/quiz-2|Quiz 2 page]])
 
 **Where it appears:** [[3-fourier-analysis/16-magnitude-and-phase-response|Lecture 16]] §2.2.1 (slides 10–15); [[problems/magnitude-phase-and-group-delay|magnitude, phase and group delay]]; [[homework/hw6|HW6]] #3(b), #6; HW7 #1 on [[exams/quiz-2|Quiz 2]]; [[demos/frequency-response-explorer|frequency response explorer]].

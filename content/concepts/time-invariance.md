@@ -1,7 +1,7 @@
 ---
 title: "Time-invariance"
 description: "Shift the input by n0 and the output shifts by n0: the two-sided shift test, Lecture 3's exercises, the rules that decide table rows at a glance, why x[2n], x[|n|], n·x[n] are time-varying."
-tags: [concept, systems, midterm-1]
+tags: [concept, systems]
 aliases: ["shift-invariance", "time-invariant", "shift-invariant", "time-varying", "shift-varying", "TI", "SI", "shift test"]
 ---
 

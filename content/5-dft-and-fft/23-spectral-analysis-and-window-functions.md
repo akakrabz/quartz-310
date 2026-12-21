@@ -1,7 +1,7 @@
 ---
 title: "Lecture 23 — Spectral analysis and window functions"
 description: "Full-lobe and half-lobe separation criteria (N > 4π/Δω, 2π/Δω); the guitar example; rectangular vs Hamming windows, lobe width vs side-lobe attenuation; windowing is not LTI."
-tags: [lecture, midterm-2, dft, spectral-analysis]
+tags: [lecture, dft, spectral-analysis]
 lecture: 23
 ---
 

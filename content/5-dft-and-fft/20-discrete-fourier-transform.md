@@ -1,7 +1,7 @@
 ---
 title: "Lecture 20 — The discrete Fourier transform"
 description: "Why the DTFT cannot be computed; DFT analysis and synthesis equations; X[k] = X_d(2πk/N); N-periodicity; zero padding; the DFT matrix."
-tags: [lecture, midterm-2, dft]
+tags: [lecture, dft]
 lecture: 20
 ---
 

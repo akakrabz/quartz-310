@@ -1,7 +1,7 @@
 ---
 title: "Aliasing"
 description: "Sampling below the Nyquist rate overlaps the spectral copies; x[n] takes a false appearance and ideal D/A returns a different signal. Sinusoids: principal alias, Ω̂ = ω̂/T, sin(100πt) at 160/120/80/40 Hz, folding recipe, slide 19."
-tags: [concept, sampling, aliasing, nyquist, midterm-2]
+tags: [concept, sampling, aliasing, nyquist]
 aliases: ["aliasing effect", "alias", "aliased", "principal alias", "folding", "folding frequency", "anti-aliasing filter", "aliasing of sinusoids", "recovered frequency"]
 ---
 
@@ -111,7 +111,7 @@ $$
 - **Avoid it:** sample faster, or (practice, Singer–Munson) an analog anti-aliasing low-pass before the A/D. The same idea one stage later, a digital low-pass before a downsampler: [[concepts/decimation|decimation]] (Lecture 30).
 - **Allowed aliasing:** exams accept overlap a digital filter will delete, $\omega_c\le2\pi-\Omega_{\max}T$ ([[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]], [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]]).
 
-## 5. Midterm 2 quick check
+## 5. Quick check
 
 > [!question] Q1 · a cosine with a phase
 > $x_a(t)=3\cos(1400\pi t+\frac{\pi}{4})$ is sampled at $f_s=1$ kHz and passed through an ideal D/A. (a) $\omega_0$ and its principal alias. (b) The output. (c) Which $f_s$ avoid aliasing?
@@ -138,7 +138,7 @@ $$
 > - **Aliasing is the overlap, not the copies;** overlap can sum to a constant ([[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #8(b)) or zero ([[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #7(c)).
 
 > [!exam] How it is tested (Midterm 2)
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Aliased sinusoids, alone or inside a sampling problem; allowed aliasing before a filter on the [[problems/digital-filtering-of-analog-signals|digital filtering]] family.
+> Aliased sinusoids, alone or inside a sampling problem; allowed aliasing before a filter on the [[problems/digital-filtering-of-analog-signals|digital filtering]] family.
 > - Which $\Omega_0$ or $T$ fit given samples: [[exams/midterm-2/past-exams/fall-2023|FA2023 MT2]] #3 · [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #6(a) · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #8(a) · [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #1(a) · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #1(a)
 > - What the ideal D/A returns: [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #6(b,c) · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #8(b) · [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #9
 > - Overlapping copies (with Lecture 17): [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #8(b) · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #7(c) · [[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #5(b) · [[exams/midterm-2/past-exams/fall-2021|FA2021 MT2]] #4

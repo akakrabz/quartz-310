@@ -1,10 +1,10 @@
 ---
 title: "HW9 · DFT properties, zero padding and spectral analysis"
-description: "ECE 310 Homework 9 (due Oct 30) with folded solutions: a circular shift read from stem plots, a DFT shifted by N/2, zero-padding relations, three cosines from a 16-point DFT, three piano notes."
-tags: [homework, midterm-2, dft, spectral-analysis]
+description: "ECE 310 Homework 9 with folded solutions: a circular shift read from stem plots, a DFT shifted by N/2, zero-padding relations, three cosines from a 16-point DFT, three piano notes."
+tags: [homework, dft, spectral-analysis]
 ---
 
-*Homework 9 · due Fri Oct 30, 2026, 11:59 pm (Gradescope) · [[5-dft-and-fft/20-discrete-fourier-transform|Lectures 20]]–[[5-dft-and-fft/23-spectral-analysis-and-window-functions|23]] · topics: [[concepts/circular-shift-and-reversal|circular shift]], [[concepts/dft-properties|DFT properties]], [[concepts/zero-padding|zero padding]], [[concepts/spectral-analysis|spectral analysis]] · 5 problems, 100 points · official solutions v1.0 (posted after this page was written) agree with every answer here · prev: [[homework/hw8|HW8]] · next: [[homework/hw10|HW10]] · [[homework/index|all homework]]*
+*Homework 9 · [[5-dft-and-fft/20-discrete-fourier-transform|Lectures 20]]–[[5-dft-and-fft/23-spectral-analysis-and-window-functions|23]] · topics: [[concepts/circular-shift-and-reversal|circular shift]], [[concepts/dft-properties|DFT properties]], [[concepts/zero-padding|zero padding]], [[concepts/spectral-analysis|spectral analysis]] · 5 problems, 100 points · official solutions v1.0 (posted after this page was written) agree with every answer here · prev: [[homework/hw8|HW8]] · next: [[homework/hw10|HW10]] · [[homework/index|all homework]]*
 
 > [!abstract] In one breath
 > - Circular shift by $m$ ↔ phase ramp $e^{-j\frac{2\pi mk}{N}}$; ramp $(-1)^n$ in time ↔ $X[k]$ shifted by $\frac N2$.

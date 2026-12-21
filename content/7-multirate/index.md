@@ -4,7 +4,7 @@ description: "Lectures 30–32: digital rate conversion (downsampling and the de
 tags: [multirate, sampling]
 ---
 
-*Unit 7 · Lectures 30 (Nov 18 and 20) to 32 (Dec 2 and 4) · prev: [[6-filter-design/index|Unit 6]] · Lecture 32 is the last content lecture · all of it is after Midterm 2*
+*Unit 7 · Lectures 30 (Nov 18 and 20) to 32 (Dec 2 and 4) · prev: [[6-filter-design/index|Unit 6]] · Lecture 32 is the last content lecture*
 
 - Unit 4 moved between analog and digital at one fixed rate. This unit changes the rate **without going back to analog**: keep every $D$-th sample, or insert $U-1$ zeros and fill them in.
 - Both operations rescale the spectrum, so both need a low-pass filter: before downsampling against aliasing, after upsampling against images.
@@ -43,7 +43,7 @@ tags: [multirate, sampling]
 > - **Transition bandwidth:** $\frac{2\pi}{T}-2\Omega_{max}$; at $k$ times the Nyquist rate $\frac{2\pi}{T}(1-\frac1k)$; Nyquist-rate samples upsampled by $U$: $\frac{2\pi}{T}(U-1)$.
 
 > [!exam] Final exam
-> Announced Nov 9: the final is expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content, which is HW10–HW13 and includes multirate. No homework on Lectures 30–32 was among the course files on Dec 5. Practice: the worked examples and quick checks on the seven topic pages; the analog side: [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]], [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]].
+> Multirate is part of the final's post-Midterm 2 third ([[exams/final/index|final exam overview]]). Practice: the worked examples and quick checks on the seven topic pages; the analog side: [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]], [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]].
 
 ## Related
 [[6-filter-design/index|Unit 6]] · [[4-sampling-and-reconstruction/index|Unit 4]] · [[concepts/aliasing|aliasing]] · [[concepts/ideal-filters|ideal filters]] · [[concepts/window-method|window method]] · [[concepts/index|Concepts]] · [[exams/index|Exams]]

@@ -1,7 +1,7 @@
 ---
 title: "FIR and IIR systems"
 description: "Finite vs. infinite impulse response: FIR from no feedback, Lecture 5's recursions worked by superposition, the Lecture 9 test on H(z), why every FIR system is BIBO stable, and the recursive moving average."
-tags: [concept, lccde, stability, systems, midterm-1]
+tags: [concept, lccde, stability, systems]
 aliases: ["FIR", "IIR", "finite impulse response", "infinite impulse response", "moving average", "FIR filter", "IIR filter", "recursive moving average"]
 ---
 

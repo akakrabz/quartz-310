@@ -1,7 +1,7 @@
 ---
 title: "Lecture 15 — Frequency response"
 description: "H_d(ω) as the DTFT of h[n]; e^{jω₀n} → H_d(ω₀)e^{jω₀n} for any LTI system; the cosine rule for real h; aperiodic inputs via Y_d = X_dH_d."
-tags: [lecture, midterm-2, frequency-response, dtft]
+tags: [lecture, frequency-response, dtft]
 lecture: 15
 ---
 

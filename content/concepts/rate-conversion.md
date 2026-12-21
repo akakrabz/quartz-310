@@ -86,7 +86,7 @@ Reading the two results against §2 (added here). For $R=\frac25$ the new Nyquis
 > - The cutoff is measured on the axis of the upsampled signal, where the filter sits: between the upsampler and the downsampler.
 
 > [!exam] After Midterm 2
-> Post-Midterm 2 material for the final (its last third: HW10–HW13). No homework on rate conversion was among the course files on Dec 5. The pieces were practised separately: [[concepts/decimation|decimation]] (Lecture 30, Example 2), [[concepts/upsampling|upsampling]] (Lecture 31, Example 1).
+> Post-Midterm 2 material (final exam). No homework covered rate conversion as a whole; the pieces were practised separately: [[concepts/decimation|decimation]] (Lecture 30, Example 2), [[concepts/upsampling|upsampling]] (Lecture 31, Example 1).
 
 **Where it appears:** [[7-multirate/31-upsampling-and-interpolation|Lecture 31]] §2 (Figure 5, slides 12–15, Example 2).
 
@@ -94,4 +94,4 @@ Reading the two results against §2 (added here). For $R=\frac25$ the new Nyquis
 [[concepts/upsampling|upsampling]] · [[concepts/interpolator|interpolator]] · [[concepts/downsampling|downsampling]] · [[concepts/decimation|decimation]] · [[concepts/ideal-filters|ideal filters]] · [[concepts/nyquist-criterion|Nyquist criterion]] · [[7-multirate/index|Unit 7]]
 
 ### Sources for this page
-Snyder, Lecture 31 notes (§2, Figure 5) and completed slides 12–15 (Nov 30, 2026). The answers to Example 2 are the instructor's ink. No recording was available. The reading of the cutoff for $U\gt D$ and $U\lt D$, the check of Example 2 against the new Nyquist frequency, the practice problem and the traps are added here. Every number is recomputed in `tools/verify_l31_32.py`, including two sinusoids sent through an actual up-by-3, filter, down-by-5 chain; figures from `tools/figs_l31_32.py`.
+Snyder, Lecture 31 notes (§2, Figure 5) and completed slides 12–15 (Nov 30, 2026). The answers to Example 2 are the instructor's ink. No recording was available. The reading of the cutoff for $U\gt D$ and $U\lt D$, the check of Example 2 against the new Nyquist frequency, the practice problem and the traps are added here. Every number is recomputed, including two sinusoids sent through an actual up-by-3, filter, down-by-5 chain.

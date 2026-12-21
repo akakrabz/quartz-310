@@ -1,7 +1,7 @@
 ---
 title: "Ideal reconstruction (ideal D/A conversion)"
 description: "Ideal D/A: reconstruction formula x_a(t) = Σ x[n] g(t − nT) as a convolution, ideal low-pass G_a(Ω) = T on |Ω| ≤ π/T, sinc interpolation, the slide-9 sketch; exact when f_s > 2B."
-tags: [concept, sampling, reconstruction, sinc, midterm-2]
+tags: [concept, sampling, reconstruction, sinc]
 aliases: ["ideal reconstruction", "ideal D/A", "ideal D/A conversion", "ideal D/A converter", "D/A conversion", "digital-to-analog conversion", "ideal DAC", "D/C converter", "sinc interpolation", "reconstruction formula", "reconstruction filter", "interpolating pulse", "interpolation", "ideal low-pass reconstruction"]
 ---
 
@@ -120,7 +120,7 @@ Not in Snyder's Lecture 18 notes; [[homework/hw8|HW8]] #4(a) (ungraded) and [[ex
 
 Lecture 32 makes the zero-order hold the course's practical D/A converter and adds what this sketch leaves out: the analog compensation filter that undoes the droop and removes the images, and upsampling before the hold: [[concepts/zero-order-hold|zero-order hold D/A]].
 
-## 6. Midterm 2 quick check
+## 6. Quick check
 
 > [!question] Q1 · values between samples
 > $x[n]=\delta[n]-\delta[n-2]$ goes through an ideal D/A with $T=0.5$ ms. (a) $x_a(t)$. (b) $x_a$ at $t=\frac T2$, $T$, $\frac{3T}{2}$. (c) $X_a(\Omega)$; where does $\lvert X_a\rvert$ peak?
@@ -147,7 +147,7 @@ Lecture 32 makes the zero-order hold the course's practical D/A converter and ad
 > - The sum in eq. 4 became an integral only because $x_s(t)$ is zero almost everywhere and nonzero only at multiples of $T$: "not a trick you can use all the time."
 
 > [!exam] On past exams
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. D/A True/False (a sample is a sinc, not an impulse; causality; values between samples) and the D/A stage of every A/D → $H_d$ → D/A chain ([[concepts/digital-processing-of-analog-signals|that page]] lists those). Practice: [[problems/digital-filtering-of-analog-signals|Digital filtering of analog signals]].
+> D/A True/False (a sample is a sinc, not an impulse; causality; values between samples) and the D/A stage of every A/D → $H_d$ → D/A chain ([[concepts/digital-processing-of-analog-signals|that page]] lists those). Practice: [[problems/digital-filtering-of-analog-signals|Digital filtering of analog signals]].
 > - [[exams/midterm-2/past-exams/fall-2019|FA2019]] #8(b) · [[exams/midterm-2/past-exams/spring-2021|SP2021]] #9(a) · [[exams/midterm-2/past-exams/fall-2021|FA2021]] #1(c) · [[exams/midterm-2/past-exams/fall-2023|FA2023]] #1(e) · [[exams/midterm-2/past-exams/fall-2024|FA2024]] #1(c) · [[exams/midterm-2/past-exams/spring-2025|SP2025]] #1(c) · [[exams/midterm-2/true-false-bank|T/F bank]] §5
 
 **Where it appears:** [[4-sampling-and-reconstruction/18-ideal-digital-to-analog-conversion|L18]] §1–2, [[4-sampling-and-reconstruction/19-aliasing|L19]]; HW7 #4 ([[exams/quiz-2|Quiz 2 page]]); [[homework/hw8|HW8]] #4; [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]]; [[exams/midterm-2/true-false-bank|T/F bank]].

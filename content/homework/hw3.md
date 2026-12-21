@@ -1,10 +1,10 @@
 ---
 title: "HW3 · The z-transform, its properties, and its inverse"
-description: "ECE 310 Homework 3 (due Sep 18) with folded solutions: five z-transforms with ROCs, transforms by properties, inverse transforms by inspection and partial fractions, poles, zeros, ROC and h[n] of a right-sided system."
-tags: [homework, midterm-1, z-transform, roc]
+description: "ECE 310 Homework 3 with folded solutions: five z-transforms with ROCs, transforms by properties, inverse transforms by inspection and partial fractions, poles, zeros, ROC and h[n] of a right-sided system."
+tags: [homework, z-transform, roc]
 ---
 
-*Homework 3 · due Fri Sep 18, 2026 (Gradescope) · Lectures 6–8, plus the transfer-function vocabulary of Lecture 9 · 100 points (30 + 30 + 24 + 16) · official solutions v1.0 · prev: [[homework/hw2|HW2]] · next: [[homework/hw4|HW4]] · [[homework/index|all homework]]*
+*Homework 3 · Lectures 6–8, plus the transfer-function vocabulary of Lecture 9 · 100 points (30 + 30 + 24 + 16) · official solutions v1.0 · prev: [[homework/hw2|HW2]] · next: [[homework/hw4|HW4]] · [[homework/index|all homework]]*
 
 > [!abstract] In one breath
 > - $X(z)$ **and** its ROC (#1); new transforms from properties (#2).

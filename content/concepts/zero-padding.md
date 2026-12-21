@@ -1,7 +1,7 @@
 ---
 title: "Zero padding"
 description: "Append L zeros to a length-N signal: the DTFT is unchanged, the (N+L)-point DFT samples it every 2π/(N+L). Which padded bin equals X[k]; the course exercises; a denser view for spectral analysis, never better resolution."
-tags: [concept, dft, midterm-2]
+tags: [concept, dft]
 aliases: ["zero padding", "zero-padding", "zero-padded DFT", "padding", "padded DFT"]
 ---
 
@@ -61,13 +61,13 @@ aliases: ["zero padding", "zero-padding", "zero-padded DFT", "padding", "padded 
 - The notes' example ([[concepts/spectral-analysis|spectral analysis]] §2, Figure 3): two tones at $0.55\pi$ and $0.65\pi$, $N=32$, show one peak; padded with $96$ zeros to $128$, two main lobes at $\approx0.547\pi$ and $\approx0.641\pi$, the second half as tall.
 - Zeros add no energy and no information: padding only reads more values of the same DTFT.
 - It does **not** help [[concepts/frequency-resolution|lobe separation]] (Lecture 23 §2): the lobes stay $\frac{4\pi}{N}$ wide; resolving closer tones needs more real samples.
-- Padding for [[concepts/circular-convolution|circular convolution]]: both inputs to $N\ge N_1+N_2-1$ makes circular equal linear (computing it is not on Fall 2026 MT2).
+- Padding for [[concepts/circular-convolution|circular convolution]]: both inputs to $N\ge N_1+N_2-1$ makes circular equal linear.
 - Padding to a power of 2 is free: the radix-2 FFT (Lecture 24, after MT2) assumes $N=2^p$ without loss of generality, since any length can be padded up to one.
 
 > [!lecture] In lecture — L21, Oct 19 (guest lecturer)
 > Asked after class whether padding is only for finer sampling of $\omega$: "It's both. One is for finer sampling of omega. The other is to make sure that linear convolution and circular convolution become the same. Zero padding accomplishes both." Why it works: when you shift a periodic time-domain sequence, zeros never come in — "the last sample is going to come back here." So add zeros to the end, so that "when you wrap it, only zeros come back, and then a circular convolution becomes essentially a standard convolution." Artificially created? "Exactly." Are the two always equal? "Not equal unless we pad … with enough zeros."
 
-## 4. Midterm 2 quick check
+## 4. Quick check
 
 > [!question] Q1 · which bins match
 > A length-10 $x[n]$ (DFT $X[k]$) is padded with 6 zeros to $y[n]$ (length 16, DFT $Y[k]$). (a) Which $X[k]$ appear in $Y[k]$? (b) Which $Y[k]$ equals $X_d\!\left(\frac{3\pi}{4}\right)$? (c) Fewest zeros to append instead so that the padded DFT holds every $X[k]$ and $X_d\!\left(\frac{\pi}{4}\right)$?
@@ -94,7 +94,7 @@ aliases: ["zero padding", "zero-padding", "zero-padded DFT", "padding", "padded 
 > - DFT length = signal length is a convention, not a law: an $(N+L)$-point DFT of a length-$N$ signal is legitimate — it is what `fft(x, n)` computes.
 
 > [!exam] Midterm 2 (the most repeated idea)
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Bin matching after padding, smallest $N$ containing given frequencies, padded vs longer DFTs. [[exams/midterm-2/past-exams/spring-2025|SP2025 #7(c), #1(d)]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #9(c), #1(c)]] · [[exams/midterm-2/past-exams/fall-2024|FA2024 #7, #1(d)]] · [[exams/midterm-2/past-exams/fall-2023|FA2023 #6(c), #1(f)]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #7(b), #1(d)]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #1(a)]] · [[exams/midterm-2/true-false-bank|T/F bank]] §3 (Q12–Q17).
+> Bin matching after padding, smallest $N$ containing given frequencies, padded vs longer DFTs. [[exams/midterm-2/past-exams/spring-2025|SP2025 #7(c), #1(d)]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #9(c), #1(c)]] · [[exams/midterm-2/past-exams/fall-2024|FA2024 #7, #1(d)]] · [[exams/midterm-2/past-exams/fall-2023|FA2023 #6(c), #1(f)]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #7(b), #1(d)]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #1(a)]] · [[exams/midterm-2/true-false-bank|T/F bank]] §3 (Q12–Q17).
 
 **Where it appears:** [[5-dft-and-fft/20-discrete-fourier-transform|L20]] §2.3 (eqs. 20–31, Exercise 1, slides 11–13) · [[5-dft-and-fft/22-spectral-analysis|L22]] §2.1 · [[problems/dft-values-and-zero-padding|DFT values and zero padding]] · [[exams/midterm-2/true-false-bank|T/F bank]] §3.
 

@@ -1,7 +1,7 @@
 ---
 title: "True/False bank"
 description: "All 43 non-DTFT True/False statements from the seven past ECE 310 Midterm 1 exams (FA2019–FA2025), grouped by topic, with the official answer and a one-line reason folded away as flashcards."
-tags: [midterm-1, exam, problem-family]
+tags: [exam, problem-family]
 family_frequency: "7 of 7 exams"
 typical_points: "10–12"
 lectures: [3, 4, 9, 10, 11]

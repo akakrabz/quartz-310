@@ -1,7 +1,7 @@
 ---
 title: "Lecture 13 — Fourier analysis and the DTFT"
 description: "Periodic signals and discrete-time frequency, CTFS, CTFT, DTFS, and the DTFT X_d(ω) = Σ x[n]e^{−jωn}: definition, inverse, existence, 2π-periodicity."
-tags: [lecture, midterm-2, dtft, fourier-series, fourier-analysis]
+tags: [lecture, dtft, fourier-series, fourier-analysis]
 lecture: 13
 ---
 

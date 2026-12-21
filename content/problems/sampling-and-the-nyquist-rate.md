@@ -1,7 +1,7 @@
 ---
 title: "Sampling and the Nyquist rate"
 description: "Midterm 2 sampling questions: the Nyquist rate or period, a sketch of X_d(ω) after sampling, which T or Ω₀ fit a sampled sinusoid, what the ideal D/A returns, and True/False items."
-tags: [problem-family, problem, sampling, midterm-2]
+tags: [problem-family, problem, sampling]
 family_frequency: "8 of 8 Midterm 2 exams"
 typical_points: "2–15"
 lectures: [17, 18, 19]

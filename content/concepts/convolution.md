@@ -1,7 +1,7 @@
 ---
 title: "Convolution"
 description: "y[n] = Σ x[k] h[n−k], the output of every LTI system: flip–shift–multiply–sum, properties, start/end/length rules, the table, matrix and sum methods on Lecture 4's examples, the three cases, traps."
-tags: [concept, convolution, systems, midterm-1]
+tags: [concept, convolution, systems]
 aliases: ["convolution", "convolution sum", "discrete convolution", "linear convolution", "x*h", "(x*h)[n]", "shift-and-overlap", "table method", "Toeplitz matrix"]
 ---
 

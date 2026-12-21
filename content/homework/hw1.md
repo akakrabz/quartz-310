@@ -1,10 +1,10 @@
 ---
 title: "HW1 · Signals, sketching, and system properties"
-description: "ECE 310 Homework 1 (due Sep 4) with folded solutions: δ/u stem plots, flip-shift-decimate bookkeeping, δ and step forms of plotted signals, roots of z⁴ = ±1, clipping and windowing properties."
-tags: [homework, midterm-1, signals, systems, complex-numbers]
+description: "ECE 310 Homework 1 with folded solutions: δ/u stem plots, flip-shift-decimate bookkeeping, δ and step forms of plotted signals, roots of z⁴ = ±1, clipping and windowing properties."
+tags: [homework, signals, systems, complex-numbers]
 ---
 
-*Homework 1 · due Fri Sep 4, 2026 · covers [[1-signals-and-systems/01-digital-signals|Lecture 1]] (signals, δ and u), [[1-signals-and-systems/02-complex-numbers-and-elementary-signals|Lecture 2]] (complex numbers), [[1-signals-and-systems/03-system-properties|Lecture 3]] (system properties) · 100 pts · official solutions v1.0 · next: [[homework/hw2|HW2]] · all sets: [[homework/index|Homework]]*
+*Homework 1 · covers [[1-signals-and-systems/01-digital-signals|Lecture 1]] (signals, δ and u), [[1-signals-and-systems/02-complex-numbers-and-elementary-signals|Lecture 2]] (complex numbers), [[1-signals-and-systems/03-system-properties|Lecture 3]] (system properties) · 100 pts · official solutions v1.0 · next: [[homework/hw2|HW2]] · all sets: [[homework/index|Homework]]*
 
 > [!abstract] In one breath
 > - #1–#3: index bookkeeping (shift, flip, decimate) and writing pulses with $\delta[n]$ and $u[n]$.

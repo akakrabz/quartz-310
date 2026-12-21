@@ -1,7 +1,7 @@
 ---
 title: "LTI response to sinusoids and periodic inputs"
 description: "Midterm 2 problems feeding constants, (−1)ⁿ, complex exponentials and sinusoids into a system: list the frequencies, evaluate H_d at each, test whether h is real before the cosine shortcut."
-tags: [problem-family, problem, frequency-response, dtft, midterm-2]
+tags: [problem-family, problem, frequency-response, dtft]
 family_frequency: "7 of 8 Midterm 2 exams"
 typical_points: "8–18"
 lectures: [14, 15]

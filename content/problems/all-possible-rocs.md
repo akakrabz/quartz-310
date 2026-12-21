@@ -1,7 +1,7 @@
 ---
 title: "All possible ROCs (inverse z by partial fractions)"
 description: "Inverse z-transform without a given ROC: cancel, factor, partial fractions, one ROC per annulus between pole magnitudes, each term right- or left-sided; then pick the stable or causal one."
-tags: [problem-family, problem, midterm-1, z-transform, roc, stability]
+tags: [problem-family, problem, z-transform, roc, stability]
 family_frequency: "7 of 7 exams"
 typical_points: "15–20"
 lectures: [7, 8, 10, 11]

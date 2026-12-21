@@ -1,13 +1,11 @@
 ---
 title: "Circular convolution"
 description: "x⊛h = Σ x[m] h[⟨n−m⟩_N] for length-N sequences: the inverse DFT of X[k]H[k], derived; the modified table and circulant-matrix methods on the notes' 6-point example; equals linear convolution once padded to N ≥ N1+N2−1."
-tags: [concept, dft, midterm-2]
+tags: [concept, dft]
 aliases: ["circular convolution", "⊛", "circulant matrix", "modified table method", "linear vs circular convolution"]
 ---
 
 *Lecture 21 (Mon Oct 19, guest lecture by Prof. Kamalabadi; §2 recapped Wed Oct 21; §2.1 from the notes and slides) §2–2.1 · family: [[problems/circular-convolution-and-dft-properties|circular convolution and DFT properties]]*
-
-> [!warning] Fall 2026 Midterm 2: computing circular convolution is not tested (instructor announcement); the DFT property x⊛h ↔ X[k]H[k] and the other DFT properties are.
 
 > [!abstract] In one breath
 > - Product of DFTs ↔ **circular** convolution $\sum_mx[m]\,h[\langle n-m\rangle_N]$, length $N$.
@@ -107,7 +105,7 @@ $x$ of length $N_1$, $h$ of length $N_2$: $x*h$ has length $N_1+N_2-1$.
 > - Each table row is a rotation, never a shift with zeros entering.
 
 > [!exam] Midterm 2
-> Fall 2026: only the property $x\circledast h\leftrightarrow X[k]H[k]$; computing one is not tested. Past exams computed it, compared it with linear, asked the padding length (not on Fall 2026 MT2): [[exams/midterm-2/past-exams/fall-2021|FA2021 #6]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #1(g), (h), #11]] · [[exams/midterm-2/true-false-bank|T/F bank]] §8 (Q41–Q42).
+> Past exams computed it, compared it with linear convolution and asked for the padding length: [[exams/midterm-2/past-exams/fall-2021|FA2021 #6]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #1(g), (h), #11]] · [[exams/midterm-2/true-false-bank|T/F bank]] §8 (Q41–Q42).
 
 **Where it appears:** [[5-dft-and-fft/21-dft-properties|L21]] §2–2.1 (eqs. 7–24, slides 9–13) · [[problems/circular-convolution-and-dft-properties|circular convolution and DFT properties]] · [[exams/midterm-2/true-false-bank|T/F bank]] §8.
 

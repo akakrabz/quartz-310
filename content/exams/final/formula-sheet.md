@@ -1,15 +1,15 @@
 ---
-title: "Final exam formula sheet · all seven units"
-description: "ECE 310 final (Tue Dec 15, 2026): the formulas of the whole course on one page, one box per unit — signals, systems and z-transforms; DTFT and frequency response; sampling; DFT and spectral analysis; FFT and fast convolution; filter design; multirate and practical conversion."
+title: "Formula sheet · all seven units"
+description: "ECE 310: the formulas of the whole course on one page, one box per unit — signals, systems and z-transforms; DTFT and frequency response; sampling; DFT and spectral analysis; FFT and fast convolution; filter design; multirate and practical conversion."
 tags: [exam, final, formula-sheet]
 ---
 
-*Final exam · reference page · the boxes of the [[exams/midterm-1/cheat-sheet|Midterm 1 cheat sheet]], the [[exams/midterm-2/index|Midterm 2 review]] and the [[exams/quiz-3|Quiz 3 review]], plus Unit 7 · the final allows three handwritten double-sided sheets: build them from these boxes · [[exams/final/index|final review guide]] · [[exams/final/practice-final|practice final]]*
+*Final exam · reference page · the boxes of the [[exams/midterm-1/cheat-sheet|Midterm 1 cheat sheet]], the [[exams/midterm-2/index|Midterm 2 overview]] and the [[exams/quiz-3|Quiz 3 review]], plus Unit 7 · [[exams/final/index|final exam overview]] · [[exams/final/practice-final|practice final]]*
 
 > [!abstract] How to use this page
-> - Both midterms allowed one handwritten two-sided 8.5 × 11 in sheet and no calculator. If the final allows a sheet, copy by hand what you would not rederive in a minute; the boxes are a menu, not a quota.
+> - One box per unit, for review or for writing a handwritten sheet: copy what you would not rederive in a minute; the boxes are a menu, not a quota.
 > - Each box keeps the links to its topic pages. The longer versions are the [[exams/midterm-1/cheat-sheet|Midterm 1 cheat sheet]] (Units 1–2) and the [[supplements/transform-tables|transform tables]].
-> - The announced weights are thirds: Units 1–2, Units 3–5 up to Lecture 23, and everything after Midterm 2 (§5–§7 below). The post-Midterm-2 boxes are longer because that third has new material only once.
+> - The final's weights were thirds: Units 1–2, Units 3–5 up to Lecture 23, and everything after Midterm 2 (§5–§7 below). The post-Midterm-2 boxes are longer because that third has new material only once.
 
 ## 1. Units 1–2 · signals, systems, convolution, z-transform (Midterm 1 third)
 
@@ -196,7 +196,7 @@ tags: [exam, final, formula-sheet]
 | FFT cost | $N^2$ against $N\log_2N$: 256 vs 64 at $N=16$; $1\,048\,576$ vs $10\,240$ at $N=1024$ |
 
 ## Related
-[[exams/final/index|Final review guide]] · [[exams/final/practice-final|practice final]] · [[exams/midterm-1/cheat-sheet|Midterm 1 cheat sheet]] · [[exams/midterm-2/index|Midterm 2 review]] · [[exams/quiz-3|Quiz 3 review]] · [[7-multirate/index|Unit 7]] · [[supplements/transform-tables|transform tables]] · [[supplements/course-summary|course summary]] · [[0-toolkit/05-errata|errata]] · [[exams/index|all exams]]
+[[exams/final/index|Final exam overview]] · [[exams/final/practice-final|practice final]] · [[exams/midterm-1/cheat-sheet|Midterm 1 cheat sheet]] · [[exams/midterm-2/index|Midterm 2 overview]] · [[exams/quiz-3|Quiz 3 review]] · [[7-multirate/index|Unit 7]] · [[supplements/transform-tables|transform tables]] · [[supplements/course-summary|course summary]] · [[0-toolkit/05-errata|errata]] · [[exams/index|all exams]]
 
 ### Sources for this page
-The formula boxes of the Midterm 1 cheat sheet, the Midterm 2 review guide (§6–§8) and the Quiz 3 review, copied with their links; Unit 7 from the Lecture 30–32 notes and slides (Snyder) as written up on the Unit 7 pages; the numbers in §7 and §8 recomputed in `tools/verify_final.py`.
+The formula boxes of the Midterm 1 cheat sheet, the Midterm 2 overview (§4–§6) and the Quiz 3 review, copied with their links; Unit 7 from the Lecture 30–32 notes and slides (Snyder) as written up on the Unit 7 pages; the numbers in §7 and §8 recomputed.

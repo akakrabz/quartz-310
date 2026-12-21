@@ -1,7 +1,7 @@
 ---
 title: "LCCDE ⇄ transfer function ⇄ response"
 description: "The long z-domain problem on every midterm: difference equation to H(z) and back, poles, zeros, ROC, FIR or IIR, then y[n] = Z⁻¹{H(z)X(z)} with pole–zero cancellations."
-tags: [problem-family, problem, midterm-1, lccde, z-transform, roc, stability]
+tags: [problem-family, problem, lccde, z-transform, roc, stability]
 family_frequency: "7 of 7 exams"
 typical_points: "15–20"
 lectures: [5, 9, 10, 11]

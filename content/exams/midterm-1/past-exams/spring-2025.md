@@ -1,7 +1,7 @@
 ---
 title: "Spring 2025 · Midterm 1"
 description: "Spring 2025 ECE 310 Midterm 1 (Liang, Snyder) problem by problem with folded solutions, point traps and the corrected #4(a) answer (the key's boxed convolution is wrong)."
-tags: [exam, midterm-1]
+tags: [exam]
 ---
 
 *Wed Feb 26, 2025 · 7:00–9:00 pm · Profs. Liang and Snyder · 8 problems, 100 points · T/F +2 / −1 / 0 blank · one handwritten two-sided sheet, no calculator · closed-form answers.*

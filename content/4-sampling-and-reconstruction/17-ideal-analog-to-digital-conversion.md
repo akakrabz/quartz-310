@@ -1,7 +1,7 @@
 ---
 title: "Lecture 17 — Ideal analog-to-digital conversion"
 description: "Ideal sampling as an impulse train, the sampled spectrum X_s(Ω), ω = ΩT and X_d(ω), bandlimited signals and the Nyquist criterion; pointers to concept pages."
-tags: [lecture, midterm-2, sampling, nyquist, ctft, dtft]
+tags: [lecture, sampling, nyquist, ctft, dtft]
 lecture: 17
 ---
 

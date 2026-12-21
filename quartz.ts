@@ -2,7 +2,7 @@ import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/conf
 import { componentRegistry } from "./quartz/components/registry"
 
 // Order the Explorer ("Course map") by file/folder *name* instead of by title,
-// so the numeric prefixes (0-midterm-1, 0-toolkit, 1-…, 2-…, 01-…, 02-…) fix the
+// so the numeric prefixes (0-toolkit, 1-…, 2-…, 01-…, 02-…) fix the
 // order while the visible titles stay clean.
 //
 // The generated plugin index re-exports npm components directly, so calling

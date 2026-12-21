@@ -1,7 +1,7 @@
 ---
 title: "DTFT pairs"
 description: "The course's DTFT pairs: finite sequences, exponentials, pulses, sinc and sinc², impulse pairs for periodic signals and the step (Dirac delta, 2π-periodic copies), each with its validity condition."
-tags: [concept, dtft, midterm-2]
+tags: [concept, dtft]
 aliases: ["DTFT pairs", "DTFT table", "common DTFT pairs", "Dirac delta", "impulse pairs", "DTFT of periodic signals"]
 ---
 
@@ -84,7 +84,7 @@ Notes' definitions (eqs. 23–25): $\mathrm{sinc}(Ln)=\frac{\sin(Ln)}{Ln}$; $\ma
 
 Course $\mathrm{sinc}(x)=\frac{\sin x}{x}$. Routes: geometric series; $X(z)$ at $z=e^{j\omega}$ when the ROC contains $|z|=1$; [[concepts/dtft-properties|properties]] applied to a known pair. No DTFT: $2^nu[n]$, anything whose ROC misses the unit circle without touching it (a pole on $|z|=1$ gives impulses).
 
-## 3. Midterm 2 quick check
+## 3. Quick check
 
 > [!question] Q1 · A sine with a phase
 > Find $X_d(\omega)$ on $[-\pi,\pi]$ for $x[n]=2+4\sin(\frac{\pi}{3}n+\frac{\pi}{6})$.
@@ -117,7 +117,7 @@ Course $\mathrm{sinc}(x)=\frac{\sin x}{x}$. Routes: geometric series; $X(z)$ at 
 > - Sifting returns $f(\omega_0)$ only if the impulse lies inside the integration interval (L14, Oct 2); with $\int_{-\pi}^{\pi}$ and $\omega_0\notin[-\pi,\pi]$, use the $2\pi$-copy that does.
 
 > [!exam] Exam
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Sinc and impulse pairs, sketching a spectrum, inverse DTFT of a piecewise-constant $X_d$. Family: [[problems/dtft-and-inverse-dtft|DTFT and inverse DTFT]].
+> Sinc and impulse pairs, sketching a spectrum, inverse DTFT of a piecewise-constant $X_d$. Family: [[problems/dtft-and-inverse-dtft|DTFT and inverse DTFT]].
 > - [[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #2 · [[exams/midterm-2/past-exams/fall-2023|FA2023 MT2]] #1(b), (c), #2 · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #2–#4 · [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #7 · [[exams/midterm-2/past-exams/fall-2021|FA2021 MT2]] #2(c) · [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2]] #1(b), (c), #3, #5 · [[exams/midterm-1/past-exams/spring-2023|SP2023 MT1]] #9 · [[homework/hw5|HW5]] #1(b)–(d), [[homework/hw6|HW6]] #3–#5
 
 **Where it appears:** [[3-fourier-analysis/13-fourier-analysis-and-the-dtft|L13]] Exercise 2, [[3-fourier-analysis/14-dtft-properties|L14]] §2 (slides 7–9); [[problems/dtft-and-inverse-dtft|DTFT family]]; [[homework/hw5|HW5]] #1, [[homework/hw6|HW6]] #3–#5.

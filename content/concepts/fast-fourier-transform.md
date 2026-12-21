@@ -5,7 +5,7 @@ tags: [concept, dft, fft]
 aliases: ["FFT", "fast Fourier transform", "decimation in time", "DIT FFT", "radix-2 FFT", "merging equations", "divide and conquer", "big O notation", "cost of the DFT", "N log N"]
 ---
 
-*Lecture 25 (Wed Oct 28: cost · Fri Oct 30: twiddle factor, derivation, start of Example 1 · Fri Nov 6: Examples 1–2, cost per stage, code demo) §1–2.1 · [[homework/hw10|HW10]] #1 · pictures: [[concepts/butterfly-diagram|butterfly diagram]] · first topic after Midterm 2*
+*Lecture 25 (Wed Oct 28: cost · Fri Oct 30: twiddle factor, derivation, start of Example 1 · Fri Nov 6: Examples 1–2, cost per stage, code demo) §1–2.1 · [[homework/hw10|HW10]] #1 · pictures: [[concepts/butterfly-diagram|butterfly diagram]]*
 
 > [!abstract] In one breath
 > - The FFT is **not a new transform**. It is a faster way to compute the same $X[k]$: $N\log_2N$ multiply-adds instead of $N^2$.
@@ -186,7 +186,7 @@ True
 > - $O(N\log N)$ is an order, not an exact count, and the log is base 2.
 
 > [!exam] After Midterm 2
-> Not on Midterm 2; "of course going to be important content for your final exam" (Oct 28). Twiddle factors may be left unsimplified, "as long as they're equivalent" (Nov 6). Older exams: [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2]] #1(j) and #10 · practice: [[homework/hw10|HW10]] #1.
+> Post-Midterm 2 material (final exam). Twiddle factors may be left unsimplified, "as long as they're equivalent" (Nov 6). Older exams: [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2]] #1(j) and #10 · practice: [[homework/hw10|HW10]] #1.
 
 **Where it appears:** [[5-dft-and-fft/25-fast-fourier-transform|Lecture 25]] §1–2.1 (eqs. 1–39, slides 3–11) · reading the diagrams: [[concepts/butterfly-diagram|butterfly diagram]] · its main use: [[concepts/fast-convolution|fast convolution]].
 
@@ -194,4 +194,4 @@ True
 [[concepts/dft|DFT]] · [[concepts/butterfly-diagram|butterfly diagram]] · [[concepts/fast-convolution|fast convolution]] · [[concepts/zero-padding|zero padding]] · [[concepts/short-time-fourier-transform|STFT]] · [[5-dft-and-fft/index|Unit 5]]
 
 ### Sources for this page
-Snyder, Lecture 25 notes (§1–2.2, eqs. 1–39) and annotated slides 1–11, Oct 28 – Nov 6, 2026; lecture recordings Oct 28, Oct 30 and Nov 6 (condensed). The numeric length-8 example and the code are worked here and checked against NumPy (`tools/verify_l24_27.py`).
+Snyder, Lecture 25 notes (§1–2.2, eqs. 1–39) and annotated slides 1–11, Oct 28 – Nov 6, 2026; lecture recordings Oct 28, Oct 30 and Nov 6 (condensed). The numeric length-8 example and the code are worked here and checked against NumPy.

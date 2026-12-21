@@ -1,7 +1,7 @@
 ---
 title: "Complex exponential"
 description: "x[n] = B aⁿ with complex a = r e^{jω}: complex numbers in brief (rectangular, polar, quadrant rule, Euler), growth vs. decay set by r, and how every exponential becomes a pole."
-tags: [concept, signals, complex-numbers, midterm-1]
+tags: [concept, signals, complex-numbers]
 aliases: ["complex exponential", "Euler's formula", "Euler's identities", "complex sinusoid", "exponential signal", "polar form", "complex number", "sinusoid", "principal angle", "magnitude and phase"]
 ---
 

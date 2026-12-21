@@ -1,7 +1,7 @@
 ---
 title: "Lecture 10 — Improper transfer functions and system algebra"
 description: "Improper H(z) (input taps reaching as far back as feedback taps): long division then PFE, or PFE of 1/A(z) plus shifts; series multiplies, parallel adds."
-tags: [lecture, midterm-1, z-transform, lccde, systems]
+tags: [lecture, z-transform, lccde, systems]
 lecture: 10
 ---
 

@@ -4,9 +4,9 @@ description: "Five topics (sampling, Nyquist criterion, ideal reconstruction, A/
 tags: [sampling, nyquist, ctft, dtft]
 ---
 
-*Unit 4 · Lectures 17–19 · Midterm 2 · prev: [[3-fourier-analysis/index|Unit 3]] · next: [[5-dft-and-fft/index|Unit 5]]*
+*Unit 4 · Lectures 17–19 · prev: [[3-fourier-analysis/index|Unit 3]] · next: [[5-dft-and-fft/index|Unit 5]]*
 
-**Midterm 2** (Wed Nov 4, 7–9 pm) covers all of Unit 4 → [[exams/midterm-2/index|Midterm 2 review]].
+**Midterm 2** covers all of Unit 4 → [[exams/midterm-2/index|Midterm 2 overview]].
 
 - How do we choose $T$? Too fine is costly, too coarse loses the signal, and the time domain cannot say which. In frequency, sampling copies $X_a$ every $2\pi/T$ (scaled $\frac1T$), $\omega=\Omega T$ relabels the axis, and no overlap means $f_s\gt2B$.
 - Ideal D/A "is just extracting the central copy": a low-pass of height $T$, cutoff $\pi/T$ because the band limit is unknown but the copy spacing is not; in time, sinc interpolation. Sample, filter digitally, reconstruct: sharp edges are easier digitally.

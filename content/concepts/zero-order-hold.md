@@ -107,7 +107,7 @@ The transition band of $H_r$ has to fit between the edge of the wanted copy and 
 > - In this lecture $T$ is the original sampling period. After upsampling the hold runs at $\frac TU$, and the copies sit at multiples of $\frac{2\pi U}{T}$.
 
 > [!exam] Exams and homework
-> Post-Midterm 2 material for the final. No homework on Lecture 32 was among the course files on Dec 5. The zero-order hold itself appeared before: [[homework/hw8|HW8]] #4 · [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2]] #8(a) · [[exams/midterm-2/practice-exam|practice midterm]] #1(c).
+> Post-Midterm 2 material (final exam). The zero-order hold itself appeared before: [[homework/hw8|HW8]] #4 · [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2]] #8(a) · [[exams/midterm-2/practice-exam|practice midterm]] #1(c).
 
 **Where it appears:** [[7-multirate/32-practical-sampling-and-reconstruction|Lecture 32]] §2–3 (eqs. 2–7, Figures 2–4, slides 6–18) · earlier, as a sketch only, in [[concepts/ideal-reconstruction|ideal reconstruction]] §5.
 
@@ -115,4 +115,4 @@ The transition band of $H_r$ has to fit between the edge of the wanted copy and 
 [[concepts/ideal-reconstruction|ideal reconstruction]] · [[concepts/sample-and-hold-and-quantization|sample-and-hold and quantization]] · [[concepts/upsampling|upsampling]] · [[concepts/interpolator|interpolator]] · [[concepts/filter-specifications|filter specifications]] · [[concepts/sampling|sampling]] · [[concepts/nyquist-criterion|Nyquist criterion]] · [[7-multirate/index|Unit 7]]
 
 ### Sources for this page
-Snyder, Lecture 32 notes (§2–3, eqs. 2–7, Figures 2–4) and blank slides 6–18 (Dec 2 and 4, 2026; no completed slides and no recording were available on Dec 5). The answers to slides 16 and 18 are worked here; the notes give 16(b) and the formula of 18(c), and they agree. The second gain from upsampling and the traps are added here. Slide slips are on [[0-toolkit/05-errata|errata]]. Every number is recomputed in `tools/verify_l31_32.py` (the transform of $g_{zoh}$ by numerical integration); figures from `tools/figs_l31_32.py`.
+Snyder, Lecture 32 notes (§2–3, eqs. 2–7, Figures 2–4) and blank slides 6–18 (Dec 2 and 4, 2026; no completed slides or recording). The answers to slides 16 and 18 are worked here; the notes give 16(b) and the formula of 18(c), and they agree. The second gain from upsampling and the traps are added here. Slide slips are on [[0-toolkit/05-errata|errata]]. Every number is recomputed (the transform of $g_{zoh}$ by numerical integration).

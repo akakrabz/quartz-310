@@ -1,7 +1,7 @@
 ---
 title: "Unit step"
 description: "u[n] = 1 for n ≥ 0: shifted and flipped steps, windows u[n−a] − u[n−b], products of steps, δ[n] = u[n] − u[n−1], and the accumulator u[n] * u[n] = (n+1)u[n]."
-tags: [concept, signals, midterm-1]
+tags: [concept, signals]
 aliases: ["u[n]", "step", "unit step", "unit-step", "step function", "window", "rectangular window"]
 ---
 

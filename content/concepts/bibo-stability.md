@@ -1,7 +1,7 @@
 ---
 title: "BIBO stability"
 description: "Bounded input ⇒ bounded output. Three equivalent tests (definition with the bounded-input bound, absolutely summable h[n], ROC contains the unit circle), the HW4 proof, FIR always stable, recurring T/F traps."
-tags: [concept, stability, systems, midterm-1]
+tags: [concept, stability, systems]
 aliases: ["BIBO stable", "BIBO stability", "stability", "stable", "unstable", "bounded-input bounded-output"]
 ---
 

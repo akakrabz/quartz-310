@@ -1,7 +1,7 @@
 ---
 title: "DFT spectral analysis"
 description: "Midterm 2 spectral-analysis problems: the DFT of a finite cosine (clean bins or leakage), amplitudes and frequencies from a DFT plot, bins in hertz, zero padding, lobe-separation criteria, rectangular vs Hamming windows."
-tags: [problem-family, problem, dft, spectral-analysis, midterm-2]
+tags: [problem-family, problem, dft, spectral-analysis]
 family_frequency: "7 of 8 Midterm 2 exams"
 typical_points: "10–16"
 lectures: [22, 23]

@@ -1,7 +1,7 @@
 ---
 title: "Digital processing of analog signals (A/D → H_d → D/A)"
 description: "Ideal A/D, digital filter H_d(ω), ideal D/A with one T: Y_a(Ω) = T·Y_d(ΩT) on |Ω| < π/T; Lecture 18's semicircle at T = 1/80, 1/50 s; analog cutoff ω_c/T; allowed aliasing."
-tags: [concept, sampling, reconstruction, frequency-response, midterm-2]
+tags: [concept, sampling, reconstruction, frequency-response]
 aliases: ["A/D → H_d → D/A", "digital filtering of analog signals", "effective analog filter", "discrete-time processing of continuous-time signals", "overall sampling system", "analog cutoff"]
 ---
 
@@ -74,7 +74,7 @@ Three sketches: $X_d$ ([[concepts/sampling|sampling]]), then $Y_d=H_dX_d$ ([[con
 - The exam recipe (largest $T$ for a wanted low-, high- or band-pass, $f_s\ge f_c+B$, the sketches and the keys) lives on the family page [[problems/digital-filtering-of-analog-signals|Digital filtering of analog signals]]; HW7 #4 (triangle to $50\pi$, $\omega_c=\frac{\pi}{2}$, $T=\frac{1}{50},\frac{1}{40}$ s) is worked on the [[exams/quiz-2|Quiz 2 page]].
 - [[homework/hw8|HW8]] #5–6, same rule: low-pass $\frac{\pi}{8}$ at $f_s=10$ kHz stays LTI for $B$ up to $\frac{2\pi-\pi/8}{2\pi T}=9375$ Hz; a $300$ Hz–$6$ kHz band-pass of a $12$ kHz signal needs $\frac{2\pi}{T}-24000\pi\ge12000\pi$, so $f_s\ge18$ kHz (Nyquist rate $24$ kHz), passband $\frac{\pi}{30}\le\lvert\omega\rvert\le\frac{2\pi}{3}$.
 
-## 4. Midterm 2 quick check
+## 4. Quick check
 
 > [!question] Q1 · an alias in the passband
 > $x_a(t)=\cos(600\pi t)+\cos(2200\pi t)$; ideal A/D and D/A at $f_s=2$ kHz; $H_d$ an ideal high-pass passing $\frac{\pi}{2}\lt\lvert\omega\rvert\le\pi$. (a) Where does each tone land in $\omega$? (b) $y_a(t)$? (c) Is the chain an analog high-pass with cutoff $\frac{\omega_c}{T}$?
@@ -100,7 +100,7 @@ Three sketches: $X_d$ ([[concepts/sampling|sampling]]), then $Y_d=H_dX_d$ ([[con
 > - $Y_d=H_dX_d$ keeps the $\frac1T$ and the $2\pi$-periodicity; signs and zeros of $H_d$ pass through.
 
 > [!exam] On past exams
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Six of seven past Midterm 2 exams have an A/D → $H_d$ → D/A chain (SP2021 #9: A/D → D/A, no filter): sketch $X_d$, $Y_d$, $Y_a$; analog cutoff; largest $T$ keeping the output clean. Practice: [[problems/digital-filtering-of-analog-signals|Digital filtering of analog signals]].
+> Six of seven past Midterm 2 exams have an A/D → $H_d$ → D/A chain (SP2021 #9: A/D → D/A, no filter): sketch $X_d$, $Y_d$, $Y_a$; analog cutoff; largest $T$ keeping the output clean. Practice: [[problems/digital-filtering-of-analog-signals|Digital filtering of analog signals]].
 > - [[exams/midterm-2/past-exams/fall-2019|FA2019]] #9(b)–(c) · [[exams/midterm-2/past-exams/spring-2021|SP2021]] #9 · [[exams/midterm-2/past-exams/fall-2021|FA2021]] #4, #5(b) · [[exams/midterm-2/past-exams/spring-2023|SP2023]] #7(b)–(c) · [[exams/midterm-2/past-exams/fall-2023|FA2023]] #5 · [[exams/midterm-2/past-exams/fall-2024|FA2024]] #5(b)–(c) · [[exams/midterm-2/past-exams/spring-2025|SP2025]] #5 · [[exams/midterm-2/true-false-bank|T/F bank]] §5
 
 **Where it appears:** [[4-sampling-and-reconstruction/18-ideal-digital-to-analog-conversion|L18]] §3; HW7 #4 ([[exams/quiz-2|Quiz 2 page]]); [[homework/hw8|HW8]] #5–6; [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]]; [[demos/sampling-explorer|sampling explorer]].

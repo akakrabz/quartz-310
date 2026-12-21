@@ -1,7 +1,7 @@
 ---
 title: "Digital filtering of analog signals: A/D → H_d → D/A"
 description: "Midterm 2 problems with a digital filter between ideal A/D and D/A: the sketches X_d → Y_d → Y_a, the chain as one analog filter H_a(Ω) = H_d(ΩT), and the largest T for a wanted filter."
-tags: [problem-family, problem, sampling, midterm-2]
+tags: [problem-family, problem, sampling]
 family_frequency: "7 of 8 Midterm 2 exams"
 typical_points: "15–22"
 lectures: [17, 18, 19]

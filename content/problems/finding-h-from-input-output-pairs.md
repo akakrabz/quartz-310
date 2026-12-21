@@ -1,7 +1,7 @@
 ---
 title: "Finding h (or H) from input–output pairs"
 description: "Recover an LTI system from what it did: deconvolve short sequences, build δ from the given inputs, difference a step response, or divide H = Y/X and pick the ROC. On every past Midterm 1."
-tags: [problem-family, problem, systems, convolution, z-transform, midterm-1]
+tags: [problem-family, problem, systems, convolution, z-transform]
 family_frequency: "7 of 7 exams"
 typical_points: "5–15"
 lectures: [4, 8, 9]

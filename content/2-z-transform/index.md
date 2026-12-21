@@ -1,10 +1,10 @@
 ---
 title: "Unit 2 · The z-transform and LTI systems"
 description: "Topics of Lectures 6–11: the z-transform and ROC, properties, inverse by partial fractions, transfer functions, improper H(z) and system algebra, BIBO stability and causality from the ROC. Tested on Midterm 1."
-tags: [z-transform, roc, stability, midterm-1]
+tags: [z-transform, roc, stability]
 ---
 
-*Unit 2 · Lectures 6–11 · Midterm 1 · prev: [[1-signals-and-systems/index|Unit 1]] · next: [[3-fourier-analysis/index|Unit 3]]*
+*Unit 2 · Lectures 6–11 · prev: [[1-signals-and-systems/index|Unit 1]] · next: [[3-fourier-analysis/index|Unit 3]]*
 
 - Convolution becomes multiplication; a system is a rational $H(z)$ with an ROC.
 - Stability and causality are statements about the ROC; on the unit circle $H(z)$ is $H_d(\omega)$ (Unit 3).

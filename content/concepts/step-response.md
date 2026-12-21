@@ -1,7 +1,7 @@
 ---
 title: "Step response"
 description: "g[n] = h[n] * u[n], the running sum of the impulse response; h[n] = g[n] − g[n−1]; y = g * (x[n] − x[n−1]). What a step response does and does not say about stability."
-tags: [concept, systems, convolution, midterm-1]
+tags: [concept, systems, convolution]
 aliases: ["step response", "unit step response", "g[n]", "s[n]"]
 ---
 

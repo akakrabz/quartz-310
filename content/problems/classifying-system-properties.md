@@ -1,7 +1,7 @@
 ---
 title: "Classifying system properties (the L / TI / C / S table)"
 description: "The yes/no table of Linear, Time-invariant, Causal, Stable that opens every Midterm 1: fast rules that fill a cell in seconds, a recipe per row, the classic traps, three practice problems."
-tags: [problem-family, problem, systems, stability, midterm-1]
+tags: [problem-family, problem, systems, stability]
 family_frequency: "7 of 7 exams"
 typical_points: "12"
 lectures: [3, 4]

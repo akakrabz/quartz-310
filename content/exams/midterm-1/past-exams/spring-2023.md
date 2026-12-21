@@ -1,10 +1,10 @@
 ---
 title: "Spring 2023 · Midterm 1"
 description: "ECE 310 Spring 2023 Midterm 1 (Liang, Moon, Snyder) with folded solutions and traps: T/F, properties, three convolutions, h from two pairs, a pole-cancelling input, H = Y/X with PFE, bounded/unbounded pairs; one key erratum."
-tags: [exam, midterm-1]
+tags: [exam]
 ---
 
-*Wed Mar 1, 2023 · 7:00–9:00 pm · Profs. Liang, Moon, Snyder · 9 problems, 100 points (#8–#9, 8 pts, are DTFT, not on this term's Midterm 1) · one handwritten two-sided sheet, no calculator · closed forms.*
+*Wed Mar 1, 2023 · 7:00–9:00 pm · Profs. Liang, Moon, Snyder · 9 problems, 100 points (#8–#9, 8 pts, are DTFT: Unit 3 material) · one handwritten two-sided sheet, no calculator · closed forms.*
 
 ## Map of the exam
 
@@ -17,8 +17,8 @@ tags: [exam, midterm-1]
 | 5 | 20 | LCCDE → $H(z)$, poles, zeros, ROC; response to an input that cancels the unstable pole; stability | [[problems/lccde-to-transfer-function-and-response\|LCCDE ↔ H(z)]] | [[2-z-transform/09-transfer-functions\|L9]]–[[2-z-transform/11-bibo-stability-and-causality\|L11]] |
 | 6 | 20 | $H = Y/X$ and its ROC; PFE for $h[n]$; the difference equation | [[problems/finding-h-from-input-output-pairs\|Finding H]] · [[problems/all-possible-rocs\|PFE]] · [[problems/lccde-to-transfer-function-and-response\|LCCDE]] | [[2-z-transform/08-inverse-z-transform\|L8]], [[2-z-transform/09-transfer-functions\|L9]] |
 | 7 | 9 | Bounded/unbounded inputs and outputs for $H(z) = \frac{z-3}{z-4}$ | [[problems/unbounded-outputs-and-pole-matching\|Pole matching]] | [[2-z-transform/10-improper-transfer-functions-and-system-algebra\|L10]], [[2-z-transform/11-bibo-stability-and-causality\|L11]] |
-| 8 | 4 | DTFT: not on the Fall 2026 Midterm 1 | — | [[3-fourier-analysis/index\|L13]] |
-| 9 | 4 | DTFT: not on the Fall 2026 Midterm 1 | — | [[3-fourier-analysis/index\|L13]] |
+| 8 | 4 | DTFT (Unit 3 material, not Midterm 1) | — | [[3-fourier-analysis/index\|L13]] |
+| 9 | 4 | DTFT (Unit 3 material, not Midterm 1) | — | [[3-fourier-analysis/index\|L13]] |
 
 ## Problem 1 · True/False (10 pts)
 
@@ -34,7 +34,7 @@ tags: [exam, midterm-1]
 > - **(a) True.** $y = x*h$ for every input ⇒ LTI.
 > - **(b) False.** Stable $y[n] = x[n]-x[n-1]$ maps the ramp $n\,u[n]$ to $u[n-1]$.
 > - **(c) False.** $h[n] = u[n+1]$ is right-sided, $h[-1] = 1$.
-> - **(d), (e):** DTFT, not on this term's Midterm 1.
+> - **(d), (e):** DTFT (Unit 3 material).
 >
 > [[exams/midterm-1/true-false-bank|T/F bank]] Q4, Q17, Q7.
 
@@ -222,7 +222,7 @@ tags: [exam, midterm-1]
 
 ## Problems 8 and 9 · DTFT (4 + 4 pts)
 
-> [!note] DTFT: not on this term's Midterm 1
+> [!note] DTFT: Unit 3 material, not Midterm 1
 > #8: which sequence has $X_d(\omega) = 1 + 2\cos(2\omega) - 2j\sin(4\omega)$. #9: $\{x[n]\}_{n=-1}^{2} = \{1-j,\ 1,\ -1-j,\ 2j\}$, find $X_d(0)$, $X_d(\pi/2)$. See [[3-fourier-analysis/index|beyond Midterm 1]].
 
 ### Sources for this page

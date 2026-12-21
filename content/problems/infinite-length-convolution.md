@@ -1,7 +1,7 @@
 ---
 title: "Infinite-length convolution"
 description: "Convolutions where a sequence never ends: the convolution sum with step-derived limits and a geometric sum, the finite-times-infinite shortcut, divergence, and Y = XH as a check."
-tags: [problem-family, problem, convolution, z-transform, midterm-1]
+tags: [problem-family, problem, convolution, z-transform]
 family_frequency: "5 of 7 exams"
 typical_points: "5–8"
 lectures: [4, 7]

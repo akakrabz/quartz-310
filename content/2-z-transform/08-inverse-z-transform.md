@@ -1,7 +1,7 @@
 ---
 title: "Lecture 8 — The inverse z-transform"
 description: "x[n] from X(z) without the contour integral: inspection, table pairs plus shifts, partial fractions by cover-up, conjugate poles into cosines, sides from the ROC."
-tags: [lecture, midterm-1, z-transform, roc]
+tags: [lecture, z-transform, roc]
 lecture: 8
 ---
 

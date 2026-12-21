@@ -1,7 +1,7 @@
 ---
 title: "Discrete-time Fourier transform (DTFT)"
 description: "X_d(ω) = Σ x[n]e^{−jωn}: definition, inverse, 2π-periodicity, existence (ROC contains the unit circle ⇒ X_d(ω) = X(e^{jω})), the pulse and DTFS link, short-sequence DTFTs, free values, traps."
-tags: [concept, dtft, fourier-analysis, midterm-2]
+tags: [concept, dtft, fourier-analysis]
 aliases: ["DTFT", "discrete-time Fourier transform", "inverse DTFT", "spectrum", "frequency spectrum", "magnitude spectrum", "phase spectrum"]
 ---
 
@@ -144,7 +144,7 @@ More: [[concepts/dtft-pairs|DTFT pairs]], [[concepts/dtft-properties|DTFT proper
 >
 > (c) is never right: $s=j\Omega$ is the Laplace habit.
 
-## 5. Midterm 2 quick check
+## 5. Quick check
 
 > [!question] Q1 · One frequency, three values
 > $x[n]=\{\underset{\uparrow}{1},3,2\}$. Find $X_d(\frac{2\pi}{3})$ in polar form (principal phase), then $X_d(-\frac{2\pi}{3})$ and $X_d(\frac{8\pi}{3})$ without recomputing.
@@ -175,7 +175,7 @@ More: [[concepts/dtft-pairs|DTFT pairs]], [[concepts/dtft-properties|DTFT proper
 > - "Stable" describes systems, not signals: for $x[n]$ ask only whether the ROC of $X(z)$ contains $|z|=1$ (L14 Q&A, Oct 2).
 
 > [!exam] Exam
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. DTFTs of short sequences from the definition; existence via the ROC; true/false on uniqueness, $2\pi$-periodicity and zero-padding. Family: [[problems/dtft-and-inverse-dtft|DTFT and inverse DTFT]].
+> DTFTs of short sequences from the definition; existence via the ROC; true/false on uniqueness, $2\pi$-periodicity and zero-padding. Family: [[problems/dtft-and-inverse-dtft|DTFT and inverse DTFT]].
 > - MT2: [[exams/midterm-2/past-exams/fall-2024|FA2024]] #1(a), (b), (d), #3(a) · [[exams/midterm-2/past-exams/fall-2023|FA2023]] #1(a), (b), (f) · [[exams/midterm-2/past-exams/spring-2023|SP2023]] #1(c), #3 · [[exams/midterm-2/past-exams/spring-2025|SP2025]] #1(a), (d) · [[exams/midterm-2/past-exams/spring-2021|SP2021]] #3, #6(a) · [[exams/midterm-2/past-exams/fall-2021|FA2021]] #2(c) · [[exams/midterm-2/past-exams/fall-2019|FA2019]] #1(a)–(c), (e)
 > - MT1: [[exams/midterm-1/past-exams/spring-2023|SP2023]] #1(d), #8 · homework: [[homework/hw5|HW5]] #1–#2, [[homework/hw6|HW6]] #3–#5, HW7 #1, #3 ([[exams/quiz-2|Quiz 2 page]])
 

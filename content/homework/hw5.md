@@ -1,10 +1,10 @@
 ---
 title: "HW5 · The DTFT from the definition, and four numbers you can read without it"
-description: "ECE 310 Homework 5 (due Oct 4) with folded solutions: four DTFTs from the definition, then X_d(0), X_d(π), the area under X_d and the energy integral of a plotted signal without a closed form."
-tags: [homework, midterm-2, dtft]
+description: "ECE 310 Homework 5 with folded solutions: four DTFTs from the definition, then X_d(0), X_d(π), the area under X_d and the energy integral of a plotted signal without a closed form."
+tags: [homework, dtft]
 ---
 
-*Homework 5 · due Sun Oct 4, 2026 (Gradescope; the PDF header prints "2025", a typo) · [[3-fourier-analysis/13-fourier-analysis-and-the-dtft|Lecture 13]] (the DTFT) and [[3-fourier-analysis/14-dtft-properties|Lecture 14]] (DTFT pairs and properties) · 100 points (60 + 40) · official solutions v1.0 · prev: [[homework/hw4|HW4]] · next: [[homework/hw6|HW6]] · [[homework/index|all homework]]*
+*Homework 5 · [[3-fourier-analysis/13-fourier-analysis-and-the-dtft|Lecture 13]] (the DTFT) and [[3-fourier-analysis/14-dtft-properties|Lecture 14]] (DTFT pairs and properties) · 100 points (60 + 40) · official solutions v1.0 · prev: [[homework/hw4|HW4]] · next: [[homework/hw6|HW6]] · [[homework/index|all homework]]*
 
 > [!abstract] In one breath
 > - $X_d(\omega) = \sum_k x[k]e^{-j\omega k}$; factor out the centre's linear phase to get cosines or sines.

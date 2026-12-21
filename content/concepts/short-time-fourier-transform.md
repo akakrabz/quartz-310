@@ -91,4 +91,4 @@ A **spectrogram** plots the STFT as an image: time on the horizontal axis, frequ
 [[concepts/spectral-analysis|spectral analysis]] · [[concepts/window-functions|window functions]] · [[concepts/frequency-resolution|frequency resolution]] · [[concepts/dft|DFT]] · [[concepts/fast-fourier-transform|FFT]] (what makes thousands of short DFTs affordable)
 
 ### Sources for this page
-Snyder, Lecture 24 notes (§1–2, eqs. 1–3, Figures 1–2) and slides 1–10, dated Oct 26, 2026; lecture recording Oct 28 (condensed). The spectrogram comparison and part (b) of the example are computed here (`tools/figs_l24_27.py`, `tools/verify_l24_27.py`).
+Snyder, Lecture 24 notes (§1–2, eqs. 1–3, Figures 1–2) and slides 1–10, dated Oct 26, 2026; lecture recording Oct 28 (condensed). The spectrogram comparison and part (b) of the example are computed here.

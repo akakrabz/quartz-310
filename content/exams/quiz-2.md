@@ -1,7 +1,7 @@
 ---
 title: "Quiz 2 review · the DTFT, frequency response, magnitude and phase, ideal sampling"
 description: "ECE 310 Quiz 2 review (HW5–7, Lectures 13–18): scope, what was actually asked, a one-box formula sheet, HW7 worked against the official key, ideal D/A in brief, and a practice quiz with True/False checks, all with folded solutions."
-tags: [exam, quiz-2, midterm-2, dtft, frequency-response, sampling]
+tags: [exam, dtft, frequency-response, sampling]
 ---
 
 *Quiz 2 · Homeworks [[homework/hw5|5]], [[homework/hw6|6]] and 7 · Lectures 13–18 (Prof. Snyder's notes, Section E) · DTFT · frequency response · magnitude and phase · the start of ideal sampling · part of [[exams/index|Exams]]*
@@ -11,12 +11,10 @@ tags: [exam, quiz-2, midterm-2, dtft, frequency-response, sampling]
 > - Frequency response: sinusoids through $H_d$ (cosine rule only for real $h$); magnitude and phase by factoring out $e^{-jM\omega}$.
 > - Sampling as in HW7: Nyquist rate, sketch of $X_d$, A/D → $H_d$ → D/A.
 
-## What is on the quiz
+## Scope
 
 > [!info] The announcement
 > "Quiz 2 will cover Homeworks 5, 6, and 7. This corresponds to lectures 13–18 with respect to the notes from Section E (3pm section). The core topics of this quiz are the discrete-time Fourier transform (DTFT), frequency response, magnitude/phase response, and the start of our ideal sampling lectures. There will be additional content on sampling in class and on Homework 8 looking ahead to Midterm 2, so we are only asking students to consider the sampling content demonstrated in Homework 7."
->
-> Time, length and allowed materials: see the course page.
 
 | lecture | date | what it adds | homework | page |
 |---|---|---|---|---|
@@ -33,7 +31,7 @@ tags: [exam, quiz-2, midterm-2, dtft, frequency-response, sampling]
 
 Methods and traps: [[problems/dtft-and-inverse-dtft|DTFT and inverse DTFT]] · [[problems/lti-response-to-sinusoids|response to sinusoids]] · [[problems/magnitude-phase-and-group-delay|magnitude, phase and group delay]] · [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]] · [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]]. Drills: [DTFT values](/static/demos/drills/#dtftv) · [sinusoidal response](/static/demos/drills/#sinr) · [magnitude & phase](/static/demos/drills/#magph).
 
-## What was actually asked (Oct 2026)
+## What was asked (Fall 2026)
 
 From a student who took it: mostly routine. The parts that took thought:
 - Parseval **without** $\lvert\cdot\rvert^2$: the general form $\sum_n x[n]y^*[n]=\frac{1}{2\pi}\int_{-\pi}^{\pi}X_d(\omega)Y_d^*(\omega)\,d\omega$, or plain $\int X_d$ (inverse DTFT at one $n$).

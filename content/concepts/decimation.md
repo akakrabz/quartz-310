@@ -94,7 +94,7 @@ The notes close with a triangular spectrum whose highest frequency is $\frac\pi2
 > - An ideal low-pass filter cannot be built ([[concepts/ideal-filters|ideal filters]]). A practical anti-aliasing filter has a transition band, and its stopband has to begin by $\frac\pi D$; the notes' own Figure 3 is drawn with such a filter, which is why its curves have rounded corners.
 
 > [!exam] After Midterm 2
-> Post-Midterm 2 material. No homework on decimation was among the course files on Dec 5. The analog version of the same reasoning was Midterm 2 material: [[concepts/aliasing|aliasing]], [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]].
+> Post-Midterm 2 material (final exam). The analog version of the same reasoning was Midterm 2 material: [[concepts/aliasing|aliasing]], [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]].
 
 **Where it appears:** [[7-multirate/30-downsampling-and-decimation|Lecture 30]] §2.3 (eq. 9, Figures 2–3, slides 11–15, Example 2).
 
@@ -102,4 +102,4 @@ The notes close with a triangular spectrum whose highest frequency is $\frac\pi2
 [[concepts/downsampling|downsampling]] · [[concepts/aliasing|aliasing]] · [[concepts/ideal-filters|ideal filters]] · [[concepts/window-method|window method]] · [[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/sampling|sampling]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[concepts/interpolator|interpolator]] · [[concepts/rate-conversion|rate conversion by U/D]] · [[7-multirate/index|Unit 7]]
 
 ### Sources for this page
-Snyder, Lecture 30 notes (§2.3, eq. 9, Figures 2–3) and completed slides 11–15 (posted Dec 3, 2026; no recording). The answers to Example 2 are the instructor's ink; the answer the site had worked out on Nov 22 agrees with it. The no-filter comparison, the 48 kHz practice and the remark on practical filters are added here. Every value is recomputed from eq. 8 in `tools/verify_l28_30.py`; figures from `tools/figs_l28_30.py`.
+Snyder, Lecture 30 notes (§2.3, eq. 9, Figures 2–3) and completed slides 11–15 (posted Dec 3, 2026; no recording). The answers to Example 2 are the instructor's ink; the answer the site had worked out on Nov 22 agrees with it. The no-filter comparison, the 48 kHz practice and the remark on practical filters are added here. Every value is recomputed from eq. 8.

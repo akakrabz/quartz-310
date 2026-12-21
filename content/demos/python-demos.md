@@ -1,7 +1,7 @@
 ---
 title: "Python demos — the course notebooks in four snippets"
 description: "Runnable numpy/scipy snippets from the ECE 310 demo notebooks: convolution with index bookkeeping, LCCDEs with lfilter, partial fractions with residuez, a bounded input with unbounded output."
-tags: [demo, convolution, lccde, z-transform, stability, midterm-1]
+tags: [demo, convolution, lccde, z-transform, stability]
 ---
 
 *Demo · Python companions to [[1-signals-and-systems/04-impulse-response-and-convolution|Lecture 4]], [[2-z-transform/08-inverse-z-transform|Lecture 8]], [[2-z-transform/09-transfer-functions|Lecture 9]] and [[2-z-transform/11-bibo-stability-and-causality|Lecture 11]]*

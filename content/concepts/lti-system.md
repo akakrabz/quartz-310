@@ -1,7 +1,7 @@
 ---
 title: "LTI system"
 description: "Discrete-time systems and their four properties; linear + time-invariant: the only systems completely described by one sequence h[n]. Output = convolution, Y(z) = H(z)X(z); the equivalent descriptions and the traps about non-LTI systems."
-tags: [concept, systems, convolution, midterm-1]
+tags: [concept, systems, convolution]
 aliases: ["LTI system", "LSI system", "linear shift-invariant", "linear time-invariant", "LTI", "LSI", "discrete-time system", "system", "system properties"]
 ---
 

@@ -1,10 +1,10 @@
 ---
 title: "HW4 · All possible ROCs, BIBO stability, and system algebra"
-description: "ECE 310 Homework 4 (due Sep 25) with folded solutions: inverse z for every ROC, BIBO stability ⇔ absolute summability, stability from poles and inputs that break it, h[n] from an input–output pair, pole-zero cancellations."
-tags: [homework, midterm-1, z-transform, roc, stability, lccde]
+description: "ECE 310 Homework 4 with folded solutions: inverse z for every ROC, BIBO stability ⇔ absolute summability, stability from poles and inputs that break it, h[n] from an input–output pair, pole-zero cancellations."
+tags: [homework, z-transform, roc, stability, lccde]
 ---
 
-*Homework 4 · due Fri Sep 25, 2026 (Gradescope) · Lectures 8–11 (inverse z for every ROC, transfer functions and system algebra, BIBO stability and causality) · 100 points (18 + 16 + 16 + 16 + 16 + 18) · official solutions v1.0 · prev: [[homework/hw3|HW3]] · [[homework/index|all homework]]*
+*Homework 4 · Lectures 8–11 (inverse z for every ROC, transfer functions and system algebra, BIBO stability and causality) · 100 points (18 + 16 + 16 + 16 + 16 + 18) · official solutions v1.0 · prev: [[homework/hw3|HW3]] · [[homework/index|all homework]]*
 
 > [!abstract] In one breath
 > - $d$ distinct pole radii give $d+1$ ROCs; the ROC picks each term's side (#1).

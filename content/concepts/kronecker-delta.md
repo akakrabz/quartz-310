@@ -1,7 +1,7 @@
 ---
 title: "Kronecker delta (unit impulse)"
 description: "δ[n] = 1 at n = 0 and 0 elsewhere: sifting, the decomposition x[n] = Σ x[k] δ[n−k] behind convolution, δ[n] = u[n] − u[n−1], and the 'δ of a function' T/F traps."
-tags: [concept, signals, convolution, midterm-1]
+tags: [concept, signals, convolution]
 aliases: ["unit impulse", "unit pulse", "Kronecker delta", "impulse", "delta", "sifting", "sifting property"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Linearity"
 description: "Linear iff superposition holds, T{a x1 + b x2} = a T{x1} + b T{x2}: the formal test, the zero-in/zero-out shortcut, Lecture 3's exercises, linear and nonlinear systems from past exams."
-tags: [concept, systems, midterm-1]
+tags: [concept, systems]
 aliases: ["linear", "linear system", "superposition", "homogeneity", "additivity", "nonlinear", "non-linear"]
 ---
 

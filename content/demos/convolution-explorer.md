@@ -1,7 +1,7 @@
 ---
 title: "Demo — Convolution explorer (flip, shift, multiply, add)"
 description: "Enter two finite sequences and their start indices, slide n to watch h[n−k] pass over x[k]; shift-and-overlap table, matrix form y = Hx, start/end/length bookkeeping, past-exam presets."
-tags: [demo, convolution, midterm-1]
+tags: [demo, convolution]
 ---
 
 *Demo · pairs with [[1-signals-and-systems/04-impulse-response-and-convolution|Lecture 4]] · recipe: [[problems/finite-length-convolution|finite-length convolution]] · concepts: [[concepts/convolution]], [[concepts/impulse-response]], [[concepts/lti-system]]*

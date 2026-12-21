@@ -1,15 +1,15 @@
 ---
-title: "Midterm 1 review guide"
-description: "ECE 310 Midterm 1 (Wed Sep 30, 2026; Lectures 1–11, HW1–HW4): scope, format, problem types on seven past exams, top traps, and the review lecture's six problems with folded solutions."
-tags: [midterm-1, exam]
+title: "Midterm 1 overview"
+description: "ECE 310 Midterm 1 material (Lectures 1–11, HW1–HW4): scope, format of the past exams, problem types on seven past exams, top traps, and six review problems with folded solutions."
+tags: [exam]
 ---
 
-*Midterm 1 · held Wed Sep 30, 2026, 7–9 pm · Lectures 1–11 · HW1–HW4 · review lecture Mon Sep 28 · [[exams/index|Exams]]*
+*Midterm 1 · Units 1–2 · Lectures 1–11 · HW1–HW4 · [[exams/midterm-1/past-exams/index|past exams]] · [[exams/index|Exams]]*
 
 > [!abstract] In one breath
 > - 2 hours, ~8 problems, 100 points, one handwritten two-sided sheet, no calculator, closed-form answers.
 > - Fixed skeleton: T/F → property table → convolution → z-transform with ROC → LCCDE/$H(z)$ → PFE with ROC → stability/unbounded outputs.
-> - Now a review of Units 1–2: scope = checklist, traps = summary, review problems = self-test.
+> - As a review of Units 1–2: scope = checklist, traps = summary, review problems = self-test.
 
 ## 1. Scope
 
@@ -22,7 +22,7 @@ Homework: [[homework/hw1|HW1]] · [[homework/hw2|HW2]] · [[homework/hw3|HW3]] �
 
 ## 2. Format
 
-| | Midterm 1 |
+| | past Midterm 1 exams |
 |---|---|
 | time | 2 hours |
 | size | ~8 problems, 100 points (FA2025: 12 + 12 + 10 + 10 + 15 + 16 + 15 + 10) |
@@ -50,13 +50,7 @@ Typical points (recent Falls): T/F 12 · property table 12 · convolution 8–10
 
 Per-exam detail: [[exams/midterm-1/past-exams/index|past exams]].
 
-## 4. Last-day plan
-
-> [!tip] Order
-> Write the sheet (60 min) → [[exams/midterm-1/past-exams/fall-2025|FA2025]] timed (120) → grade, repair by [[problems/index|family]] (45) → break → [[exams/midterm-1/past-exams/spring-2025|SP2025]] timed → repair → [[demos/practice-drills|drills]] and both banks → last hour: re-read §5 and your sheet only.
-> Four hours: sheet → FA2025 #1, #2, #3, #6, #7, #8 → repair → T/F bank and §5.
-
-## 5. Top traps
+## 4. Top traps
 
 1. $e^{j2/3}\neq e^{j2\pi/3}$ (FA25 #8b): no match → bounded. → [[problems/unbounded-outputs-and-pole-matching|pole matching]]
 2. Missing ROC = half credit (HW3 rubric: 3 of 6). → [[problems/z-transform-with-roc|z-transform with ROC]]
@@ -76,11 +70,11 @@ Per-exam detail: [[exams/midterm-1/past-exams/index|past exams]].
 
 Key mistakes: [[0-toolkit/05-errata|errata]].
 
-## 6. Review lecture problems (Sep 28)
+## 5. Review problems
 
-One past problem per exam section, in exam order. Emphasis: pole-zero cancellation, $h=u[n]$ as counterexample, rewrite into table pairs plus shifts, start every inverse from the ROC.
+From the Midterm 1 review lecture: one past problem per exam section, in exam order. Emphasis: pole-zero cancellation, $h=u[n]$ as counterexample, rewrite into table pairs plus shifts, start every inverse from the ROC.
 
-### 6.1 True/False — FA2019 #1
+### 5.1 True/False — FA2019 #1
 
 > [!question] FA2019 #1 — True or False?
 > (a) An LSI system specified by $y[n]-\tfrac12y[n-1] = x[n]$ can be causal or anti-causal.
@@ -108,7 +102,7 @@ One past problem per exam section, in exam order. Emphasis: pole-zero cancellati
 >
 > More: [[exams/midterm-1/true-false-bank|T/F bank]].
 
-### 6.2 Property table — SP2023 #2
+### 5.2 Property table — SP2023 #2
 
 > [!question] SP2023 #2 — Linear? Shift-invariant? Causal? Stable?
 > (1) $y[n] = x[n]*(-1)^nu[n]$ (2) $y[n] = \dfrac{x[n]}{x[2]}$ (3) $y[n] = \cos^2(\tfrac{\pi}{2}n)\,x[n]$
@@ -122,7 +116,7 @@ One past problem per exam section, in exam order. Emphasis: pole-zero cancellati
 >
 > (1) Convolution ⇒ LTI; $h=0$ for $n<0$; $\sum\lvert h\rvert = \infty$. (2) Scaling $x$ leaves $y$ unchanged; fixed $x[2]$ ⇒ shift-varying, non-causal; $\delta[n]$ divides by zero. (3) $n$-dependent gain; memoryless; $\lvert\cos^2\rvert\le1$. More: [[exams/midterm-1/system-property-bank|property bank]].
 
-### 6.3 Convolution — FA2023 #3
+### 5.3 Convolution — FA2023 #3
 
 > [!question] FA2023 #3 — compute $y[n] = x[n]*h[n]$
 > (a) $x[n] = \{\underset{\uparrow}{1},\ 2,\ 3,\ 2,\ 1\}$, $h[n] = \{\underset{\uparrow}{-1},\ 1\}$
@@ -141,7 +135,7 @@ One past problem per exam section, in exam order. Emphasis: pole-zero cancellati
 > $$
 > → [[problems/finite-length-convolution|finite]], [[problems/infinite-length-convolution|infinite convolution]]
 
-### 6.4 z-transforms with ROC — FA2024 #5
+### 5.4 z-transforms with ROC — FA2024 #5
 
 > [!question] FA2024 #5 — z-transform with ROC
 > (a) $x[n] = (n+1)\,u[n-1]$ (b) $x[n] = u[n-1]\,u[3-n]$ (c) $x[n] = 3^{-n}u[n]+3^nu[-n]$
@@ -159,7 +153,7 @@ One past problem per exam section, in exam order. Emphasis: pole-zero cancellati
 > $$
 > → [[problems/z-transform-with-roc|z-transform with ROC]]
 
-### 6.5 Response through H(z) — SP2023 #6
+### 5.5 Response through H(z) — SP2023 #6
 
 > [!question] SP2023 #6 — a causal and stable LTI system maps $x$ to $y$ with
 > $$
@@ -184,7 +178,7 @@ One past problem per exam section, in exam order. Emphasis: pole-zero cancellati
 > $$
 > (Official key misprints this: [[0-toolkit/05-errata|errata]].) → [[problems/lccde-to-transfer-function-and-response|LCCDE ↔ H(z)]]
 
-### 6.6 Unbounded outputs — SP2023 #7
+### 5.6 Unbounded outputs — SP2023 #7
 
 > [!question] SP2023 #7 — a causal LTI system has $H(z) = \dfrac{z-3}{z-4}$, ROC: $\lvert z\rvert>4$.
 > (a) Find a bounded input that produces an unbounded output. (b) Find an unbounded input that produces a bounded output. (c) Find a bounded input that produces a bounded output.
@@ -207,4 +201,4 @@ One past problem per exam section, in exam order. Emphasis: pole-zero cancellati
 [[concepts/concept-map.canvas|concept map]] · [[exams/midterm-1/cheat-sheet|cheat sheet]] · [[demos/practice-drills|drills]] · [[exams/midterm-1/past-exams/index|past exams]] · [[problems/index|problem families]] · [[exams/index|all exams]]
 
 ### Sources for this page
-Midterm 1 Review slides, annotated (Snyder, Sep 28, 2026); past Midterm 1 covers FA2019–FA2025; HW3 rubric; L1–L11 dates.
+Midterm 1 Review slides, annotated (Snyder, Fall 2026); past Midterm 1 covers FA2019–FA2025; HW3 rubric; L1–L11 dates.

@@ -86,7 +86,7 @@ How to read it:
 > - $W_8^2$, $W_{16}^4$ and $-j$ are the same number. Unsimplified answers are accepted when they are equivalent.
 
 > [!exam] Homework and old exams
-> [[homework/hw10|HW10]] #1 is this problem with three weights. [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2 #10]] asks for four weights and two row indices in a 32-point diagram. Post-Midterm 2 material; the makeup recording points to the final exam.
+> [[homework/hw10|HW10]] #1 is this problem with three weights. [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2 #10]] asks for four weights and two row indices in a 32-point diagram. Post-Midterm 2 material (final exam).
 
 **Where it appears:** [[5-dft-and-fft/25-fast-fourier-transform|Lecture 25]] §2.2 (Figures 1–2, slides 12–14) · [[homework/hw10|HW10]] #1.
 
@@ -94,4 +94,4 @@ How to read it:
 [[concepts/fast-fourier-transform|FFT]] · [[concepts/dft|DFT]] · [[concepts/fast-convolution|fast convolution]] · [[concepts/direct-form-structures|direct form I and II]] (the same flow-graph notation) · [[5-dft-and-fft/index|Unit 5]]
 
 ### Sources for this page
-Snyder, Lecture 25 notes §2.2 (Figures 1–2) and annotated slides 12–14 (Example 3), Nov 6, 2026; lecture recording Nov 6 and the makeup recording posted Nov 6 (condensed); HW10 official solutions (the branch-weight convention). Figures redrawn; every weight checked numerically (`tools/verify_l24_27.py`).
+Snyder, Lecture 25 notes §2.2 (Figures 1–2) and annotated slides 12–14 (Example 3), Nov 6, 2026; lecture recording Nov 6 and the makeup recording posted Nov 6 (condensed); HW10 official solutions (the branch-weight convention). Figures redrawn; every weight checked numerically.

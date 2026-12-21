@@ -1,7 +1,7 @@
 ---
 title: "Spring 2021 · Midterm 1"
 description: "ECE 310 Spring 2021 Midterm 1 (Moon, Katselis, Shomorony) with folded solutions and traps: T/F, convolution, property table, Z{(n+1)x[n]}, resonant inputs, h from a recursion (key erratum), two-sided input with H = Y/X."
-tags: [exam, midterm-1]
+tags: [exam]
 ---
 
 *Thu Mar 11, 2021 · 7:00–8:50 pm, online (photos to Gradescope) · Profs. Moon, Katselis, Shomorony · 7 problems, 100 points, no DTFT · one handwritten two-sided sheet · closed forms. Handwritten key.*

@@ -1,7 +1,7 @@
 ---
 title: "Linear constant-coefficient difference equation (LCCDE)"
 description: "The recursion behind every practical LTI system: Lecture 5's form, feedback and input terms, initial rest, causality, the Lecture 9 sign convention and H(z), running the recursion, scipy.signal.lfilter."
-tags: [concept, lccde, systems, z-transform, midterm-1]
+tags: [concept, lccde, systems, z-transform]
 aliases: ["difference equation", "LCCDE", "linear constant-coefficient difference equation", "recursion", "recursive system", "initial rest", "zero initial conditions", "feedback"]
 ---
 

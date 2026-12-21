@@ -1,7 +1,7 @@
 ---
 title: "Impulse response"
 description: "h[n] = T{δ[n]}: the whole LTI system in one sequence. Lecture 4's two examples, four ways to get h (formula, LCCDE, input–output pair, differenced step response) and what it tells you."
-tags: [concept, systems, convolution, midterm-1]
+tags: [concept, systems, convolution]
 aliases: ["impulse response", "unit pulse response", "unit-pulse response", "unit impulse response", "UPR", "h[n]"]
 ---
 

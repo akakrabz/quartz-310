@@ -1,10 +1,10 @@
 ---
 title: "HW6 · CTFT pairs, inverse DTFTs, and frequency response (site solutions)"
-description: "ECE 310 Homework 6 (due Oct 9) with folded solutions, matching the official key: three CTFTs, conjugation and reversal, three inverse DTFTs, DTFT vs. z-transform, the accumulator, a comb filter, a complex-valued system."
-tags: [homework, midterm-2, dtft, frequency-response]
+description: "ECE 310 Homework 6 with folded solutions, matching the official key: three CTFTs, conjugation and reversal, three inverse DTFTs, DTFT vs. z-transform, the accumulator, a comb filter, a complex-valued system."
+tags: [homework, dtft, frequency-response]
 ---
 
-*Homework 6 · due Fri Oct 9, 2026, 11:59 pm (Gradescope) · [[3-fourier-analysis/13-fourier-analysis-and-the-dtft|Lecture 13]] (the CTFT and the DTFT), [[3-fourier-analysis/14-dtft-properties|Lecture 14]] (pairs and properties), [[3-fourier-analysis/15-frequency-response|Lecture 15]] (frequency response), [[3-fourier-analysis/16-magnitude-and-phase-response|Lecture 16]] (magnitude and phase) · 7 problems · official solutions v1.0 (posted Oct 16) agree with every answer here · prev: [[homework/hw5|HW5]] · [[homework/index|all homework]]*
+*Homework 6 · [[3-fourier-analysis/13-fourier-analysis-and-the-dtft|Lecture 13]] (the CTFT and the DTFT), [[3-fourier-analysis/14-dtft-properties|Lecture 14]] (pairs and properties), [[3-fourier-analysis/15-frequency-response|Lecture 15]] (frequency response), [[3-fourier-analysis/16-magnitude-and-phase-response|Lecture 16]] (magnitude and phase) · 7 problems · official solutions v1.0 (posted Oct 16) agree with every answer here · prev: [[homework/hw5|HW5]] · [[homework/index|all homework]]*
 
 > [!abstract] In one breath
 > - CTFT: $\Omega$ in rad/s, not periodic. Inverse DTFT by reading exponentials; a 3.5-sample delay is a sampled sinc.

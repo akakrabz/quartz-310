@@ -78,7 +78,7 @@ The filter in the figure above is the simplest practical design, the ideal sinc 
 > $$
 > In hertz the passbands are 0–40 Hz and 80–240 Hz.
 >
-> Worked here from the definitions. In lecture (Nov 9) he said he would upload the solution to part (b). The completed slides leave part (b) blank and no separate solution was among the course files on Nov 22, so this answer is still this site's; compare with his when it appears.
+> Worked here from the definitions. The completed slides leave part (b) blank and no separate solution was posted, so this answer is the site's own.
 
 > [!trap]
 > - **Strong, not "high".** Strong stopband attenuation = a very negative number of dB = a tiny gain.
@@ -87,8 +87,8 @@ The filter in the figure above is the simplest practical design, the ideal sinc 
 > - For the largest transition band, the passband and stopband edges sit exactly on the content edges. Putting $\omega_p=\omega_s$ asks for an ideal filter.
 > - The stopband attenuation is the worst (highest) point of the stopband, not its average.
 
-> [!exam] So far
-> [[homework/hw11|HW11]] #1 is Example 1 with two new scenarios (worked on the [[exams/quiz-3|Quiz 3 review]]). No past midterm on this site covers filter specifications; it is post-Midterm 2 material for the final.
+> [!exam] Homework
+> [[homework/hw11|HW11]] #1 is Example 1 with two new scenarios (worked on the [[exams/quiz-3|Quiz 3 review]]). No past midterm on this site covers filter specifications; it is post-Midterm 2 material (final exam).
 
 **Where it appears:** [[6-filter-design/27-practical-filter-design|Lecture 27]] §2 (Figure 2, slides 6–8, Example 1) · [[homework/hw11|HW11]] #1.
 
@@ -96,4 +96,4 @@ The filter in the figure above is the simplest practical design, the ideal sinc 
 [[concepts/ideal-filters|ideal filters]] · [[concepts/magnitude-and-phase-response|magnitude and phase response]] · [[concepts/window-functions|window functions]] · [[concepts/sampling|sampling]] ($\omega=\Omega T$) · [[concepts/direct-form-structures|direct form I and II]] · [[concepts/linear-phase-fir-filters|linear-phase FIR filters]] · [[concepts/window-method|window method]] · [[6-filter-design/index|Unit 6]]
 
 ### Sources for this page
-Snyder, Lecture 27 notes (§2, Figure 2) and annotated slides 6–8 (Example 1(a)), Nov 9, 2026; lecture recording Nov 9 (condensed). The figure and its measured values are computed here, and Example 1(b) is worked here (`tools/figs_l24_27.py`, `tools/verify_l24_27.py`). Compared on Nov 22 with the completed slides: Example 1(a) as on this page, Example 1(b) blank.
+Snyder, Lecture 27 notes (§2, Figure 2) and annotated slides 6–8 (Example 1(a)), Nov 9, 2026; lecture recording Nov 9 (condensed). The figure and its measured values are computed here, and Example 1(b) is worked here. Compared on Nov 22 with the completed slides: Example 1(a) as on this page, Example 1(b) blank.

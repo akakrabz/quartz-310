@@ -1,10 +1,10 @@
 ---
 title: "HW2 · System properties, convolution, and the impulse response"
-description: "ECE 310 Homework 2 (due Sep 11) with folded solutions: properties of two recursions and a time-varying gain, convolution ⇒ LSI, output from the step response, h[n] from one input–output pair, five convolutions."
-tags: [homework, midterm-1, systems, convolution, lccde]
+description: "ECE 310 Homework 2 with folded solutions: properties of two recursions and a time-varying gain, convolution ⇒ LSI, output from the step response, h[n] from one input–output pair, five convolutions."
+tags: [homework, systems, convolution, lccde]
 ---
 
-*Homework 2 · due Fri Sep 11, 2026 · covers [[1-signals-and-systems/03-system-properties|Lecture 3]] (system properties), [[1-signals-and-systems/04-impulse-response-and-convolution|Lecture 4]] (impulse response and convolution), [[1-signals-and-systems/05-difference-equations-and-block-diagrams|Lecture 5]] (difference equations, "at rest") · 100 pts · official solutions v1.0 · prev: [[homework/hw1|HW1]] · next: [[homework/hw3|HW3]] · all sets: [[homework/index|Homework]]*
+*Homework 2 · covers [[1-signals-and-systems/03-system-properties|Lecture 3]] (system properties), [[1-signals-and-systems/04-impulse-response-and-convolution|Lecture 4]] (impulse response and convolution), [[1-signals-and-systems/05-difference-equations-and-block-diagrams|Lecture 5]] (difference equations, "at rest") · 100 pts · official solutions v1.0 · prev: [[homework/hw1|HW1]] · next: [[homework/hw3|HW3]] · all sets: [[homework/index|Homework]]*
 
 > [!abstract] In one breath
 > - A recursion is LTI only at initial rest; an $n$-dependent coefficient makes a system time-varying.

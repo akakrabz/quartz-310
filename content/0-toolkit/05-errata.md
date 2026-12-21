@@ -1,7 +1,7 @@
 ---
 title: "Errata in the course materials"
 description: "Slips in the past Midterm 1 and 2 keys, lecture notes and slides, homework solutions and the transform table: what each says, the correction, and why. None is propagated into this site."
-tags: [toolkit, exam, midterm-1, midterm-2]
+tags: [toolkit, exam]
 aliases: ["errata", "known errors in the exam keys", "answer key mistakes"]
 ---
 

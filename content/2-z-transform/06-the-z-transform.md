@@ -1,7 +1,7 @@
 ---
 title: "Lecture 6 — The z-transform and the region of convergence"
 description: "zⁿ as eigenfunction of LTI systems with eigenvalue H(z); the z-transform sum and its ROC; u[n] vs −u[−n−1]; aⁿu[n]; pole-zero plots; the table of pairs."
-tags: [lecture, midterm-1, z-transform, roc]
+tags: [lecture, z-transform, roc]
 lecture: 6
 ---
 

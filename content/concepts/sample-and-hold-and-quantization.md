@@ -62,7 +62,7 @@ Each extra bit halves $\Delta$, which is $20\log_{10}2\approx6$ dB less error. A
 > - In this course stored values are treated as exact: no exam question on Lecture 32 depends on the number of bits unless it says so.
 
 > [!exam] After Midterm 2
-> Post-Midterm 2 material. Lecture 32 itself only names these ideas; no homework on them was among the course files on Dec 5. The ideal A/D model they implement was Midterm 2 material: [[concepts/sampling|sampling]], [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]].
+> Post-Midterm 2 material (final exam). Lecture 32 itself only names these ideas. The ideal A/D model they implement was Midterm 2 material: [[concepts/sampling|sampling]], [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]].
 
 **Where it appears:** [[7-multirate/32-practical-sampling-and-reconstruction|Lecture 32]] §1 (Figure 1, slides 3–5).
 
@@ -70,4 +70,4 @@ Each extra bit halves $\Delta$, which is $20\log_{10}2\approx6$ dB less error. A
 [[concepts/sampling|sampling]] · [[concepts/zero-order-hold|zero-order hold D/A]] · [[concepts/aliasing|aliasing]] · [[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[7-multirate/index|Unit 7]]
 
 ### Sources for this page
-Snyder, Lecture 32 notes (§1, Figure 1) and blank slides 3–5 (Dec 2 and 4, 2026; no completed slides and no recording were available on Dec 5). The error bound, the 6 dB per bit, the 16-bit figure, the quick check and the quantizer figure are added here. Numbers recomputed in `tools/verify_l31_32.py`; figures from `tools/figs_l31_32.py`.
+Snyder, Lecture 32 notes (§1, Figure 1) and blank slides 3–5 (Dec 2 and 4, 2026; no completed slides or recording). The error bound, the 6 dB per bit, the 16-bit figure, the quick check and the quantizer figure are added here. Numbers recomputed.

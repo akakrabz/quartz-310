@@ -1,7 +1,7 @@
 ---
 title: "Periodic sinc (Dirichlet) function"
 description: "C(ω) = e^{−jω(N−1)/2} sin(Nω/2)/sin(ω/2), the DTFT of a length-N rectangle: main lobe of height N and width 4π/N, nulls at 2πk/N, side lobes. A finite cosine's spectrum is two scaled copies."
-tags: [concept, dft, spectral-analysis, midterm-2]
+tags: [concept, dft, spectral-analysis]
 aliases: ["periodic sinc", "Dirichlet function", "Dirichlet kernel", "C(ω)", "digital sinc", "DTFT of a finite cosine"]
 ---
 
@@ -69,7 +69,7 @@ $x[n]=A\cos(\omega_0n)$, $0\le n\le N-1$ (notes eq. 1; cosine rather than sine a
 >
 > The exact $\lvert X_d(\frac\pi3)\rvert$ is $68$: the mirror term adds $\frac A2\lvert C(\frac{2\pi}{3})\rvert=4$ for $N=16$. Plots and keys read the lobe alone.
 
-## 3. Midterm 2 quick check
+## 3. Quick check
 
 > [!question] Q1 · predict the lobe
 > $x[n]=6\cos(0.4\pi n)$, $0\le n\le19$. (a) Height, centre and nulls of the main lobe of $\lvert X_d(\omega)\rvert$ on $0\le\omega\le\pi$. (b) The same for $6e^{j0.4\pi n}$, $0\le n\le19$.
@@ -93,7 +93,7 @@ $x[n]=A\cos(\omega_0n)$, $0\le n\le N-1$ (notes eq. 1; cosine rather than sine a
 > - The course sinc is $\frac{\sin t}{t}$; $C(\omega)$ is a ratio of sines and $2\pi$-periodic.
 
 > [!exam] Midterm 2
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Read $\omega_0$, $N$, $A$ from a lobe; the finite cosine's spectrum is lobes, not impulses. [[exams/midterm-2/past-exams/fall-2024|FA2024 #9]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #10]] · [[exams/midterm-2/past-exams/fall-2023|FA2023 #6]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #1(c)]] · [[exams/midterm-2/true-false-bank|T/F bank]] §7.
+> Read $\omega_0$, $N$, $A$ from a lobe; the finite cosine's spectrum is lobes, not impulses. [[exams/midterm-2/past-exams/fall-2024|FA2024 #9]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #10]] · [[exams/midterm-2/past-exams/fall-2023|FA2023 #6]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #1(c)]] · [[exams/midterm-2/true-false-bank|T/F bank]] §7.
 
 **Where it appears:** [[5-dft-and-fft/22-spectral-analysis|L22]] §1.1 (eqs. 1–10, Figure 1, slides 4–6) · [[5-dft-and-fft/23-spectral-analysis-and-window-functions|L23]] §1 (eqs. 3–4) · [[problems/dft-spectral-analysis|DFT spectral analysis]].
 

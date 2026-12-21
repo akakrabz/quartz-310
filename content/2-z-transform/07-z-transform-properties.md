@@ -1,7 +1,7 @@
 ---
 title: "Lecture 7 — Properties of the z-transform"
 description: "X(z) is undefined outside its ROC; the ROC rules (no poles, connected, sided shapes); the properties table with ROCs: shift, convolution, differentiation, scaling, reversal, conjugation."
-tags: [lecture, midterm-1, z-transform, roc]
+tags: [lecture, z-transform, roc]
 lecture: 7
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Lecture 18 — Ideal digital-to-analog conversion"
 description: "Reconstruction formula as a convolution, ideal low-pass G_a, sinc interpolation, the slide-9 sketch, the A/D → H_d → D/A semicircle example; pointers to concept pages."
-tags: [lecture, midterm-2, sampling, reconstruction, sinc, ctft, dtft]
+tags: [lecture, sampling, reconstruction, sinc, ctft, dtft]
 lecture: 18
 ---
 

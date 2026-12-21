@@ -1,7 +1,7 @@
 ---
 title: "Window functions"
 description: "A finite-length signal is x[n]w[n], so its spectrum is X_d convolved with W_d: every component becomes a copy of the window's spectrum. Rectangular: half-width 2π/N, side lobes −13 dB; Hamming: 4π/N, −42 dB."
-tags: [concept, dft, spectral-analysis, midterm-2]
+tags: [concept, dft, spectral-analysis]
 aliases: ["window function", "rectangular window", "Hamming window", "Hann window", "Bartlett window", "triangular window", "Blackman window", "side lobe attenuation", "main lobe width", "windowing", "side lobes"]
 ---
 
@@ -85,7 +85,7 @@ Multiply sample by sample, $s[n]h[n]$, then take the DTFT or DFT (figure in §1,
 > [!lecture] In lecture — L23, Oct 26
 > He pulled up L22's $N=24$ vs $22$ cosines: their DFTs differ because periodic extension creates periodic discontinuities — "a whole mess of new frequencies," leakage. So "if values on the edge of my window are subject to that periodic discontinuity, I'm going to taper down … the weight of those samples" — "that's exactly what the Hamming window does": it "very aggressively diminishes" the edge samples and emphasises the centre, which is less distorted. "That's the time domain interpretation. In the frequency domain, we are trying to reduce the height of the tallest side lobe." Is a window a filter? Filters are convolutions; windowing is multiplication in time, "a linear but time-varying operation" (HW1; [[concepts/time-invariance|time invariance]]), not convolution.
 
-## 6. Midterm 2 quick check
+## 6. Quick check
 
 > [!question] Q1 · rectangular or Hamming, $N=50$
 > (a) Main-lobe width of each window. (b) Two equal tones $0.1\pi$ apart: which window gives full-lobe separation? (c) Peak height for $2\cos(0.4\pi n)$ with each window.
@@ -112,7 +112,7 @@ Multiply sample by sample, $s[n]h[n]$, then take the DTFT or DFT (figure in §1,
 > - $h[n]$ resembles a low-pass impulse response (Lab 4 averaging): a misleading resemblance — it lives in the time domain and multiplies, nothing is convolved with it.
 
 > [!exam] Midterm 2
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Window tradeoff as True/False; weak-tone masking inside spectral-analysis problems. Said Oct 30: windows are tested "to the extent they're used on homework." [[exams/midterm-2/past-exams/spring-2025|SP2025 #1(f)]] · [[exams/midterm-2/true-false-bank|T/F bank]] Q40 · [[exams/midterm-2/past-exams/fall-2024|FA2024 #9]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #10]].
+> Window tradeoff as True/False; weak-tone masking inside spectral-analysis problems. [[exams/midterm-2/past-exams/spring-2025|SP2025 #1(f)]] · [[exams/midterm-2/true-false-bank|T/F bank]] Q40 · [[exams/midterm-2/past-exams/fall-2024|FA2024 #9]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #10]].
 
 ## 7. More windows, and a second use for them (Lecture 29)
 
@@ -149,4 +149,4 @@ It is the tradeoff of §5 again: each step down in side-lobe height is paid for 
 [[concepts/spectral-analysis|spectral analysis]] · [[concepts/periodic-sinc|periodic sinc]] · [[concepts/spectral-leakage|spectral leakage]] · [[concepts/frequency-resolution|frequency resolution]] · [[concepts/dtft-properties|DTFT properties]] · [[concepts/dtft-pairs|DTFT pairs]] · [[concepts/lti-system|LTI system]] · [[concepts/window-method|window method]] (Lecture 29)
 
 ### Sources for this page
-Snyder, Lecture 23 notes §3–3.1 (eqs. 16–21, Figures 2–4) and slides 9–13, Oct 26, 2026; SP2025 Midterm 2 #1(f); lecture recording Oct 26 (condensed); lecture recording Oct 28 (condensed); lecture recording Oct 30 (condensed). §7: Lecture 29 notes (eqs. 4–6) and slide 5, Nov 16, 2026 (no recording); its figure and table are computed (`tools/figs_l28_30.py`, `tools/verify_l28_30.py`).
+Snyder, Lecture 23 notes §3–3.1 (eqs. 16–21, Figures 2–4) and slides 9–13, Oct 26, 2026; SP2025 Midterm 2 #1(f); lecture recording Oct 26 (condensed); lecture recording Oct 28 (condensed); lecture recording Oct 30 (condensed). §7: Lecture 29 notes (eqs. 4–6) and slide 5, Nov 16, 2026 (no recording); its figure and table are computed.

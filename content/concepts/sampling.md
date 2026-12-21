@@ -1,7 +1,7 @@
 ---
 title: "Sampling (ideal A/D conversion)"
 description: "Ideal sampling x[n] = x_a(nT) as an impulse train; sampled spectrum X_s(Ω), copies every 2π/T scaled by 1/T; ω = ΩT and the DTFT X_d(ω); Lecture 17's box example, sketching recipe, traps."
-tags: [concept, sampling, ctft, dtft, midterm-2]
+tags: [concept, sampling, ctft, dtft]
 aliases: ["sampling", "ideal sampling", "impulse train", "impulse-train model", "spectral copies", "sampled spectrum", "A/D conversion", "ideal A/D conversion", "analog-to-digital conversion", "sampling period", "sampling frequency", "analog and digital frequency", "sifting property", "sampling property"]
 ---
 
@@ -99,7 +99,7 @@ Lecture 17's triangle at $150/100/75$ Hz is worked on [[concepts/nyquist-criteri
 
 - A sampled cosine keeps impulse area $\pi$: $\cos(\Omega_0t)\to\cos(\omega_0n)\leftrightarrow\pi\delta(\omega\mp\omega_0)$, repeated every $2\pi$; the $\frac1T$ cancels against $\delta\!\left(\frac{\omega}{T}\right)=T\delta(\omega)$ ([[homework/hw8|HW8]] #3: $\cos(400\pi t)$ at $T=1$, $2$ ms lands at $\pm0.4\pi$, $\pm0.8\pi$).
 
-## 4. Midterm 2 quick check
+## 4. Quick check
 
 > [!question] Q1 · overlap and heights
 > $X_a(\Omega)=2$ for $\lvert\Omega\rvert\le600\pi$ rad/s, $0$ otherwise; $f_s=500$ Hz. (a) Nyquist rate? (b) $X_d(\omega)$ on $[-\pi,\pi]$. (c) $Y_a(\Omega)$ from an ideal D/A with the same $T$.
@@ -126,7 +126,7 @@ Lecture 17's triangle at $150/100/75$ Hz is worked on [[concepts/nyquist-criteri
 > - **Copies touching at a jump:** each contributes half its height there, so the sum is flat — Example 1(b) reads $10$ at $\Omega=10\pi$, no spike to $20$.
 
 > [!exam] On past exams
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Sketch $X_d(\omega)$ at a given $T$, heights $\frac1T$, overlaps added: the first half of every A/D → $H_d$ → D/A problem. Practice: [[problems/sampling-and-the-nyquist-rate|Sampling and the Nyquist rate]].
+> Sketch $X_d(\omega)$ at a given $T$, heights $\frac1T$, overlaps added: the first half of every A/D → $H_d$ → D/A problem. Practice: [[problems/sampling-and-the-nyquist-rate|Sampling and the Nyquist rate]].
 > - [[exams/midterm-2/past-exams/fall-2019|FA2019]] #9(a) · [[exams/midterm-2/past-exams/spring-2021|SP2021]] #1(b), #8(a)–(c) · [[exams/midterm-2/past-exams/fall-2021|FA2021]] #1(e), #4, #5(a) · [[exams/midterm-2/past-exams/spring-2023|SP2023]] #1(b), (e), #7 · [[exams/midterm-2/past-exams/fall-2023|FA2023]] #1(d) · [[exams/midterm-2/past-exams/fall-2024|FA2024]] #5(a)–(b) · [[exams/midterm-2/past-exams/spring-2025|SP2025]] #5(a) · [[exams/midterm-2/true-false-bank|T/F bank]] §4
 
 **Where it appears:** [[4-sampling-and-reconstruction/17-ideal-analog-to-digital-conversion|L17]] §1–1.1, then [[4-sampling-and-reconstruction/18-ideal-digital-to-analog-conversion|L18]], [[4-sampling-and-reconstruction/19-aliasing|L19]]; HW7 #3–4 ([[exams/quiz-2|Quiz 2 page]]); [[homework/hw8|HW8]] #3; [[problems/sampling-and-the-nyquist-rate|sampling family]], [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]]; [[demos/sampling-explorer|sampling explorer]].

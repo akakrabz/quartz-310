@@ -74,7 +74,7 @@ A cosine shows the gain at work. Upsampling $\cos(\omega_0n)$ by $U$ spreads its
 > - An interpolator cannot create frequencies the original samples did not have: the output's spectrum ends at $\frac{\pi}{U}$, the old Nyquist frequency.
 
 > [!exam] After Midterm 2
-> Post-Midterm 2 material for the final (its last third: HW10–HW13). No homework on interpolation was among the course files on Dec 5. The sinc interpolation it imitates was Midterm 2 material: [[concepts/ideal-reconstruction|ideal reconstruction]], [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]].
+> Post-Midterm 2 material (final exam). The sinc interpolation it imitates was Midterm 2 material: [[concepts/ideal-reconstruction|ideal reconstruction]], [[problems/digital-filtering-of-analog-signals|digital filtering of analog signals]].
 
 **Where it appears:** [[7-multirate/31-upsampling-and-interpolation|Lecture 31]] §1.3 (eq. 13, Figures 2–4, slides 8–11) · inside every rate converter ([[concepts/rate-conversion|rate conversion by U/D]]) · before the zero-order hold in [[7-multirate/32-practical-sampling-and-reconstruction|Lecture 32]] ([[concepts/zero-order-hold|zero-order hold]] §4).
 
@@ -82,4 +82,4 @@ A cosine shows the gain at work. Upsampling $\cos(\omega_0n)$ by $U$ spreads its
 [[concepts/upsampling|upsampling]] · [[concepts/decimation|decimation]] · [[concepts/rate-conversion|rate conversion by U/D]] · [[concepts/ideal-reconstruction|ideal reconstruction]] · [[concepts/ideal-filters|ideal filters]] · [[concepts/window-method|window method]] · [[7-multirate/index|Unit 7]]
 
 ### Sources for this page
-Snyder, Lecture 31 notes (§1.3, eq. 13, Figures 2–4) and completed slides 8–11 (Nov 30, 2026; the ink on slide 9 writes the cutoff $\frac\pi U$ into the block diagram). No recording was available. The explanation of the gain, the impulse response and the link to sinc interpolation, the cosine argument, the remark on practical filters and the practice problem are added here. Every number is recomputed in `tools/verify_l31_32.py`, including a time-domain interpolator built from a long windowed sinc; figures from `tools/figs_l31_32.py`.
+Snyder, Lecture 31 notes (§1.3, eq. 13, Figures 2–4) and completed slides 8–11 (Nov 30, 2026; the ink on slide 9 writes the cutoff $\frac\pi U$ into the block diagram). No recording was available. The explanation of the gain, the impulse response and the link to sinc interpolation, the cosine argument, the remark on practical filters and the practice problem are added here. Every number is recomputed, including a time-domain interpolator built from a long windowed sinc.

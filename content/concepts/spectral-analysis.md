@@ -1,7 +1,7 @@
 ---
 title: "Spectral analysis with the DFT"
 description: "Finding the number, frequencies and amplitudes of the sinusoids in a finite-length signal from its DFT: the 0.55π/0.65π example with and without zero padding, the two challenges (close frequencies, unequal amplitudes), the tools."
-tags: [concept, dft, spectral-analysis, midterm-2]
+tags: [concept, dft, spectral-analysis]
 aliases: ["spectral analysis", "sinusoids in noise", "frequency estimation", "spectral components", "spectral analysis problem"]
 ---
 
@@ -59,7 +59,7 @@ $A_1=1$, $A_2=\frac12$, $\omega_1=0.55\pi$, $\omega_2=0.65\pi$, $N=32$.
 > [!lecture] In lecture — L23, Oct 28
 > Python demo, $A_1=1$, $A_2=\frac1{50}$, rectangular window: on a linear plot the weak component is a bump that, "unless you have really sharp eyes, you're not gonna catch" — "a really, really modest effect," and the strong lobe's side lobes have displaced it. On a log scale "you can see it a little bit better, but it still is really, really hard to capture." With a Hamming window it becomes "an actual pretty distinct bump" even on a linear scale, and obvious on a log scale: "often we will do spectral analysis on a log scale" (hence the dB window figures).
 
-## 5. Midterm 2 quick check
+## 5. Quick check
 
 > [!question] Q1 · bins → hertz → amplitudes
 > $x[n]=x_a(nT)$, $f_s=1$ kHz, $N=200$. On $0\le k\le100$, $\lvert X[k]\rvert$ is zero except $\lvert X[20]\rvert=300$ and $\lvert X[45]\rvert=50$. (a) Frequencies (rad/sample, Hz) and amplitudes. (b) Which other bins are nonzero? (c) Could $x_a(t)$ have held a $900$ Hz tone instead of $100$ Hz?
@@ -86,7 +86,7 @@ $A_1=1$, $A_2=\frac12$, $\omega_1=0.55\pi$, $\omega_2=0.65\pi$, $N=32$.
 > - Small bins can be ignored only when there is one component; with several, a "small" bump may be a weak tone, its peak displaced by the strong tone's side lobes.
 
 > [!exam] Midterm 2 (6 of 7 past exams)
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Components from a DFT plot, bins in hertz, padded vs longer DFTs. Said Oct 30: spectral analysis parts 1 and 2 are tested "to the extent they're used on homework," which is "mostly identifying frequencies." [[exams/midterm-2/past-exams/spring-2025|SP2025 #9]] · [[exams/midterm-2/past-exams/fall-2024|FA2024 #6, #9]] · [[exams/midterm-2/past-exams/fall-2023|FA2023 #6]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #7]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #10]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #2]] · T/F: [[exams/midterm-2/true-false-bank|bank]] §3, §7.
+> Components from a DFT plot, bins in hertz, padded vs longer DFTs. The emphasis is on identifying frequencies. [[exams/midterm-2/past-exams/spring-2025|SP2025 #9]] · [[exams/midterm-2/past-exams/fall-2024|FA2024 #6, #9]] · [[exams/midterm-2/past-exams/fall-2023|FA2023 #6]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #7]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #10]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #2]] · T/F: [[exams/midterm-2/true-false-bank|bank]] §3, §7.
 
 **Where it appears:** [[5-dft-and-fft/22-spectral-analysis|L22]] §2–2.2 (eqs. 15–17, Figure 3, slides 3, 11–13) · [[5-dft-and-fft/23-spectral-analysis-and-window-functions|L23]] §1 (eqs. 1–4) · [[problems/dft-spectral-analysis|DFT spectral analysis]] · [[exams/midterm-2/index|Midterm 2]].
 

@@ -1,7 +1,7 @@
 ---
 title: "DTFT properties"
 description: "Shift, modulation, reversal, conjugation, differentiation, convolution, windowing; 2π-periodicity, Hermitian symmetry, Parseval; four free numbers; the sign erratum in Lecture 14's differentiation row."
-tags: [concept, dtft, midterm-2]
+tags: [concept, dtft]
 aliases: ["DTFT properties", "properties of the DTFT", "DTFT property table", "Hermitian symmetry", "conjugate symmetry", "modulation property", "Parseval's relation", "windowing"]
 ---
 
@@ -130,7 +130,7 @@ $$
 
 - Continuous (periodic) convolution in frequency. Proof: substitute the inverse DTFT of $X_d$ and swap sum and integral. Multiplying by a fixed $w[n]$ is **not** LTI. Returns as [[concepts/spectral-leakage|spectral leakage]] (Unit 5).
 
-## 5. Midterm 2 quick check
+## 5. Quick check
 
 > [!question] Q1 · Parseval without squares
 > $x[n]=\{\underset{\uparrow}{1},2,-1\}$, $y[n]=\{2,\underset{\uparrow}{1},3\}$. Find (a) $\frac{1}{2\pi}\int_{-\pi}^{\pi}X_d(\omega)Y_d^*(\omega)\,d\omega$, (b) $\frac{1}{2\pi}\int_{-\pi}^{\pi}X_d(\omega)Y_d(\omega)\,d\omega$.
@@ -155,7 +155,7 @@ $$
 > - Substitute $z=e^{j\omega}$ only if the ROC contains $|z|=1$ ([[concepts/dtft|DTFT]]).
 
 > [!exam] Exam
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Symmetry and periodicity true/false, values without $X_d$, modulation sketches, property chains. Family: [[problems/dtft-and-inverse-dtft|DTFT and inverse DTFT]].
+> Symmetry and periodicity true/false, values without $X_d$, modulation sketches, property chains. Family: [[problems/dtft-and-inverse-dtft|DTFT and inverse DTFT]].
 > - MT2: [[exams/midterm-2/past-exams/fall-2024|FA2024]] #1(a), (b), #2, #4(a) · [[exams/midterm-2/past-exams/fall-2023|FA2023]] #1(a)–(c), #2 · [[exams/midterm-2/past-exams/spring-2023|SP2023]] #2–#4 · [[exams/midterm-2/past-exams/spring-2025|SP2025]] #2 · [[exams/midterm-2/past-exams/spring-2021|SP2021]] #6, #7 · [[exams/midterm-2/past-exams/fall-2021|FA2021]] #2(c) · [[exams/midterm-2/past-exams/fall-2019|FA2019]] #1(b), (e), #3, #5, #6
 > - MT1: [[exams/midterm-1/past-exams/spring-2023|SP2023]] #1(d), (e), #9 · homework: [[homework/hw5|HW5]] #1(d), #2, [[homework/hw6|HW6]] #2–#4, #6(a), #7
 

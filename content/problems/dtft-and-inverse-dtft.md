@@ -1,7 +1,7 @@
 ---
 title: "Computing DTFTs and inverse DTFTs"
 description: "Midterm 2 DTFT problems: a DTFT from the definition, values without the transform, inverse DTFTs of trigonometric polynomials, impulses and rectangles, symmetry versus periodicity, modulation that wraps around ±π, and when X_d(ω) = X(e^{jω})."
-tags: [problem-family, problem, dtft, inverse-dtft, midterm-2]
+tags: [problem-family, problem, dtft, inverse-dtft]
 family_frequency: "8 of 8 Midterm 2 exams"
 typical_points: "6–23"
 lectures: [13, 14]

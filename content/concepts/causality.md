@@ -1,7 +1,7 @@
 ---
 title: "Causality"
 description: "A causal system never uses a future input: y[n0] depends only on x[n], n ≤ n0. LTI: h[n] = 0 for n < 0; H(z): ROC outside the largest pole, reaching infinity. Tests, T/F traps."
-tags: [concept, systems, roc, midterm-1]
+tags: [concept, systems, roc]
 aliases: ["causal", "causal system", "non-causal", "noncausal", "anti-causal", "causal signal", "right-sided system", "left-sided system"]
 ---
 

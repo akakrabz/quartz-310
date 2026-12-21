@@ -1,7 +1,7 @@
 ---
 title: "Lecture 22 — Spectral analysis with the DFT"
 description: "DTFT and DFT of a finite-length cosine (periodic sinc); spectral leakage; the spectral analysis problem; zero padding for a denser view; the two challenges."
-tags: [lecture, midterm-2, dft, spectral-analysis]
+tags: [lecture, dft, spectral-analysis]
 lecture: 22
 ---
 
@@ -13,7 +13,7 @@ lecture: 22
 > - Spectral analysis: find the sinusoids; padding refines the view; two challenges.
 
 > [!lecture] In lecture — L22, Oct 21
-> The first application: with the DFT and spectral analysis "we really start to take this theory" somewhere "with a very clear, practical implementation in mind." Part 1 defines the problem and the key challenge; part 2 (Oct 23–26) gives solutions and criteria; part 3 (optional) is not testable. Say the DFT *evaluates* the DTFT, not samples. On MT2: parts 1 and 2; "circular convolution will not be on midterm two."
+> The first application: with the DFT and spectral analysis "we really start to take this theory" somewhere "with a very clear, practical implementation in mind." Part 1 defines the problem and the key challenge; part 2 (Oct 23–26) gives solutions and criteria; part 3 (optional) is not testable. Say the DFT *evaluates* the DTFT, not samples.
 
 ## What was covered
 

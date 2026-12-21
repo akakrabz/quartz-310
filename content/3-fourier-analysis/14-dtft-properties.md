@@ -1,7 +1,7 @@
 ---
 title: "Lecture 14 — DTFT properties"
 description: "The DTFT as the z-transform on the unit circle; impulse DTFTs of periodic signals and Table 1 of pairs; Hermitian symmetry, modulation, Parseval, convolution, windowing."
-tags: [lecture, midterm-2, dtft]
+tags: [lecture, dtft]
 lecture: 14
 ---
 

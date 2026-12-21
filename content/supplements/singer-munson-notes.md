@@ -1,7 +1,7 @@
 ---
 title: "Singer & Munson course notes — reading guide"
 description: "Section-by-section guide to the 321-page Singer–Munson ECE 310 notes (ECE310_notes_2019.pdf): sections for Lectures 1–16 with PDF pages, notation differences, what to skip."
-tags: [supplement, midterm-1, dtft]
+tags: [supplement, dtft]
 ---
 
 *Supplement · `suppliment/ECE310_notes_2019.pdf` · "Signal Processing of Discrete-time Signals", A. C. Singer and D. C. Munson Jr., 321 PDF pages*
@@ -47,9 +47,9 @@ Worth the detour: $a^n u[n] * b^n u[n] = \dfrac{b^{n+1}-a^{n+1}}{b-a}u[n]$ (p. 1
 
 More: [[supplements/notation-translation|notation translation]].
 
-## Skip for now
+## What to skip
 
-- Not mapped yet (Lectures 17–21): sampling (§3.2), DT processing of CT signals (§5.3), DFT (§2.5–2.6).
+- Not mapped (Lectures 17–21): sampling (§3.2), DT processing of CT signals (§5.3), DFT (§2.5–2.6).
 - Chapter 6 except §6.4; the scanned ECE 410 chapters (pp. 189–303).
 - Unilateral initial-condition material (p. 109, §4.5); §4.4's PFE is still useful.
 

@@ -1,7 +1,7 @@
 ---
 title: "Lecture 19 — The aliasing effect"
 description: "Nyquist criterion from ω = ΩT, aliasing defined, sampling exactly at the Nyquist rate, sin(100πt) at four rates, the folding recipe; pointers to concept pages."
-tags: [lecture, midterm-2, sampling, aliasing, nyquist, dtft]
+tags: [lecture, sampling, aliasing, nyquist, dtft]
 lecture: 19
 ---
 

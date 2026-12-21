@@ -22,7 +22,7 @@ lecture: 32
 
 ## Exercises from this lecture
 
-None had the instructor's ink on Dec 5; both are worked on the site and marked as such.
+Neither has the instructor's ink (no completed slides); both are worked on the site and marked as such.
 - Slide 16, the compensation filter's maximum transition bandwidth at the Nyquist rate, at twice it, at $k$ times it → [[concepts/zero-order-hold|zero-order hold]] §4
 - Slide 18, the same after upsampling by 2, by 3, by $U$ before ZOH D/A → [[concepts/zero-order-hold|zero-order hold]] §4
 
@@ -32,4 +32,4 @@ None had the instructor's ink on Dec 5; both are worked on the site and marked a
 [[7-multirate/index|Unit 7]] · [[concepts/ideal-reconstruction|ideal reconstruction]] · [[concepts/sampling|sampling]] · [[concepts/upsampling|upsampling]] · [[concepts/interpolator|interpolator]] · [[concepts/index|Concepts]]
 
 ### Sources for this page
-Snyder, Lecture 32 notes (§1–3, eqs. 1–7, Figures 1–4) and blank slides 1–18 (24 pages), Dec 2 and 4, 2026. No completed slides and no lecture recording were available on Dec 5.
+Snyder, Lecture 32 notes (§1–3, eqs. 1–7, Figures 1–4) and blank slides 1–18 (24 pages), Dec 2 and 4, 2026. No completed slides or lecture recording.

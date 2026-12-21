@@ -1,7 +1,7 @@
 ---
 title: "Lecture 11 — BIBO stability and causality in the z-domain"
 description: "Third BIBO test (ROC contains the unit circle); ROC shape ⇔ causal, anti-causal, two-sided; stability from the poles; FIR always stable; marginal stability, pole matching."
-tags: [lecture, midterm-1, stability, roc, z-transform]
+tags: [lecture, stability, roc, z-transform]
 lecture: 11
 ---
 

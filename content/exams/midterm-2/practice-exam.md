@@ -1,16 +1,16 @@
 ---
-title: "Practice Midterm 2 (Fall 2026 scope)"
-description: "A new full-length practice Midterm 2 in the style of the seven past exams, matched to Fall 2026 scope (Lectures 13–23, HW5–HW9): 9 problems, 100 points, 2 hours, folded solutions."
-tags: [exam, midterm-2, practice]
+title: "Practice Midterm 2"
+description: "A new full-length practice Midterm 2 in the style of the seven past exams, covering Lectures 13–23 (HW5–HW9): 9 problems, 100 points, 2 hours, folded solutions."
+tags: [exam, practice]
 ---
 
-*Practice exam, new problems (not a past exam) · 9 problems, 100 points · 2 hours · one handwritten two-sided 8.5×11 in sheet, no calculator · scope Lectures 13–23, HW5–HW9 · the real exam: Wed Nov 4, 7–9 pm · [[exams/midterm-2/index|Midterm 2]] · [[exams/midterm-2/past-exams/index|past exams]]*
+*Practice exam, new problems (not a past exam) · 9 problems, 100 points · 2 hours · one handwritten two-sided 8.5×11 in sheet, no calculator · scope Lectures 13–23, HW5–HW9 · [[exams/midterm-2/index|Midterm 2]] · [[exams/midterm-2/past-exams/index|past exams]]*
 
 > [!abstract] How to use it
 > - Sit it in one go: 2 hours, closed book except your sheet, no calculator. Answers in closed form; every number works by hand. Pace: about one minute per point, 20 minutes left to check.
 > - Grade with the folded solutions: a True/False item earns its 2 points only with a correct reason; elsewhere give partial credit per step. Add up in the grading table at the end.
 > - Repair each miss: the line under each solution links the topic page and the problem family; rework that family's practice, then its past-exam problems.
-> - Scope as announced (course website, Oct 30; instructor announcement): no circular-convolution computation and no FFT; DFT properties (#1(e), #1(h), #8) and Lectures 22–23, the last two lectures covered (#1(f)–(g), #9), are in.
+> - Scope: Lectures 13–23 without circular-convolution computation and the FFT; DFT properties (#1(e), #1(h), #8) and Lectures 22–23 (#1(f)–(g), #9) are in.
 
 ## Map of the exam
 
@@ -378,4 +378,4 @@ By unit: Unit 3 (#1(a)–(b), #2–#4) 34 points · Unit 4 (#1(c)–(d), #5–#7
 [[exams/midterm-2/index|Midterm 2]] · [[exams/midterm-2/past-exams/index|past exams]] · [[exams/midterm-2/true-false-bank|T/F bank]] · [[problems/index|problem families]] · [[concepts/index|topic pages]] · [[demos/practice-drills|drills]] · [[exams/index|all exams]]
 
 ### Sources for this page
-New problems in the format and point weights of the seven past Midterm 2 exams (FA2019–SP2025); scope from the course website (Oct 30) and the instructor's announcement; numbers checked in `verify/MT2_PRACTICE_numbers.py`, figures from `verify/MT2_PRACTICE_figs.py`.
+New problems in the format and point weights of the seven past Midterm 2 exams (FA2019–SP2025); scope Lectures 13–23; every number checked.

@@ -1,7 +1,7 @@
 ---
 title: "Spring 2025 · Midterm 2"
 description: "Spring 2025 ECE 310 Midterm 2 (Liang, Snyder) with folded solutions: T/F (+2/−1/0), wrapping modulation sketches, FIR linear phase, a sinusoid response with an ω = π ambiguity, A/D–filter–D/A design, sampling puzzles, DFT problems."
-tags: [exam, midterm-2]
+tags: [exam]
 ---
 
 *Wed Apr 9, 2025 · 7:00–9:00 pm · Profs. Liang and Snyder · 9 problems, 100 points · T/F graded +2 / −1 / 0 blank · two handwritten two-sided sheets, no calculator · "calculate / determine / find" means closed form.*

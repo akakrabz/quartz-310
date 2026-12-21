@@ -25,7 +25,7 @@ Each page: **what it looks like on the exam** (every past instance, folded answe
 | [[problems/parameters-for-stability\|Parameters for stability]] | parameter values for stability | 3/7 | 6–10 | 9, 11 |
 | [[problems/two-sided-systems-as-recursions\|Two-sided systems as recursions]] | run a non-causal part backwards | 2/7 | 5–8 | 5, 9, 10, 11 |
 
-Per exam: [[exams/midterm-1/index|review guide]] · [[exams/midterm-1/past-exams/index|past-exams map]].
+Per exam: [[exams/midterm-1/index|Midterm 1 overview]] · [[exams/midterm-1/past-exams/index|past-exams map]].
 
 ## Unit 3: DTFT and frequency response
 

@@ -1,7 +1,7 @@
 ---
 title: "Parameters for stability"
 description: "\"For what α is the system BIBO stable?\": find the bad poles for the stated causality, then cancel them with an α-dependent zero or put the α-dependent pole on the right side of the unit circle."
-tags: [problem-family, problem, midterm-1, stability, lccde, roc, z-transform]
+tags: [problem-family, problem, stability, lccde, roc, z-transform]
 family_frequency: "3 of 7 exams"
 typical_points: "6–10"
 lectures: [9, 11]

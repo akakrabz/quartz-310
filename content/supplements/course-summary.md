@@ -1,7 +1,7 @@
 ---
 title: "Course summary sheet"
 description: "The course's ECE 310 summary (review.pdf) transcribed: notation, system properties, LSI systems, LCCDEs, z-transform, stability and its z-transform table, then the Unit 3 and later items linked."
-tags: [supplement, midterm-1, systems, z-transform, dtft]
+tags: [supplement, systems, z-transform, dtft]
 ---
 
 *Supplement · `suppliment/review.pdf` ("ECE 310: Summary", 8 pages) · Midterm 1 on pages 1–3, Unit 3 from page 3*

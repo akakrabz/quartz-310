@@ -1,7 +1,7 @@
 ---
 title: "Demo — Pole-zero plot and every possible ROC"
 description: "Type H(z) in powers of z⁻¹ or pick a preset; see poles and zeros, every valid ROC with causality and stability, the PFE coefficients, and h[n] as formula and stem plot."
-tags: [demo, z-transform, roc, stability, midterm-1]
+tags: [demo, z-transform, roc, stability]
 ---
 
 *Demo · pairs with [[2-z-transform/08-inverse-z-transform|Lecture 8]], [[2-z-transform/10-improper-transfer-functions-and-system-algebra|Lecture 10]] and [[2-z-transform/11-bibo-stability-and-causality|Lecture 11]] · concepts: [[concepts/region-of-convergence]], [[concepts/partial-fraction-expansion]], [[concepts/bibo-stability]], [[concepts/pole-zero-cancellation]]*

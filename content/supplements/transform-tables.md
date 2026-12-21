@@ -1,7 +1,7 @@
 ---
 title: "Official transform tables"
 description: "The course's z-transform tables (Tables 9–10, with pair 3's missing minus sign) and DTFT tables (Tables 5–6, with Lecture 14's differentiation sign misprint and the two sinc conventions)."
-tags: [supplement, z-transform, roc, dtft, midterm-1]
+tags: [supplement, z-transform, roc, dtft]
 ---
 
 *Supplement · `suppliment/transform_tables.pdf` (10 pages) · used by [[2-z-transform/06-the-z-transform|Lecture 6]], [[2-z-transform/07-z-transform-properties|Lecture 7]] and [[2-z-transform/08-inverse-z-transform|Lecture 8]] (z-transform), and [[3-fourier-analysis/13-fourier-analysis-and-the-dtft|Lecture 13]] and [[3-fourier-analysis/14-dtft-properties|Lecture 14]] (DTFT)*

@@ -26,7 +26,7 @@ All with the instructor's ink:
 - Example 1 (slide 7), $X_d(2\omega)$ and $X_d(3\omega)$ for a dome on $\pm\frac\pi2$ → [[concepts/upsampling|upsampling]] §3
 - Example 2 (slides 14–15), $\uparrow2$, $H(\omega)$, $\downarrow5$, then $\downarrow3$: sampling period, filter and four spectra → [[concepts/rate-conversion|rate conversion by U/D]] §3
 
-**Practice:** the quick checks and practice problems on the three topic pages · no homework on this lecture among the course files on Dec 5
+**Practice:** the quick checks and practice problems on the three topic pages
 
 ## Related
 [[7-multirate/index|Unit 7]] · [[concepts/downsampling|downsampling]] · [[concepts/decimation|decimation]] · [[concepts/ideal-reconstruction|ideal reconstruction]] · [[concepts/index|Concepts]]

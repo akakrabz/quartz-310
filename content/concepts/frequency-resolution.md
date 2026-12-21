@@ -1,7 +1,7 @@
 ---
 title: "Lobe separation and frequency resolution"
 description: "Two equal tones are resolved when their periodic-sinc main lobes (width 4π/N) separate: full-lobe N > 4π/Δω, half-lobe N > 2π/Δω; zero padding does not help. Guitar E2/F2 at 8 kHz: 3200 samples, 0.4 s."
-tags: [concept, dft, spectral-analysis, midterm-2]
+tags: [concept, dft, spectral-analysis]
 aliases: ["full-lobe separation", "half-lobe separation", "frequency resolution", "lobe separation", "resolution criteria", "lobe separation criteria"]
 ---
 
@@ -73,7 +73,7 @@ $$
 > [!lecture] In lecture — L23, Oct 28
 > Double the sampling rate, or cut it in half? "It actually does not matter. You will have to record for the same amount of time." Two effects cancel. Sampling faster makes $T$ smaller, so the separation $\omega_2-\omega_1=(\Omega_2-\Omega_1)T$ gets tighter and $N\gt\frac{4\pi}{\Delta\omega}$ demands more samples — but "because I'm sampling quicker, I don't actually have to sample for longer." Sampling slower spreads the two frequencies apart and needs fewer samples, "but because I'm sampling slower, I need to wait longer to get that fewer number of samples." "How long you have to record actually comes down to only the separation frequency."
 
-## 3. Midterm 2 quick check
+## 3. Quick check
 
 > [!question] Q1 · how many samples?
 > Two equal-amplitude tones at $\omega_1=0.30\pi$ and $\omega_2=0.34\pi$. (a) Smallest $N$ for full-lobe and for half-lobe separation. (b) With $N=20$, does zero padding to 256 separate them? (c) In hertz: $f_s=2$ kHz, tones $10$ Hz apart; samples and seconds for full-lobe separation?
@@ -98,7 +98,7 @@ $$
 > - The criteria assume similar amplitudes; a weak tone needs a [[concepts/window-functions|window]] even when separated.
 
 > [!exam] Midterm 2
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Resolution appears inside spectral-analysis problems: does padding resolve closer tones, which record length separates two given frequencies. Said Oct 30: the criteria are tested "to the extent they're used on homework." [[exams/midterm-2/past-exams/fall-2023|FA2023 #6]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #7]] · [[exams/midterm-2/true-false-bank|T/F bank]] §3.
+> Resolution appears inside spectral-analysis problems: does padding resolve closer tones, which record length separates two given frequencies. [[exams/midterm-2/past-exams/fall-2023|FA2023 #6]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #7]] · [[exams/midterm-2/true-false-bank|T/F bank]] §3.
 
 **Where it appears:** [[5-dft-and-fft/23-spectral-analysis-and-window-functions|L23]] §2 (eqs. 5–15, Exercise 1, slides 6–8) · [[problems/dft-spectral-analysis|DFT spectral analysis]].
 

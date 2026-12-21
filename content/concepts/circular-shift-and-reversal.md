@@ -1,7 +1,7 @@
 ---
 title: "Circular shift, reversal and modulo indexing"
 description: "The DFT makes a length-N signal its periodic extension x[⟨n⟩_N]; shifts and reversals wrap around. Modulo ⟨n⟩_N with examples, circular reversal x[⟨−n⟩_N] = x[0], x[N−n], the notes' Figure 1, slide Example 1 and a lecture drill."
-tags: [concept, dft, midterm-2]
+tags: [concept, dft]
 aliases: ["modulo indexing", "circular shift", "circular time reversal", "periodic extension", "circular reversal", "modulo operation"]
 ---
 
@@ -11,8 +11,6 @@ aliases: ["modulo indexing", "circular shift", "circular time reversal", "period
 > - DFT and inverse DFT are $N$-periodic: a length-$N$ signal acts as its periodic extension $x[\langle n\rangle_N]$.
 > - $\langle n\rangle_N$ = remainder of $n$ divided by $N$, in $\{0,\dots,N-1\}$.
 > - Circular reversal keeps $x[0]$ in place and reverses the rest: $x[\langle-n\rangle_N]=x[0],\,x[N-1],\,\dots,\,x[1]$.
-
-**On Fall 2026 MT2 (instructor):** DFT properties incl. circular shifting are tested; computing circular convolution is not.
 
 ## 1. Periodicity in frequency and time
 
@@ -70,7 +68,7 @@ Every DFT belongs to a finite-length signal, periodically extended. Shifts and r
 > - (b) indices $3,4,0,1,2$ ⇒ $\{\underset{\uparrow}{7},\ 9,\ 1,\ 3,\ 5\}$, i.e. (a) delayed once more. DFT: $e^{-j\frac{4\pi k}{5}}X[k]$.
 > - Extension view: $\dots,7,9,\mathbf{1,3,5,7,9},1,3,5,\dots$; delay the whole infinite sequence by $m$ and read $0\le n\le4$ — the same two sequences. Shifting the periodic extension is nothing but wrapping the original sequence around.
 
-## 3. Midterm 2 quick check
+## 3. Quick check
 
 > [!question] Q1 · shift, reverse, transform
 > $x[n]=\{\underset{\uparrow}{3},\ 1,\ 4,\ 1,\ 5,\ 9,\ 2\}$ (real, length 7) has DFT $X[k]$. (a) Write $y_1[n]=x[\langle n-3\rangle_7]$ and $Y_1[k]$ in terms of $X[k]$. (b) Same for $y_2[n]=x[\langle 2-n\rangle_7]$.
@@ -95,7 +93,7 @@ Every DFT belongs to a finite-length signal, periodically extended. Shifts and r
 > - Only the DFT's implied extension is periodic; the length-$N$ signal itself is not.
 
 > [!exam] Midterm 2
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Write a circularly shifted or reversed sequence; recognise one from its DFT. [[exams/midterm-2/past-exams/spring-2025|SP2025 #7(b), #8]] · [[exams/midterm-2/past-exams/fall-2024|FA2024 #8]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #3(b)]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #9(b), #1(d)]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #4]] · [[exams/midterm-2/past-exams/spring-2021|SP2021 #4]] · [[exams/midterm-2/true-false-bank|T/F bank]] §6.
+> Write a circularly shifted or reversed sequence; recognise one from its DFT. [[exams/midterm-2/past-exams/spring-2025|SP2025 #7(b), #8]] · [[exams/midterm-2/past-exams/fall-2024|FA2024 #8]] · [[exams/midterm-2/past-exams/fall-2021|FA2021 #3(b)]] · [[exams/midterm-2/past-exams/spring-2023|SP2023 #9(b), #1(d)]] · [[exams/midterm-2/past-exams/fall-2019|FA2019 #4]] · [[exams/midterm-2/past-exams/spring-2021|SP2021 #4]] · [[exams/midterm-2/true-false-bank|T/F bank]] §6.
 
 **Where it appears:** [[5-dft-and-fft/21-dft-properties|L21]] §1 (eqs. 1–6, 19, Figure 1, slides 4–8) · [[5-dft-and-fft/20-discrete-fourier-transform|L20]] §2.2 · [[problems/circular-convolution-and-dft-properties|circular convolution and DFT properties]].
 

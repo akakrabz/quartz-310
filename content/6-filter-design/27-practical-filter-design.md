@@ -13,7 +13,7 @@ lecture: 27
 > - Any filter is an LCCDE; direct form I and II are two ways to wire it, II with fewer delays.
 
 > [!lecture] In lecture — L27, Nov 9
-> "This lecture is not meant to be very rigorous … We're just trying to, I would say, set the table for our upcoming lectures on filter design." Announced the same day: the final exam is expected to be one third Midterm 1 content, one third Midterm 2 content and one third post-Midterm 2 content (HW10–HW13).
+> "This lecture is not meant to be very rigorous … We're just trying to, I would say, set the table for our upcoming lectures on filter design."
 
 ## What was covered
 

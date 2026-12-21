@@ -1,7 +1,7 @@
 ---
 title: "Lecture 21 — DFT properties"
 description: "N-periodicity and modulo notation ⟨n⟩_N; circular time reversal; circular convolution x⊛h ↔ X[k]H[k] by table and circulant matrix; Table 1 of DFT properties."
-tags: [lecture, midterm-2, dft]
+tags: [lecture, dft]
 lecture: 21
 ---
 
@@ -25,8 +25,8 @@ lecture: 21
 ## Exercises from this lecture
 
 - Example 1 (slide 8), $x=\{3,1,2,4,5\}$: $x[\langle-n\rangle_5]$, $x[\langle n+2\rangle_5]$, $x[\langle1-n\rangle_5]$ → [[concepts/circular-shift-and-reversal|circular shift]] §2
-- Notes example (eqs. 17–24), 6-point $\{3,1,0,3,1,1\}\circledast\{-4,-1,-7,5,5,1\}$, table and matrix → [[concepts/circular-convolution|circular convolution]] §2 (not on MT2)
-- Example 2 (slide 13), 5-point $\{2,0,1,3,0\}\circledast\{4,1,0,2,2\}$ vs linear → [[concepts/circular-convolution|circular convolution]] §3 (not on MT2)
+- Notes example (eqs. 17–24), 6-point $\{3,1,0,3,1,1\}\circledast\{-4,-1,-7,5,5,1\}$, table and matrix → [[concepts/circular-convolution|circular convolution]] §2
+- Example 2 (slide 13), 5-point $\{2,0,1,3,0\}\circledast\{4,1,0,2,2\}$ vs linear → [[concepts/circular-convolution|circular convolution]] §3
 - Example 3 (slide 15), $y[n]$ from $Y[k]=\{X_2,-X_3,X_4,-X_5,X_0,-X_1\}$ → [[concepts/dft-properties|DFT properties]]
 
 **Practice:** HW9 #1–2 · [[problems/circular-convolution-and-dft-properties|problem family]] · [[exams/midterm-2/true-false-bank|T/F bank]] §6, §8

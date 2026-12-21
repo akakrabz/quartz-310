@@ -1,7 +1,7 @@
 ---
 title: "Discrete-time signal"
 description: "A sequence x[n] defined only at integers n: what a signal is, continuous vs. discrete time, analog vs. digital, sampling x[n] = x(nT), the n = 0 marker and the index maps exams use."
-tags: [concept, signals, midterm-1]
+tags: [concept, signals]
 aliases: ["discrete-time signal", "sequence", "digital signal", "x[n]", "signal", "sample", "continuous-time signal", "analog signal", "sampling period", "index map"]
 ---
 

@@ -1,10 +1,10 @@
 ---
 title: "Past Midterm 1 exams"
 description: "Seven past ECE 310 Midterm 1 exams with folded solutions: which to take first, the family × exam map, DTFT items belonging to Unit 3, and answer-key errata."
-tags: [exam, midterm-1]
+tags: [exam]
 ---
 
-*Seven past Midterm 1 exams, newest first · folded solutions · [[exams/midterm-1/index|review guide]]*
+*Seven past Midterm 1 exams, newest first · folded solutions · [[exams/midterm-1/index|Midterm 1 overview]]*
 
 > [!abstract] In one breath
 > - 2 hours, ~8 problems, 100 points, one handwritten two-sided sheet, no calculator.
@@ -25,7 +25,7 @@ tags: [exam, midterm-1]
 
 LSI (older exams) = LTI.
 
-> [!tip] Plan
+> [!tip] How to use them
 > 1. FA2025 timed; grade; tag each lost point with its [[problems/index|family]].
 > 2. Repair: family recipe and traps, redo cold.
 > 3. SP2025 timed (adds a stability parameter and "all possible outputs").
@@ -69,7 +69,7 @@ Full list: [[0-toolkit/05-errata|errata]].
 - **FA2019** #5(b): $e^{-81}$, not $e^{-91}$; result is $X(z)$ (ROC $z \ne 0$).
 
 ## Related
-[[exams/midterm-1/index|review guide]] · [[exams/midterm-1/cheat-sheet|cheat sheet]] · [[demos/practice-drills|drills]] · [[homework/index|homework]] · [[exams/midterm-2/past-exams/index|past Midterm 2 exams]] · [[exams/index|all exams]]
+[[exams/midterm-1/index|Midterm 1 overview]] · [[exams/midterm-1/cheat-sheet|cheat sheet]] · [[demos/practice-drills|drills]] · [[homework/index|homework]] · [[exams/midterm-2/past-exams/index|past Midterm 2 exams]] · [[exams/index|all exams]]
 
 ### Sources for this page
 The seven past Midterm 1 exams with keys (FA2019–FA2025): headers for dates, instructors, points.

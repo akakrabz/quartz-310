@@ -1,7 +1,7 @@
 ---
 title: "Lecture 2 — Complex numbers and elementary signals"
 description: "Rectangular and polar form, magnitude and phase (quadrant rule), principal angle, Euler; the n = 0 marker, Kronecker delta, unit step, sinusoids, exponentials."
-tags: [lecture, midterm-1, complex-numbers, signals]
+tags: [lecture, complex-numbers, signals]
 lecture: 2
 ---
 

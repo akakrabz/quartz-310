@@ -158,7 +158,7 @@ This is the [[concepts/nyquist-criterion|Nyquist criterion]] seen from the digit
 > - After downsampling, the D/A converter must run at $\frac{f_s}{D}$.
 
 > [!exam] After Midterm 2
-> Post-Midterm 2 material. No homework on downsampling was among the course files on Dec 5. The sampling ideas it rests on were Midterm 2 material: [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]].
+> Post-Midterm 2 material (final exam). The sampling ideas it rests on were Midterm 2 material: [[problems/sampling-and-the-nyquist-rate|sampling and the Nyquist rate]].
 
 **Where it appears:** [[7-multirate/30-downsampling-and-decimation|Lecture 30]] §1–2.2 (eqs. 1–8, Figure 1, slides 3–10, Example 1) · the operation $x[Mn]$ was first used in [[homework/hw1|HW1]] #2 ([[concepts/discrete-time-signal|index maps]]).
 
@@ -166,4 +166,4 @@ This is the [[concepts/nyquist-criterion|Nyquist criterion]] seen from the digit
 [[concepts/decimation|decimation]] · [[concepts/upsampling|upsampling]] · [[concepts/rate-conversion|rate conversion by U/D]] · [[concepts/sampling|sampling]] · [[concepts/aliasing|aliasing]] · [[concepts/nyquist-criterion|Nyquist criterion]] · [[concepts/ideal-reconstruction|ideal reconstruction]] · [[concepts/time-invariance|time-invariance]] · [[concepts/dtft|DTFT]] · [[7-multirate/index|Unit 7]]
 
 ### Sources for this page
-Snyder, Lecture 30 notes (§1–2.2, eqs. 1–8, Figure 1) and completed slides 3–10 (posted Dec 3, 2026; no recording). The answers to slide 6, slide 7, Example 1 and the slide-10 example are the instructor's ink; the answers the site had worked out on Nov 22 agree with it. Worked here: the camera and radar answer of slide 4 (no ink on that slide) and the plotting recipe. The derivation of eq. 8, the link to the Nyquist rate and the quick check are added here. Every number is recomputed in `tools/verify_l28_30.py` (including a numerical test of eq. 8 on random sequences) and `tools/verify_l31_32.py` (the ink); figures from `tools/figs_l28_30.py` and `tools/figs_l31_32.py`.
+Snyder, Lecture 30 notes (§1–2.2, eqs. 1–8, Figure 1) and completed slides 3–10 (posted Dec 3, 2026; no recording). The answers to slide 6, slide 7, Example 1 and the slide-10 example are the instructor's ink; the answers the site had worked out on Nov 22 agree with it. Worked here: the camera and radar answer of slide 4 (no ink on that slide) and the plotting recipe. The derivation of eq. 8, the link to the Nyquist rate and the quick check are added here. Every number is recomputed, including a numerical test of eq. 8 on random sequences and the values in the ink.

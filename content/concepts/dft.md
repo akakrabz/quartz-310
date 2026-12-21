@@ -1,7 +1,7 @@
 ---
 title: "Discrete Fourier transform (DFT)"
 description: "Why the DTFT cannot be computed; the DFT of a length-N signal: analysis and synthesis equations, X[k] as the DTFT evaluated at 2πk/N, N-periodicity in k and n, the DFT matrix."
-tags: [concept, dft, midterm-2]
+tags: [concept, dft]
 aliases: ["DFT", "discrete Fourier transform", "X[k]", "DFT matrix", "twiddle factor", "inverse DFT", "IDFT"]
 ---
 
@@ -130,7 +130,7 @@ $$
 >
 > So $\mathbf W^*\mathbf W=N\mathbf I$: $N$ orthogonal nonzero vectors in $\mathbb C^N$, a basis. The same identity gives $\mathbf W^{-1}=\frac1N\mathbf W^*$.
 
-## 5. Midterm 2 quick check
+## 5. Quick check
 
 > [!question] Q1 · values, periodicity, hertz
 > $x[n]=\{\underset{\uparrow}{2},\ 1,\ 0,\ 1\}$. (a) Compute $X[k]$, $0\le k\le3$. (b) Give $X[6]$ and $X_d\!\left(\frac{3\pi}{2}\right)$ without new sums. (c) Sampled at $f_s=8$ kHz: which frequency does $X[1]$ measure, and which bin measures $4$ kHz?
@@ -156,7 +156,7 @@ $$
 > - A length-$N$ DFT of a cosine is two clean bins only when $\frac{\omega_0N}{2\pi}$ is an integer ([[concepts/spectral-leakage|leakage]]).
 
 > [!exam] Midterm 2 (on all seven past exams)
-> Fall 2026 MT2 (Wed Nov 4) covers this topic. Values from the definition, bins as DTFT values (with zero padding), $N$-periodicity, bins as analog frequencies ($\omega=\Omega T$). Shifts, symmetry: [[concepts/dft-properties|DFT properties]].
+> Values from the definition, bins as DTFT values (with zero padding), $N$-periodicity, bins as analog frequencies ($\omega=\Omega T$). Shifts, symmetry: [[concepts/dft-properties|DFT properties]].
 > - Values and matching bins: [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #7(a,c) · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #9(a,c) · [[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #7 · [[exams/midterm-2/past-exams/fall-2021|FA2021 MT2]] #3(a) · [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #5, #6(b) · [[exams/midterm-2/past-exams/fall-2023|FA2023 MT2]] #7(a,b)
 > - Bins in hertz: [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2]] #2 · [[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #6
 > - True/False ([[exams/midterm-2/true-false-bank|T/F bank]] Q16–Q17, Q30–Q36): [[exams/midterm-2/past-exams/fall-2024|FA2024 MT2]] #1(d) · [[exams/midterm-2/past-exams/fall-2021|FA2021 MT2]] #1(b,d) · [[exams/midterm-2/past-exams/fall-2019|FA2019 MT2]] #1(i) · [[exams/midterm-2/past-exams/spring-2021|SP2021 MT2]] #1(c,e) · [[exams/midterm-2/past-exams/spring-2023|SP2023 MT2]] #1(d) · [[exams/midterm-2/past-exams/spring-2025|SP2025 MT2]] #1(b) · [[exams/midterm-2/past-exams/fall-2023|FA2023 MT2]] #1(h)

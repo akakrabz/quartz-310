@@ -1,7 +1,7 @@
 ---
 title: "Magnitude, phase and group delay"
 description: "Midterm 2 \"find H_d(ω), sketch |H_d| and ∠H_d on [−π, π]\" problems: pull out the linear phase, read the magnitude, place π jumps and 2π wraps, compute the group delay."
-tags: [problem-family, problem, frequency-response, group-delay, midterm-2]
+tags: [problem-family, problem, frequency-response, group-delay]
 family_frequency: "6 of 8 Midterm 2 exams"
 typical_points: "10–18"
 lectures: [15, 16]

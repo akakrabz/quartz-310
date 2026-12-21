@@ -1,7 +1,7 @@
 ---
 title: "Lecture 16 — Magnitude and phase response"
 description: "Magnitude response |H_d(ω)| (never negative; linear or dB), phase as a principal angle, factoring out a linear phase, ±π jumps vs 2π wraps, group delay."
-tags: [lecture, midterm-2, frequency-response, magnitude-response, phase-response, group-delay]
+tags: [lecture, frequency-response, magnitude-response, phase-response, group-delay]
 lecture: 16
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Spring 2021 · Midterm 2"
 description: "Spring 2021 ECE 310 Midterm 2 (Moon, Katselis, Shomorony) with folded solutions: T/F, a magnitude/phase sketch, a DTFT as Ae^{-jBω}sin(Cω), DFT properties, CTFT vs DTFT vs DFT, a two-step spectrum, flat undersampling, two inputs for one output."
-tags: [exam, midterm-2]
+tags: [exam]
 ---
 
 *Thu Apr 8, 2021 · 7:00–8:50 pm · Profs. Moon, Katselis, Shomorony · 9 problems, 100 points · online: one handwritten two-sided sheet, answers photographed to Gradescope · typed key.*

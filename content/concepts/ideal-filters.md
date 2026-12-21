@@ -101,7 +101,7 @@ Why no difference equation can do it: an LCCDE has a rational $H(z)$, a ratio of
 > - The ideal filter is a reference to measure against, not a design target that more effort will reach.
 > - A cosine modulation halves the gain.
 
-> [!exam] So far
+> [!exam] Homework
 > [[homework/hw11|HW11]] #1 asks for the filter type and its band edges in two recorded-sound scenarios; the method is the recipe on [[concepts/filter-specifications|filter specifications]]. The ideal low-pass pair itself was Midterm 2 material ([[concepts/dtft-pairs|DTFT pairs]]).
 
 **Where it appears:** [[6-filter-design/27-practical-filter-design|Lecture 27]] §1–1.2 (eqs. 1–5, Figure 1, slides 3–5) · [[homework/hw11|HW11]] #1.
@@ -110,4 +110,4 @@ Why no difference equation can do it: an LCCDE has a rational $H(z)$, a ratio of
 [[concepts/filter-specifications|filter specifications]] · [[concepts/linear-phase-fir-filters|linear-phase FIR filters]] · [[concepts/filter-transformations|filters from a low-pass design]] · [[concepts/frequency-response|frequency response]] · [[concepts/dtft-pairs|DTFT pairs]] · [[concepts/fir-and-iir|FIR and IIR]] · [[concepts/bibo-stability|BIBO stability]] · [[concepts/causality|causality]] · [[concepts/digital-processing-of-analog-signals|A/D → filter → D/A]] · [[6-filter-design/index|Unit 6]]
 
 ### Sources for this page
-Snyder, Lecture 27 notes (§1–1.2, eqs. 1–5, Figure 1) and annotated slides 3–5, Nov 9, 2026; lecture recording Nov 9 (condensed). The remarks on rational $H(z)$ and on the factor $\frac12$ of the cosine modulation are added here; the impulse response and both remarks are checked numerically (`tools/verify_l24_27.py`).
+Snyder, Lecture 27 notes (§1–1.2, eqs. 1–5, Figure 1) and annotated slides 3–5, Nov 9, 2026; lecture recording Nov 9 (condensed). The remarks on rational $H(z)$ and on the factor $\frac12$ of the cosine modulation are added here; the impulse response and both remarks are checked numerically.

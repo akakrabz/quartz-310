@@ -1,16 +1,16 @@
 ---
-title: "Practice final (Fall 2026 scope)"
+title: "Practice final"
 description: "A new full-length practice final for ECE 310 in the style of the past midterms: 12 problems, 150 points, 3 hours, one third each for Midterm 1 content, Midterm 2 content and post-Midterm 2 content (FFT, filter design, multirate), with folded solutions."
 tags: [exam, final, practice]
 ---
 
-*Practice exam, new problems written for this site (no past final was in the course files) · 12 problems, 150 points · 3 hours · the real exam: Tue Dec 15, 2026, 1:30–4:30 pm · [[exams/final/index|final review guide]] · [[exams/final/formula-sheet|formula sheet]] · [[exams/index|Exams]]*
+*Practice exam, new problems written for this site (no past final is available) · 12 problems, 150 points · 3 hours · [[exams/final/index|final exam overview]] · [[exams/final/formula-sheet|formula sheet]] · [[exams/index|Exams]]*
 
 > [!abstract] How to use it
-> - Sit it in one go: 3 hours, closed book, no calculator. Bring only what the final allows: three handwritten double-sided sheets (announced Dec 6). The course website's own practice exams, with solutions, come first; this set is an extra. Every number works by hand. Pace: a little over a minute per point, with 20 minutes left to check.
-> - The weights follow the announcement of Nov 9: 50 points of Midterm 1 content, 50 of Midterm 2 content, 50 of post-Midterm 2 content. The table at the end adds up each third.
+> - Sit it in one go: 3 hours, closed book, no calculator. The Fall 2026 final allowed three handwritten double-sided sheets. Every number works by hand. Pace: a little over a minute per point, with 20 minutes left to check.
+> - The weights follow the final's thirds: 50 points of Midterm 1 content, 50 of Midterm 2 content, 50 of post-Midterm 2 content. The table at the end adds up each third.
 > - Grade with the folded solutions. A True/False item earns its 2 points only with a correct reason; elsewhere give partial credit per step. Each solution ends with the topic pages to repair from.
-> - All answers here are this site's own, recomputed in `tools/verify_final.py`. The problem style follows the past midterms; the real final may look different: in the Midterm 2 review the instructor hoped to make the longer final "a bit more engaging" (Nov 2).
+> - All answers here are this site's own, recomputed. The problem style follows the past midterms.
 
 ## Map of the exam
 
@@ -375,7 +375,7 @@ tags: [exam, final, practice]
 A third under about two-thirds of its points: go back to that third's guide before the next timed run ([[exams/midterm-1/index|Midterm 1]], [[exams/midterm-2/index|Midterm 2]], [[exams/quiz-3|Quiz 3]] and [[7-multirate/index|Unit 7]]), then its newest past exam ([[exams/midterm-1/past-exams/fall-2025|FA2025 MT1]], [[exams/midterm-2/past-exams/fall-2025|FA2025 MT2]]).
 
 ## Related
-[[exams/final/index|Final review guide]] · [[exams/final/formula-sheet|formula sheet]] · [[exams/midterm-2/practice-exam|practice Midterm 2]] · [[exams/quiz-3|Quiz 3 review]] · [[problems/index|problem families]] · [[concepts/index|topic pages]] · [[exams/index|all exams]]
+[[exams/final/index|Final exam overview]] · [[exams/final/formula-sheet|formula sheet]] · [[exams/midterm-2/practice-exam|practice Midterm 2]] · [[exams/quiz-3|Quiz 3 review]] · [[problems/index|problem families]] · [[concepts/index|topic pages]] · [[exams/index|all exams]]
 
 ### Sources for this page
-New problems in the format of the fifteen past midterms (FA2019–FA2025) and of HW10–HW12; weights from the announcement of Nov 9, 2026 (lecture recording); scope from the Lecture 1–32 notes and slides. Every answer is this site's own, checked in `tools/verify_final.py`; figures from `tools/figs_final.py`.
+New problems in the format of the fifteen past midterms (FA2019–FA2025) and of HW10–HW12; weights from the final's announced thirds; scope from the Lecture 1–32 notes and slides. Every answer is this site's own, checked.

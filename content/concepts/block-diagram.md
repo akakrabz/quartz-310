@@ -1,7 +1,7 @@
 ---
 title: "Block diagram"
 description: "Delay (z⁻¹), gain and adder blocks; the direct form I diagram of an LCCDE; how to draw one from an equation and read a difference equation off a diagram; series and parallel boxes."
-tags: [concept, lccde, systems, midterm-1]
+tags: [concept, lccde, systems]
 aliases: ["block diagram", "direct form I", "direct form", "DFI", "delay block", "unit delay", "gain block", "adder"]
 ---
 
@@ -46,7 +46,7 @@ Lecture 10 ([[concepts/system-algebra|system algebra]]): a cascade of LTI boxes 
 > - **A feedback loop suggests IIR but does not prove it**: the recursive moving average is FIR ([[concepts/fir-and-iir|FIR and IIR]]). Nor does a diagram show stability: the example above has poles $1$ and $-\frac12$, so its impulse response tends to $\frac43$ and it is **not** BIBO stable.
 > - The diagram of a system is not unique; direct form I is one choice.
 
-> [!exam] Not tested directly so far
+> [!exam] Not tested directly
 > No past Midterm 1 asks for a direct-form drawing; the series/parallel box problems belong to finding $h$.
 > [[exams/midterm-1/past-exams/fall-2024|FA2024 #3]] · [[exams/midterm-1/past-exams/spring-2025|SP2025 #3]] · [[problems/finding-h-from-input-output-pairs|finding h]]
 

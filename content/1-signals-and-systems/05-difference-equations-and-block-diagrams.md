@@ -1,7 +1,7 @@
 ---
 title: "Lecture 5 — Difference equations and block diagrams"
 description: "LCCDEs as descriptions of LTI systems: FIR (no feedback) versus IIR (feedback), impulse responses of recursions by superposition, the sign conventions, direct-form I block diagrams."
-tags: [lecture, midterm-1, systems, lccde]
+tags: [lecture, systems, lccde]
 lecture: 5
 ---
 

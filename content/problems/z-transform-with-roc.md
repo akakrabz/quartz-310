@@ -1,7 +1,7 @@
 ---
 title: "z-transform with ROC"
 description: "X(z) and its ROC for the signals Midterm 1 likes: shifted exponentials (shift factor), finite sequences (the 0/∞ rule), two-sided sums, n·x[n], cos² expansions. Six of seven past exams, 9–18 points."
-tags: [problem-family, problem, z-transform, roc, midterm-1]
+tags: [problem-family, problem, z-transform, roc]
 family_frequency: "6 of 7 exams"
 typical_points: "9–18"
 lectures: [6, 7]
